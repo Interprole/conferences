@@ -1,8 +1,8 @@
 {
-  "attempted_at": "2026-11-28T06:08:13Z",
-  "last_success_at": "2026-11-28T06:08:13Z",
-  "pages_read": 1,
-  "issues_read": 1,
+  "attempted_at": "2026-12-05T17:54:21Z",
+  "last_success_at": "2026-12-05T17:54:21Z",
+  "pages_read": 2,
+  "issues_read": 0,
   "feeds_read": 0,
   "complete": false,
   "discovery_complete": false,
@@ -10,6 +10,19 @@
   "pending_count": 26,
   "coverage": {
     "current_manual_review": {
+      "catalogue_pages_read": 2,
+      "catalogue_page_numbers": [
+        52,
+        53
+      ],
+      "recent_issue_pages_read": 4,
+      "full_posts_read": 0,
+      "posts_failed": 10,
+      "new_records": 9,
+      "existing_records_enriched": 8,
+      "extensions_found": 2
+    },
+    "previous_manual_review": {
       "catalogue_pages_read": 1,
       "catalogue_page_numbers": [
         51
@@ -26,29 +39,6 @@
       "new_records": 4,
       "existing_records_enriched": 1,
       "extensions_found": 1
-    },
-    "previous_manual_review": {
-      "catalogue_pages_read": 0,
-      "catalogue_pages_partial": [
-        51,
-        52
-      ],
-      "catalogue_page_failures": 2,
-      "catalogue_page_numbers_failed": [
-        51,
-        52
-      ],
-      "recent_issue_pages_read": 3,
-      "full_posts_read": 0,
-      "search_copies_read": 4,
-      "posts_failed": 7,
-      "official_pages_read": 8,
-      "official_pages_failed": 2,
-      "official_pdf_pages_read": 2,
-      "new_records": 3,
-      "existing_records_enriched": 5,
-      "extensions_found": 2,
-      "unchanged_conferences_rechecked": 1
     },
     "previous_automated_cycle": {
       "cycle": {
@@ -83,75 +73,71 @@
       "records_needing_review": 505,
       "official_sites_verified": false
     },
-    "records_total": 594,
+    "records_total": 603,
     "records_without_issue": 18,
     "official_sites_verified": false
   },
-  "error_count": 16,
+  "error_count": 15,
   "errors": [
     {
-      "url": "https://linguistlist.org/issues/37/3970/",
-      "error": "403 Forbidden; опубликованный оригинал недоступен."
+      "url": "https://linguistlist.org/issues/?page=2&topic=Calls&topic=Conferences",
+      "error": "Снимок страницы 2 устарел, просмотрен декабрьский промежуток по оглавлению тома 37."
     },
     {
-      "url": "https://linguistlist.org/issues/37/3971/",
-      "error": "403 Forbidden; опубликованный оригинал недоступен."
+      "url": "https://linguistlist.org/issues/37/4076/",
+      "error": "Прямой пост не открылся; использованы доступные поисковые копии и подтверждения официальных страниц."
     },
     {
-      "url": "https://linguistlist.org/issues/37/3972/",
-      "error": "403 Forbidden; опубликованный оригинал недоступен."
+      "url": "https://linguistlist.org/issues/37/4056/",
+      "error": "Прямой пост не открылся; использованы доступные поисковые копии и подтверждения официальных страниц."
     },
     {
-      "url": "https://linguistlist.org/issues/37/3973/",
-      "error": "403 Forbidden; опубликованный оригинал недоступен."
+      "url": "https://linguistlist.org/issues/37/4055/",
+      "error": "Прямой пост не открылся; использованы доступные поисковые копии и подтверждения официальных страниц."
     },
     {
-      "url": "https://linguistlist.org/issues/37/3974/",
-      "error": "403 Forbidden; опубликованный оригинал недоступен."
+      "url": "https://linguistlist.org/issues/37/4052/",
+      "error": "Прямой пост не открылся; использованы доступные поисковые копии и подтверждения официальных страниц."
     },
     {
-      "url": "https://linguistlist.org/issues/37/3975/",
-      "error": "403 Forbidden; опубликованный оригинал недоступен."
+      "url": "https://linguistlist.org/issues/37/4051/",
+      "error": "Прямой пост не открылся; использованы доступные поисковые копии и подтверждения официальных страниц."
     },
     {
-      "url": "https://linguistlist.org/issues/37/3976/",
-      "error": "403 Forbidden; опубликованный оригинал недоступен."
+      "url": "https://linguistlist.org/issues/37/4050/",
+      "error": "Прямой пост не открылся; использованы доступные поисковые копии и подтверждения официальных страниц."
     },
     {
-      "url": "https://linguistlist.org/issues/37/3977/",
-      "error": "403 Forbidden; опубликованный оригинал недоступен."
+      "url": "https://linguistlist.org/issues/37/4047/",
+      "error": "Прямой пост не открылся; использованы доступные поисковые копии и подтверждения официальных страниц."
     },
     {
-      "url": "https://www.hf.uio.no/iln/english/research/news-and-events/events/conferences/2027/lfg27.html",
-      "error": "Официальная страница не открылась; независимая сверка недоступна."
+      "url": "https://linguistlist.org/issues/37/4040/",
+      "error": "Прямой пост не открылся; использованы доступные поисковые копии и подтверждения официальных страниц."
     },
     {
-      "url": "https://apll19.sciencesconf.org/",
-      "error": "Официальная страница не открылась; независимая сверка недоступна."
+      "url": "https://linguistlist.org/issues/37/4030/",
+      "error": "Прямой пост не открылся; использованы доступные поисковые копии и подтверждения официальных страниц."
     },
     {
-      "url": "https://germanabroad.info/de/conferences/german-abroad-7/",
-      "error": "Официальная страница не открылась; независимая сверка недоступна."
+      "url": "https://linguistlist.org/issues/37/3385/",
+      "error": "Прямой пост не открылся; использованы доступные поисковые копии и подтверждения официальных страниц."
     },
     {
-      "url": "https://amazonicas-xi.streamlit.app",
-      "error": "Официальная страница не открылась; независимая сверка недоступна."
+      "url": "https://wccfl45.github.io/index.html",
+      "error": "Официальная страница не открылась."
     },
     {
-      "url": "https://www.ucl.ac.uk/brain-sciences/events/2026/dec/linguistics-workshop-ellipsis-and-clause-structure",
-      "error": "Официальная страница не открылась; независимая сверка недоступна."
+      "url": "https://shaunak-phadnis.github.io/nictacg-2027/",
+      "error": "Официальная страница не открылась."
     },
     {
-      "url": "https://www.ids-mannheim.de/aktuell/veranstaltungen/kolloquien/2027/german-abroad-7",
-      "error": "403 Forbidden."
+      "url": "https://icpc2027.uafg.ua.es/en/call-for-papers",
+      "error": "Официальная страница не открылась."
     },
     {
-      "url": "https://linguistlist.org/conf/search/?page=52",
-      "error": "Повторный тайм-аут, страница не прочитана."
-    },
-    {
-      "url": "https://linguistlist.org/issues/?topic=Calls&topic=Conferences",
-      "error": "Фильтр отстаёт до 26 ноября; новые посты 27 ноября обнаружены в общем списке."
+      "url": "https://sites.google.com/view/prefer2027/call-for-papers",
+      "error": "Публичный PDF открылся в просмотрщике без текста; требования сверены по поисковой копии объявления."
     }
   ],
   "deadline_conflicts": [
@@ -178,10 +164,10 @@
       "note": "Официальный сайт сохраняет прежний срок; новая поисковая копия CFP дважды задаёт 15 декабря."
     }
   ],
-  "note": "Ручная проверка 28 ноября. Общие страницы issues 1–2 прочитаны, граница с предыдущей проверкой перекрыта; фильтр Calls/Conferences отстаёт до 26 ноября. В каталоге прочитана страница 51 (10 строк), повторная попытка страницы 52 — тайм-аут; пропуски 44–45 и начального обхода сохраняются. Новые опубликованные посты 37.3970–3977 вернули 403. Полные доступные поисковые копии 3971, 3973, 3974, 3976 разобраны вручную: добавлены APLL19, German Abroad 7, LFG’27 и отдельный связанный воркшоп с неизвестным самостоятельным сроком. Для German Abroad дополнительно полностью прочитан публичный CFP IGDD; официальные сайты не открылись. German Abroad mixed из-за специального акцента на языковой политике наряду с грамматикой. Amazonicas XI: старый полный CFP 37.3181 называет 6 декабря, новый CFP 37.3976 — 15 декабря; продление сохранено с источником, точное время/часовой пояс сброшены, конфликт старого и нового анонса описан. Уточнены правила, авторские и языковые условия, русское место. Сокращённые ссылки отдельных симпозиумов не разобраны, самостоятельные сроки не проверены. 37.3977 в доступной копии — программа воркшопа об эллипсисе; официальный сайт недоступен, новых условий подачи не подтверждено. Healthcare Symposium, TaiwanCALL/TESPA и иранская Languages/Linguistics/Translation/Literature остаются в очереди полного содержательного разбора; по заголовку не исключались. Все будущие конференции и возможные продления не перепроверены целиком. История и архив сохранены; полнота не заявляется.",
-  "added": 4,
-  "updated": 1,
-  "extensions_found": 1,
+  "note": "Ручная проверка 5 декабря после перерыва с 28 ноября. Прочитаны страницы каталога 52–53, фильтр Calls/Conferences и отдельный Calls; вторая страница фильтра устарела, поэтому объявления за пропущенные дни сверены по оглавлению тома 37. Разобраны доступные поисковые копии и официальные страницы. Добавлены PREFeR, Minor Finnic Languages, DAPSS, ICPC, Edinburgh LELPGC, New Perspectives on Prosody и три отдельные секции Linguistics Prague. Продления Semantics and Word Formation (10 → 20 декабря AoE) и TAI (6 → 20 декабря AoE) прямо подтверждены организаторами. Обновлены точные моменты закрытия. Проверены новые CFP WCCFL, MFiL, Non-Ideal Communication, WALC и ранее неполная запись SLE по антонимии. Срок предварительной заявки на воркшоп SLE не продлён условным вторым этапом. Документ PREFeR доступен только в просмотрщике, правила сверены по копии LL. Часть объявлений 28 ноября – 4 декабря, отдельные официальные страницы и прежние пробелы каталога ещё не разобраны. Полнота не заявляется.",
+  "added": 9,
+  "updated": 8,
+  "extensions_found": 2,
   "cross_source_updated": 0,
   "previous_errors": [
     {
@@ -610,6 +596,70 @@
     {
       "url": "https://www.mmll.cam.ac.uk/research/cambridge-endangered-languages-and-cultures-group-celc/celc-conferences-and-workshops",
       "error": "403; доступная поисковая копия официального сайта описывает 2026, её условия не перенесены на LE13 2027."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/3970/",
+      "error": "403 Forbidden; опубликованный оригинал недоступен."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/3971/",
+      "error": "403 Forbidden; опубликованный оригинал недоступен."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/3972/",
+      "error": "403 Forbidden; опубликованный оригинал недоступен."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/3973/",
+      "error": "403 Forbidden; опубликованный оригинал недоступен."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/3974/",
+      "error": "403 Forbidden; опубликованный оригинал недоступен."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/3975/",
+      "error": "403 Forbidden; опубликованный оригинал недоступен."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/3976/",
+      "error": "403 Forbidden; опубликованный оригинал недоступен."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/3977/",
+      "error": "403 Forbidden; опубликованный оригинал недоступен."
+    },
+    {
+      "url": "https://www.hf.uio.no/iln/english/research/news-and-events/events/conferences/2027/lfg27.html",
+      "error": "Официальная страница не открылась; независимая сверка недоступна."
+    },
+    {
+      "url": "https://apll19.sciencesconf.org/",
+      "error": "Официальная страница не открылась; независимая сверка недоступна."
+    },
+    {
+      "url": "https://germanabroad.info/de/conferences/german-abroad-7/",
+      "error": "Официальная страница не открылась; независимая сверка недоступна."
+    },
+    {
+      "url": "https://amazonicas-xi.streamlit.app",
+      "error": "Официальная страница не открылась; независимая сверка недоступна."
+    },
+    {
+      "url": "https://www.ucl.ac.uk/brain-sciences/events/2026/dec/linguistics-workshop-ellipsis-and-clause-structure",
+      "error": "Официальная страница не открылась; независимая сверка недоступна."
+    },
+    {
+      "url": "https://www.ids-mannheim.de/aktuell/veranstaltungen/kolloquien/2027/german-abroad-7",
+      "error": "403 Forbidden."
+    },
+    {
+      "url": "https://linguistlist.org/conf/search/?page=52",
+      "error": "Повторный тайм-аут, страница не прочитана."
+    },
+    {
+      "url": "https://linguistlist.org/issues/?topic=Calls&topic=Conferences",
+      "error": "Фильтр отстаёт до 26 ноября; новые посты 27 ноября обнаружены в общем списке."
     }
   ],
   "review_history": [
@@ -1221,6 +1271,98 @@
         "existing_records_enriched": 5,
         "extensions_found": 2,
         "unchanged_conferences_rechecked": 1
+      }
+    },
+    {
+      "attempted_at": "2026-11-28T06:08:13Z",
+      "last_success_at": "2026-11-28T06:08:13Z",
+      "note": "Ручная проверка 28 ноября. Общие страницы issues 1–2 прочитаны, граница с предыдущей проверкой перекрыта; фильтр Calls/Conferences отстаёт до 26 ноября. В каталоге прочитана страница 51 (10 строк), повторная попытка страницы 52 — тайм-аут; пропуски 44–45 и начального обхода сохраняются. Новые опубликованные посты 37.3970–3977 вернули 403. Полные доступные поисковые копии 3971, 3973, 3974, 3976 разобраны вручную: добавлены APLL19, German Abroad 7, LFG’27 и отдельный связанный воркшоп с неизвестным самостоятельным сроком. Для German Abroad дополнительно полностью прочитан публичный CFP IGDD; официальные сайты не открылись. German Abroad mixed из-за специального акцента на языковой политике наряду с грамматикой. Amazonicas XI: старый полный CFP 37.3181 называет 6 декабря, новый CFP 37.3976 — 15 декабря; продление сохранено с источником, точное время/часовой пояс сброшены, конфликт старого и нового анонса описан. Уточнены правила, авторские и языковые условия, русское место. Сокращённые ссылки отдельных симпозиумов не разобраны, самостоятельные сроки не проверены. 37.3977 в доступной копии — программа воркшопа об эллипсисе; официальный сайт недоступен, новых условий подачи не подтверждено. Healthcare Symposium, TaiwanCALL/TESPA и иранская Languages/Linguistics/Translation/Literature остаются в очереди полного содержательного разбора; по заголовку не исключались. Все будущие конференции и возможные продления не перепроверены целиком. История и архив сохранены; полнота не заявляется.",
+      "errors": [
+        {
+          "url": "https://linguistlist.org/issues/37/3970/",
+          "error": "403 Forbidden; опубликованный оригинал недоступен."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/3971/",
+          "error": "403 Forbidden; опубликованный оригинал недоступен."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/3972/",
+          "error": "403 Forbidden; опубликованный оригинал недоступен."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/3973/",
+          "error": "403 Forbidden; опубликованный оригинал недоступен."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/3974/",
+          "error": "403 Forbidden; опубликованный оригинал недоступен."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/3975/",
+          "error": "403 Forbidden; опубликованный оригинал недоступен."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/3976/",
+          "error": "403 Forbidden; опубликованный оригинал недоступен."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/3977/",
+          "error": "403 Forbidden; опубликованный оригинал недоступен."
+        },
+        {
+          "url": "https://www.hf.uio.no/iln/english/research/news-and-events/events/conferences/2027/lfg27.html",
+          "error": "Официальная страница не открылась; независимая сверка недоступна."
+        },
+        {
+          "url": "https://apll19.sciencesconf.org/",
+          "error": "Официальная страница не открылась; независимая сверка недоступна."
+        },
+        {
+          "url": "https://germanabroad.info/de/conferences/german-abroad-7/",
+          "error": "Официальная страница не открылась; независимая сверка недоступна."
+        },
+        {
+          "url": "https://amazonicas-xi.streamlit.app",
+          "error": "Официальная страница не открылась; независимая сверка недоступна."
+        },
+        {
+          "url": "https://www.ucl.ac.uk/brain-sciences/events/2026/dec/linguistics-workshop-ellipsis-and-clause-structure",
+          "error": "Официальная страница не открылась; независимая сверка недоступна."
+        },
+        {
+          "url": "https://www.ids-mannheim.de/aktuell/veranstaltungen/kolloquien/2027/german-abroad-7",
+          "error": "403 Forbidden."
+        },
+        {
+          "url": "https://linguistlist.org/conf/search/?page=52",
+          "error": "Повторный тайм-аут, страница не прочитана."
+        },
+        {
+          "url": "https://linguistlist.org/issues/?topic=Calls&topic=Conferences",
+          "error": "Фильтр отстаёт до 26 ноября; новые посты 27 ноября обнаружены в общем списке."
+        }
+      ],
+      "added": 4,
+      "updated": 1,
+      "extensions_found": 1,
+      "coverage": {
+        "catalogue_pages_read": 1,
+        "catalogue_page_numbers": [
+          51
+        ],
+        "catalogue_page_numbers_failed": [
+          52
+        ],
+        "recent_issue_pages_read": 3,
+        "full_posts_read": 1,
+        "search_copies_read": 4,
+        "posts_failed": 8,
+        "official_pages_read": 1,
+        "official_pages_failed": 6,
+        "new_records": 4,
+        "existing_records_enriched": 1,
+        "extensions_found": 1
       }
     }
   ],

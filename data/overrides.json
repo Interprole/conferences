@@ -166,26 +166,66 @@
     "_review_basis": "Сверены новый CFP по поисковой копии и официальный сайт; сроки не изменились."
   },
   "0f3cac805a450b69": {
-    "notification": "2027-01-20",
+    "notification": "2027-01-31",
     "speaker_restrictions": "Не более двух тезисов на выступающего: одни как единоличный или первый автор и одни как соавтор.",
     "submission_rules": "Анонимные тезисы по электронной почте организаторам: до 2 страниц A4/Letter, 11 pt, поля 2,5 см; дополнительная третья страница для литературы, данных и рисунков. Указать доклад, постер или любой формат. Доклад 30 + 10 минут; постер сопровождается двухминутным представлением.",
     "topics": "Семантика словообразования: композициональность, лексикализация, соответствие формы и значения, семантические ограничения морфологических моделей, изменение значения и обработка сложных слов.",
     "verification": "reviewed",
     "notes": [
-      "Полностью проверен официальный CFP. Дедлайн 10 декабря 2026 сохранён; организационный сбор и ограничения на исследуемые языки не указаны."
+      "Полностью проверен официальный CFP. Дедлайн 10 декабря 2026 сохранён; организационный сбор и ограничения на исследуемые языки не указаны.",
+      "Официальный CFP зачёркивает 10 декабря и устанавливает 20 декабря 23:59 AoE. Ответ перенесён с 20 на 31 января. Английский и авторские лимиты подтверждены."
     ],
-    "_reviewed_at": "2026-11-12",
+    "_reviewed_at": "2026-12-05",
     "location": "Барселона, Испания · Университет Помпеу Фабра, кампус Побленоу",
-    "deadline": "2026-12-10",
-    "deadline_at": null,
-    "deadline_timezone": null,
-    "notification_text": "20 января 2027",
+    "deadline": "2026-12-20",
+    "deadline_at": "2026-12-20T23:59:00-12:00",
+    "deadline_timezone": "Etc/GMT+12",
+    "notification_text": null,
     "subject_languages": null,
     "working_languages": "Английский — тезисы и выступления.",
-    "history": [],
-    "checked_at": "2026-11-12",
+    "history": [
+      {
+        "field": "deadline",
+        "old": "2026-12-10",
+        "new": "2026-12-20",
+        "type": "extended",
+        "observed_at": "2026-12-05",
+        "source": "https://www.upf.edu/web/glif/semantics-and-w-f-workshop-cfp"
+      }
+    ],
+    "checked_at": "2026-12-05",
     "classification": "theory",
-    "_review_basis": "Ручная проверка полного объявления и доступного официального CFP/страницы; источники и ограничения указаны в записи."
+    "_review_basis": "Официальный CFP зачёркивает 10 декабря и устанавливает 20 декабря 23:59 AoE. Ответ перенесён с 20 на 31 января. Английский и авторские лимиты подтверждены.",
+    "id": "0f3cac805a450b69",
+    "name": "Semantics and Word Formation Workshop",
+    "start": "2027-04-13",
+    "end": "2027-04-15",
+    "fee": null,
+    "format": null,
+    "website": "https://www.upf.edu/web/glif/semantics-and-w-f-workshop",
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/2795/",
+        "label": "LINGUIST List"
+      },
+      {
+        "type": "official",
+        "url": "https://www.upf.edu/web/glif/semantics-and-w-f-workshop-cfp",
+        "label": "Официальный источник"
+      },
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/4016/",
+        "label": "LINGUIST List"
+      }
+    ],
+    "classification_reason": "По названию и рубрикам объявления; смешанные конференции отмечаются отдельно.",
+    "source_order": [
+      37,
+      2795
+    ],
+    "_review_source": "https://www.upf.edu/web/glif/semantics-and-w-f-workshop-cfp"
   },
   "32e91c1805d27052": {
     "notification": "2027-02-15",
@@ -1227,7 +1267,50 @@
   "461b8ee9c768225f": {
     "classification": "mixed",
     "classification_reason": "Смежная или смешанная тематика.",
-    "_reviewed_at": "2026-11-03"
+    "_reviewed_at": "2026-12-05",
+    "id": "461b8ee9c768225f",
+    "name": "35th West African Languages Congress",
+    "start": "2027-10-12",
+    "end": "2027-10-15",
+    "location": "Яунде, Камерун · Университет Яунде I",
+    "deadline": "2027-01-31",
+    "deadline_at": null,
+    "deadline_timezone": null,
+    "notification": "2027-03-31",
+    "notification_text": null,
+    "fee": "120 USD для преподавателей и исследователей, 80 USD для студентов.",
+    "topics": "Описание и моделирование африканских языков, многоязычие, образование и передача знаний, цифровые методы, усвоение, жестовые языки, культурное наследие.",
+    "subject_languages": "Африканские языки, включая жестовые.",
+    "working_languages": "Африканские языки, английский и французский. К тезисам требуется перевод на африканский язык.",
+    "speaker_restrictions": "Приглашаются преподаватели и исследователи африканских языков и литератур, магистранты и аспиранты. Лимит соавторства неизвестен.",
+    "submission_rules": "Word (2007 или новее), до 250 слов и 5 ключевых слов. Times New Roman 12 pt, интервал 1,5. Указать авторов, аффилиации, регион и тематическое направление, приложить перевод на африканский язык.",
+    "format": null,
+    "website": "https://www.westafricanlinguisticsociety.org/",
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/2648/",
+        "label": "LINGUIST List"
+      },
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/4055/",
+        "label": "LINGUIST List"
+      }
+    ],
+    "history": [],
+    "notes": [
+      "Ограничения на авторов, языки выступлений и сбор не проверены полностью. Отсутствие сведений не означает отсутствие ограничений.",
+      "Поисковая копия нового организаторского CFP подтверждает прежний дедлайн 31 января. Срок регистрации 30 июня отдельный."
+    ],
+    "checked_at": "2026-12-05",
+    "verification": "partial",
+    "source_order": [
+      37,
+      2648
+    ],
+    "_review_source": "https://linguistlist.org/issues/37/4055/",
+    "_review_basis": "Поисковая копия нового организаторского CFP подтверждает прежний дедлайн 31 января. Срок регистрации 30 июня отдельный."
   },
   "ba4386a8d310fb09": {
     "classification": "excluded",
@@ -2375,11 +2458,48 @@
     "submission_rules": "PDF-тезисы на очный доклад 30 минут и 15 минут вопросов; подача до 21 декабря 2026. Объём и форматирование в доступном посте не указаны.",
     "classification": "theory",
     "verification": "partial",
-    "checked_at": "2026-11-06",
-    "_reviewed_at": "2026-11-06",
+    "checked_at": "2026-12-05",
+    "_reviewed_at": "2026-12-05",
     "notes": [
-      "Официальный сайт не открылся при проверке; срок ответа, рабочий язык, сбор и полные требования к PDF оставлены null/неизвестными."
-    ]
+      "Официальный сайт не открылся при проверке; срок ответа, рабочий язык, сбор и полные требования к PDF оставлены null/неизвестными.",
+      "Поисковая копия нового CFP подтверждает 21 декабря. Страница мероприятия PhilEvents выводит дату начала как дедлайн в шапке; по CFP организаторов срок остаётся 21 декабря. Официальный сайт не открылся."
+    ],
+    "id": "manual-ll-37-3626",
+    "name": "Non-Ideal Communication and the Architecture of the Common Ground",
+    "start": "2027-04-24",
+    "end": "2027-04-25",
+    "notification": null,
+    "notification_text": null,
+    "fee": null,
+    "subject_languages": null,
+    "working_languages": null,
+    "format": "Очный",
+    "website": "https://shaunak-phadnis.github.io/nictacg-2027/",
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/3626/",
+        "label": "LINGUIST List"
+      },
+      {
+        "type": "official",
+        "url": "https://shaunak-phadnis.github.io/nictacg-2027/",
+        "label": "Официальный сайт"
+      },
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/4076/",
+        "label": "LINGUIST List"
+      }
+    ],
+    "history": [],
+    "classification_reason": "Содержательно посвящён формальной семантике, прагматике и архитектуре контекста.",
+    "source_order": [
+      37,
+      3626
+    ],
+    "_review_source": "https://linguistlist.org/issues/37/4076/",
+    "_review_basis": "Поисковая копия нового CFP подтверждает 21 декабря. Страница мероприятия PhilEvents выводит дату начала как дедлайн в шапке; по CFP организаторов срок остаётся 21 декабря. Официальный сайт не открылся."
   },
   "68d7ef29064302cd": {
     "topics": "Теоретические и формальные аспекты языков Восточной и Юго-Восточной Азии: синтаксис, семантика, фонология, морфология, усвоение языка и психолингвистика.",
@@ -4341,20 +4461,26 @@
         "type": "official",
         "url": "https://mfilconf.wordpress.com/",
         "label": "Официальный сайт"
+      },
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/3993/",
+        "label": "LINGUIST List"
       }
     ],
     "history": [],
     "notes": [
-      "Подробная страница LINGUIST List вернула 403; прочитана доступная поисковая копия CFP и официальный сайт. Даты подтверждены сайтом, сроки/правила — поисковой копией, свежесть которой не гарантируется. Срок ответа обозначен TBD; сбор, рабочие и исследуемые языки не установлены."
+      "Подробная страница LINGUIST List вернула 403; прочитана доступная поисковая копия CFP и официальный сайт. Даты подтверждены сайтом, сроки/правила — поисковой копией, свежесть которой не гарантируется. Срок ответа обозначен TBD; сбор, рабочие и исследуемые языки не установлены.",
+      "Повторный CFP и сайт сверены. Срок 17 января и авторские лимиты не изменились, дата ответа ещё не объявлена."
     ],
     "classification": "theory",
     "classification_reason": "Грамматика, общая лингвистика, теория и описание языков.",
-    "checked_at": "2026-11-18",
+    "checked_at": "2026-12-05",
     "verification": "partial",
     "submissions_open": "2026-11-04",
-    "_reviewed_at": "2026-11-18",
-    "_review_source": "https://linguistlist.org/issues/37/3829/",
-    "_review_basis": "Поисковая копия публичного CFP и официальный сайт; прямой пост 403."
+    "_reviewed_at": "2026-12-05",
+    "_review_source": "https://linguistlist.org/issues/37/3993/",
+    "_review_basis": "Повторный CFP и сайт сверены. Срок 17 января и авторские лимиты не изменились, дата ответа ещё не объявлена."
   },
   "manual-ll-37-3828": {
     "id": "manual-ll-37-3828",
@@ -4488,16 +4614,16 @@
     "end": "2027-06-30",
     "location": "Прага, Чехия · Философский факультет Карлова университета",
     "deadline": "2027-01-31",
-    "deadline_at": null,
-    "deadline_timezone": null,
+    "deadline_at": "2027-01-31T23:59:00+01:00",
+    "deadline_timezone": "Europe/Prague",
     "notification": null,
     "notification_text": "Март/апрель 2027; точная дата неизвестна.",
     "fee": null,
     "topics": "Эмпирическое исследование структуры и употребления языка и его методологии. Три параллельные секции: грамматика, корпусная лингвистика и психолингвистика; общей секции не будет.",
     "subject_languages": null,
     "working_languages": "Английский — язык конференции.",
-    "speaker_restrictions": "Прежде всего магистранты старших курсов, аспиранты и постдоки; строгие критерии допуска и лимиты соавторства пока не опубликованы.",
-    "submission_rules": "Доклады и постеры; допускаются завершённые и текущие проекты, в том числе до начала сбора данных. Отдельные CFP трёх секций будут опубликованы позднее; объём и процедура подачи неизвестны.",
+    "speaker_restrictions": "Конференция ориентирована на начинающих исследователей. Не более двух заявок на автора или соавтора, из них не более одной единоличной.",
+    "submission_rules": "Общей секции нет. Тезисы подаются в отдельную секцию (грамматика, корпусная лингвистика или психолингвистика). Анонимные тезисы до 400 слов с указанием объёма, Times New Roman 12 pt. Библиография, формулы, таблицы, рисунки и глоссы примеров не входят в лимит. PDF через OpenReview. Устный доклад или постер.",
     "format": null,
     "website": "https://linguisticsprague.ff.cuni.cz/",
     "sources": [
@@ -4510,20 +4636,26 @@
         "type": "official",
         "url": "https://linguisticsprague.ff.cuni.cz/",
         "label": "Официальный сайт"
+      },
+      {
+        "type": "official",
+        "url": "https://linguisticsprague.ff.cuni.cz/call-for-abstracts.html",
+        "label": "Официальный источник"
       }
     ],
     "history": [],
     "notes": [
-      "Официальная страница и доступная поисковая копия объявления прочитаны; прямой пост 403. Срок 31 января и открытие 23 ноября взяты с сайта. Отдельные правила секций ещё не опубликованы; секции с различающимися условиями не объединяются предположительно. Сбор и формат участия неизвестны."
+      "Официальная страница и доступная поисковая копия объявления прочитаны; прямой пост 403. Срок 31 января и открытие 23 ноября взяты с сайта. Отдельные правила секций ещё не опубликованы; секции с различающимися условиями не объединяются предположительно. Сбор и формат участия неизвестны.",
+      "Официальный CFP открылся и подтверждает отдельные секции с общими правилами и дедлайном. Точный день ответа, взнос и лимиты по статусу не подтверждены."
     ],
     "classification": "theory",
     "classification_reason": "Грамматика, общая лингвистика, теория и описание языков.",
-    "checked_at": "2026-11-18",
-    "verification": "partial",
+    "checked_at": "2026-12-05",
+    "verification": "reviewed",
     "submissions_open": "2026-11-23",
-    "_reviewed_at": "2026-11-18",
-    "_review_source": "https://linguistlist.org/issues/37/3825/",
-    "_review_basis": "Официальный сайт и доступная копия объявления; грамматика и корпусные методы соответствуют широкому критерию."
+    "_reviewed_at": "2026-12-05",
+    "_review_source": "https://linguisticsprague.ff.cuni.cz/call-for-abstracts.html",
+    "_review_basis": "Официальный CFP открылся и подтверждает отдельные секции с общими правилами и дедлайном. Точный день ответа, взнос и лимиты по статусу не подтверждены."
   },
   "manual-ll-37-3820": {
     "id": "manual-ll-37-3820",
@@ -6734,15 +6866,21 @@
         "type": "official",
         "url": "https://easyabs.linguistlist.org/conference/WCCFL45/",
         "label": "Официальная подача EasyAbs"
+      },
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/4040/",
+        "label": "LINGUIST List"
       }
     ],
     "history": [],
     "notes": [
-      "Прочитан полный актуальный EasyAbs: подача до 15 января 2027. Более старый поисковый снимок с 20 декабря не принят за действующий; продление не добавлено без явного объявления. Официальный сайт не открылся, LL 403. Ответ, сбор, исследуемые/рабочие языки и язык тезисов неизвестны."
+      "Прочитан полный актуальный EasyAbs: подача до 15 января 2027. Более старый поисковый снимок с 20 декабря не принят за действующий; продление не добавлено без явного объявления. Официальный сайт не открылся, LL 403. Ответ, сбор, исследуемые/рабочие языки и язык тезисов неизвестны.",
+      "Новый CFP 37.4040 и EasyAbs подтверждают срок 15 января. Текст CFP называет 30 апреля – 1 мая, заголовок 30 апреля – 2 мая. Конфликт сохранён. Основной сайт не открылся."
     ],
     "classification": "theory",
     "classification_reason": "Формальная теория естественного языка.",
-    "checked_at": "2026-11-27",
+    "checked_at": "2026-12-05",
     "verification": "partial",
     "source_order": [
       37,
@@ -6758,9 +6896,9 @@
         "https://easyabs.linguistlist.org/conference/WCCFL45/"
       ]
     },
-    "_reviewed_at": "2026-11-27",
-    "_review_source": "https://linguistlist.org/issues/37/3958/",
-    "_review_basis": "Официальная страница подачи; конфликты дат отмечены, неизвестные поля не предположены."
+    "_reviewed_at": "2026-12-05",
+    "_review_source": "https://linguistlist.org/issues/37/4040/",
+    "_review_basis": "Новый CFP 37.4040 и EasyAbs подтверждают срок 15 января. Текст CFP называет 30 апреля – 1 мая, заголовок 30 апреля – 2 мая. Конфликт сохранён. Основной сайт не открылся."
   },
   "manual-ll-37-3962": {
     "id": "manual-ll-37-3962",
@@ -7138,5 +7276,533 @@
     "_reviewed_at": "2026-11-28",
     "_review_source": "https://linguistlist.org/issues/37/3976/",
     "_review_basis": "Сравнение полного старого CFP и поисковой копии нового: срок 6→15 декабря."
+  },
+  "manual-ll-37-4052": {
+    "id": "manual-ll-37-4052",
+    "name": "Perspectives on Reflexivity and Reference: Between Grammar and Discourse (PREFeR 2027)",
+    "start": "2027-06-03",
+    "end": "2027-06-04",
+    "location": "Грац, Австрия · Грацский университет",
+    "deadline": "2027-01-31",
+    "deadline_at": null,
+    "deadline_timezone": null,
+    "notification": "2027-02-28",
+    "notification_text": null,
+    "fee": null,
+    "topics": "Связывание и дальняя анафора, рефлексивы и интенсификаторы, логофоричность и перспектива, фокус и дискурсивная выделенность. Формальные, экспериментальные, корпусные и сопоставительные работы.",
+    "subject_languages": null,
+    "working_languages": "Английский — язык тезисов. Язык докладов отдельно не указан.",
+    "speaker_restrictions": null,
+    "submission_rules": "Анонимные тезисы на английском до двух страниц A4, включая примеры, рисунки и литературу. Шрифт 12 pt и стандартные поля. Подача через Oxford Abstracts. Доклад 30 минут и обсуждение 10 минут.",
+    "format": null,
+    "website": "https://sites.google.com/view/prefer2027/",
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/4052/",
+        "label": "LINGUIST List"
+      },
+      {
+        "type": "official",
+        "url": "https://sites.google.com/view/prefer2027/call-for-papers",
+        "label": "Официальный источник"
+      }
+    ],
+    "history": [],
+    "notes": [
+      "Официальный CFP подтверждает сроки и очную площадку. PDF открылся только в просмотрщике без текста. Формат тезисов прочитан в поисковой копии организаторского объявления LINGUIST List. Сбор, авторские лимиты и ограничения на исследуемые языки не подтверждены."
+    ],
+    "classification": "theory",
+    "classification_reason": "Содержательный разбор: грамматика, фонология или общая лингвистика.",
+    "checked_at": "2026-12-05",
+    "verification": "partial",
+    "source_order": [
+      37,
+      4052
+    ],
+    "_reviewed_at": "2026-12-05",
+    "_review_source": "https://sites.google.com/view/prefer2027/call-for-papers",
+    "_review_basis": "Официальный CFP подтверждает сроки и очную площадку. PDF открылся только в просмотрщике без текста. Формат тезисов прочитан в поисковой копии организаторского объявления LINGUIST List. Сбор, авторские лимиты и ограничения на исследуемые языки не подтверждены."
+  },
+  "manual-ll-37-4018": {
+    "id": "manual-ll-37-4018",
+    "name": "Minor Finnic Languages 3",
+    "start": "2027-06-10",
+    "end": "2027-06-11",
+    "location": "Тарту, Эстония · Тартуский университет, Институт эстонского и общего языкознания",
+    "deadline": "2027-02-01",
+    "deadline_at": null,
+    "deadline_timezone": null,
+    "notification": "2027-03-01",
+    "notification_text": null,
+    "fee": "Регистрационного взноса нет.",
+    "topics": "Грамматика, фонология, лексика, вариативность, языковые контакты и история малых прибалтийско-финских языков. Прикладные работы вне тематики.",
+    "subject_languages": "Малые прибалтийско-финские языки. Работы о стандартном финском или стандартном эстонском не ожидаются.",
+    "working_languages": "Английский и прибалтийско-финские языки — доклады. Тезисы на английском.",
+    "speaker_restrictions": "Приглашают исследователей любого возраста и этапа карьеры. Авторские лимиты не указаны.",
+    "submission_rules": "Анонимный PDF до 300 слов без литературы, Times New Roman 12 pt, одинарный интервал. В письме указать авторов, аффилиации и язык доклада.",
+    "format": "Очный",
+    "website": "https://sisu.ut.ee/mfl3/",
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/4018/",
+        "label": "LINGUIST List"
+      },
+      {
+        "type": "official",
+        "url": "https://sisu.ut.ee/mfl3/first-circular/",
+        "label": "Официальный источник"
+      }
+    ],
+    "history": [],
+    "notes": [
+      "Полностью прочитан официальный первый циркуляр. Точное время закрытия и лимиты соавторства не указаны."
+    ],
+    "classification": "theory",
+    "classification_reason": "Содержательный разбор: грамматика, фонология или общая лингвистика.",
+    "checked_at": "2026-12-05",
+    "verification": "reviewed",
+    "source_order": [
+      37,
+      4018
+    ],
+    "_reviewed_at": "2026-12-05",
+    "_review_source": "https://sisu.ut.ee/mfl3/first-circular/",
+    "_review_basis": "Полностью прочитан официальный первый циркуляр. Точное время закрытия и лимиты соавторства не указаны."
+  },
+  "manual-ll-37-4056": {
+    "id": "manual-ll-37-4056",
+    "name": "Workshop on Development and Acquisition of Preverbal Syntax and Semantics",
+    "start": "2027-06-14",
+    "end": "2027-06-15",
+    "location": "Бельятерра, Барселона, Испания · Автономный университет Барселоны",
+    "deadline": "2027-02-14",
+    "deadline_at": null,
+    "deadline_timezone": null,
+    "notification": null,
+    "notification_text": "К началу марта 2027 года. Точная дата неизвестна.",
+    "fee": null,
+    "topics": "Раннее усвоение синтаксиса и семантики до начала активной речи, в частности wh-перемещение и квантификация.",
+    "subject_languages": "Особенно приветствуются малоизученные языки.",
+    "working_languages": null,
+    "speaker_restrictions": null,
+    "submission_rules": "Анонимный PDF до 500 слов. Примеры, таблицы, рисунки и литература могут занимать вторую страницу. Сведения об авторах и аффилиации в письме с темой Workshop.",
+    "format": null,
+    "website": null,
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/4056/",
+        "label": "LINGUIST List"
+      }
+    ],
+    "history": [],
+    "notes": [
+      "Прямой пост недоступен. Прочитана поисковая копия. Отдельный официальный сайт и сведения о взносе, рабочих языках и авторских лимитах не найдены."
+    ],
+    "classification": "theory",
+    "classification_reason": "Содержательный разбор: грамматика, фонология или общая лингвистика.",
+    "checked_at": "2026-12-05",
+    "verification": "partial",
+    "source_order": [
+      37,
+      4056
+    ],
+    "_reviewed_at": "2026-12-05",
+    "_review_source": "https://linguistlist.org/issues/37/4056/",
+    "_review_basis": "Прямой пост недоступен. Прочитана поисковая копия. Отдельный официальный сайт и сведения о взносе, рабочих языках и авторских лимитах не найдены."
+  },
+  "manual-ll-37-4051": {
+    "id": "manual-ll-37-4051",
+    "name": "48th International Child Phonology Conference (ICPC 2027)",
+    "start": "2027-06-01",
+    "end": "2027-06-03",
+    "location": "Аликанте, Испания · Университет Аликанте",
+    "deadline": "2027-01-29",
+    "deadline_at": null,
+    "deadline_timezone": null,
+    "notification": "2027-02-15",
+    "notification_text": null,
+    "fee": null,
+    "topics": "Усвоение и развитие детской фонологии, фонетика и языковая вариативность, устная и жестовая речь. Включает типичное и атипичное развитие речи.",
+    "subject_languages": "Приветствуются коренные, миноритарные и малоизученные языки.",
+    "working_languages": null,
+    "speaker_restrictions": "Не более одной презентации в качестве первого автора. Допускается соавторство дополнительных заявок.",
+    "submission_rules": "Тезисы до 300 слов без литературы, 4–7 ключевых слов и предпочтительный формат (доклад или постер).",
+    "format": "Очный",
+    "website": "https://icpc2027.uafg.ua.es/en",
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/4051/",
+        "label": "LINGUIST List"
+      }
+    ],
+    "history": [],
+    "notes": [
+      "Прямой пост и официальный CFP не открылись. Условия взяты из поисковой копии объявления организаторов. Сроки регистрации выступающих и подачи полной статьи не являются сроком тезисов. Сбор, язык и точное время подачи не проверены."
+    ],
+    "classification": "theory",
+    "classification_reason": "Содержательный разбор: грамматика, фонология или общая лингвистика.",
+    "checked_at": "2026-12-05",
+    "verification": "partial",
+    "source_order": [
+      37,
+      4051
+    ],
+    "_reviewed_at": "2026-12-05",
+    "_review_source": "https://linguistlist.org/issues/37/4051/",
+    "_review_basis": "Прямой пост и официальный CFP не открылись. Условия взяты из поисковой копии объявления организаторов. Сроки регистрации выступающих и подачи полной статьи не являются сроком тезисов. Сбор, язык и точное время подачи не проверены."
+  },
+  "manual-ll-37-4050": {
+    "id": "manual-ll-37-4050",
+    "name": "Edinburgh Linguistics and English Language Postgraduate Conference 2027",
+    "start": "2027-06-02",
+    "end": "2027-06-04",
+    "location": "Эдинбург, Великобритания · Эдинбургский университет",
+    "deadline": "2027-02-02",
+    "deadline_at": null,
+    "deadline_timezone": null,
+    "notification": null,
+    "notification_text": null,
+    "fee": null,
+    "topics": "Все области лингвистики, философии языка и лингвистической антропологии, кроме методики преподавания. Доклады рассчитаны на общелингвистическую аудиторию.",
+    "subject_languages": null,
+    "working_languages": null,
+    "speaker_restrictions": "Участвовать с докладом или постером приглашают нынешних студентов послевузовских программ и недавних выпускников. Лимиты соавторства неизвестны.",
+    "submission_rules": "Тезисы до 500 слов без таблиц, литературы и примеров через EasyAbs. Доклад 20 минут и 10 минут обсуждения либо постер.",
+    "format": null,
+    "website": "https://pgc.lel.ed.ac.uk/",
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/4050/",
+        "label": "LINGUIST List"
+      },
+      {
+        "type": "official",
+        "url": "https://pgc.lel.ed.ac.uk/",
+        "label": "Официальный источник"
+      }
+    ],
+    "history": [],
+    "notes": [
+      "Официальный сайт подтверждает тематику, условия выступающих и правила. Дедлайн взят из поисковой копии объявления. Сбор, срок ответа и языки не подтверждены."
+    ],
+    "classification": "theory",
+    "classification_reason": "Содержательный разбор: грамматика, фонология или общая лингвистика.",
+    "checked_at": "2026-12-05",
+    "verification": "partial",
+    "source_order": [
+      37,
+      4050
+    ],
+    "_reviewed_at": "2026-12-05",
+    "_review_source": "https://pgc.lel.ed.ac.uk/",
+    "_review_basis": "Официальный сайт подтверждает тематику, условия выступающих и правила. Дедлайн взят из поисковой копии объявления. Сбор, срок ответа и языки не подтверждены."
+  },
+  "manual-ll-37-4031": {
+    "id": "manual-ll-37-4031",
+    "name": "New Perspectives on Prosody: Typology, Interfaces, and Linguistic Diversity",
+    "start": "2027-04-19",
+    "end": "2027-04-19",
+    "location": "Оксфорд, Великобритания · Сомервильский колледж",
+    "deadline": "2027-01-08",
+    "deadline_at": null,
+    "deadline_timezone": null,
+    "notification": "2027-02-01",
+    "notification_text": null,
+    "fee": null,
+    "topics": "Типология просодии, тон и интонация, границы фраз, взаимодействие просодии с грамматикой и дискурсом. Приветствуются полевые и корпусные исследования.",
+    "subject_languages": "Особенно приветствуются тоновые, исчезающие и малоописанные языки.",
+    "working_languages": null,
+    "speaker_restrictions": null,
+    "submission_rules": "Тезисы до 300 слов без примеров и списка литературы. Подача через EasyChair.",
+    "format": null,
+    "website": "https://easychair.org/cfp/npp2027",
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/4031/",
+        "label": "LINGUIST List"
+      },
+      {
+        "type": "official",
+        "url": "https://easychair.org/cfp/npp2027",
+        "label": "Официальный источник"
+      }
+    ],
+    "history": [],
+    "notes": [
+      "Прочитан публичный CFP организаторов на EasyChair. Сбор, язык выступлений и тезисов, авторские лимиты и точное время закрытия неизвестны."
+    ],
+    "classification": "theory",
+    "classification_reason": "Содержательный разбор: грамматика, фонология или общая лингвистика.",
+    "checked_at": "2026-12-05",
+    "verification": "reviewed",
+    "source_order": [
+      37,
+      4031
+    ],
+    "_reviewed_at": "2026-12-05",
+    "_review_source": "https://easychair.org/cfp/npp2027",
+    "_review_basis": "Прочитан публичный CFP организаторов на EasyChair. Сбор, язык выступлений и тезисов, авторские лимиты и точное время закрытия неизвестны."
+  },
+  "manual-ll-37-4030": {
+    "id": "manual-ll-37-4030",
+    "name": "Linguistics Prague 2027: Grammar Section",
+    "start": "2027-06-28",
+    "end": "2027-06-30",
+    "location": "Прага, Чехия · Философский факультет Карлова университета",
+    "deadline": "2027-01-31",
+    "deadline_at": "2027-01-31T23:59:00+01:00",
+    "deadline_timezone": "Europe/Prague",
+    "notification": null,
+    "notification_text": "Март–апрель 2027. Точная дата неизвестна.",
+    "fee": null,
+    "topics": "Эмпирическая морфология, синтаксис, семантика, прагматика и фонология. Корпусные и экспериментальные методы изучения грамматики.",
+    "subject_languages": "Языковых ограничений нет, приветствуются сопоставления.",
+    "working_languages": "Английский — язык конференции.",
+    "speaker_restrictions": "Конференция ориентирована на начинающих исследователей. Не более двух заявок на автора или соавтора, из них не более одной единоличной.",
+    "submission_rules": "Анонимные тезисы до 400 слов с указанием объёма, Times New Roman 12 pt. Библиография, формулы, таблицы, рисунки и глоссы примеров не входят в лимит. PDF через OpenReview. Устный доклад или постер.",
+    "format": null,
+    "website": "https://linguisticsprague.ff.cuni.cz/call-for-abstracts.html",
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/4030/",
+        "label": "LINGUIST List"
+      },
+      {
+        "type": "official",
+        "url": "https://linguisticsprague.ff.cuni.cz/call-for-abstracts.html",
+        "label": "Официальный источник"
+      }
+    ],
+    "history": [],
+    "notes": [
+      "Официальный CFP открылся и подтверждает отдельные секции с общими правилами и дедлайном. Точный день ответа, взнос и лимиты по статусу не подтверждены."
+    ],
+    "classification": "theory",
+    "classification_reason": "Содержательный разбор: грамматика, фонология или общая лингвистика.",
+    "checked_at": "2026-12-05",
+    "verification": "reviewed",
+    "source_order": [
+      37,
+      4030
+    ],
+    "_reviewed_at": "2026-12-05",
+    "_review_source": "https://linguisticsprague.ff.cuni.cz/call-for-abstracts.html",
+    "_review_basis": "Официальный CFP открылся и подтверждает отдельные секции с общими правилами и дедлайном. Точный день ответа, взнос и лимиты по статусу не подтверждены."
+  },
+  "manual-ll-37-4029": {
+    "id": "manual-ll-37-4029",
+    "name": "Linguistics Prague 2027: Corpus Section",
+    "start": "2027-06-28",
+    "end": "2027-06-30",
+    "location": "Прага, Чехия · Философский факультет Карлова университета",
+    "deadline": "2027-01-31",
+    "deadline_at": "2027-01-31T23:59:00+01:00",
+    "deadline_timezone": "Europe/Prague",
+    "notification": null,
+    "notification_text": "Март–апрель 2027. Точная дата неизвестна.",
+    "fee": null,
+    "topics": "Корпусная методология, количественный анализ текстов, дискурс и вариативность, новые корпуса и цифровые средства анализа.",
+    "subject_languages": null,
+    "working_languages": "Английский — язык конференции.",
+    "speaker_restrictions": "Конференция ориентирована на начинающих исследователей. Не более двух заявок на автора или соавтора, из них не более одной единоличной.",
+    "submission_rules": "Анонимные тезисы до 400 слов с указанием объёма, Times New Roman 12 pt. Библиография, формулы, таблицы, рисунки и глоссы примеров не входят в лимит. PDF через OpenReview. Устный доклад или постер.",
+    "format": null,
+    "website": "https://linguisticsprague.ff.cuni.cz/call-for-abstracts.html",
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/4029/",
+        "label": "LINGUIST List"
+      },
+      {
+        "type": "official",
+        "url": "https://linguisticsprague.ff.cuni.cz/call-for-abstracts.html",
+        "label": "Официальный источник"
+      }
+    ],
+    "history": [],
+    "notes": [
+      "Официальный CFP открылся и подтверждает отдельные секции с общими правилами и дедлайном. Точный день ответа, взнос и лимиты по статусу не подтверждены."
+    ],
+    "classification": "mixed",
+    "classification_reason": "Корпусная лингвистика широкого профиля, включая прикладные работы. Чисто технический NLP вне основного фокуса.",
+    "checked_at": "2026-12-05",
+    "verification": "reviewed",
+    "source_order": [
+      37,
+      4029
+    ],
+    "_reviewed_at": "2026-12-05",
+    "_review_source": "https://linguisticsprague.ff.cuni.cz/call-for-abstracts.html",
+    "_review_basis": "Официальный CFP открылся и подтверждает отдельные секции с общими правилами и дедлайном. Точный день ответа, взнос и лимиты по статусу не подтверждены."
+  },
+  "manual-ll-37-4028": {
+    "id": "manual-ll-37-4028",
+    "name": "Linguistics Prague 2027: Psycholinguistics Section",
+    "start": "2027-06-28",
+    "end": "2027-06-30",
+    "location": "Прага, Чехия · Философский факультет Карлова университета",
+    "deadline": "2027-01-31",
+    "deadline_at": "2027-01-31T23:59:00+01:00",
+    "deadline_timezone": "Europe/Prague",
+    "notification": null,
+    "notification_text": "Март–апрель 2027. Точная дата неизвестна.",
+    "fee": null,
+    "topics": "Эмпирическая психолингвистика: обработка предложений и лексики, восприятие и порождение речи, усвоение, многоязычие и мультимодальность.",
+    "subject_languages": null,
+    "working_languages": "Английский — язык конференции.",
+    "speaker_restrictions": "Конференция ориентирована на начинающих исследователей. Не более двух заявок на автора или соавтора, из них не более одной единоличной.",
+    "submission_rules": "Анонимные тезисы до 400 слов с указанием объёма, Times New Roman 12 pt. Библиография, формулы, таблицы, рисунки и глоссы примеров не входят в лимит. PDF через OpenReview. Устный доклад или постер.",
+    "format": null,
+    "website": "https://linguisticsprague.ff.cuni.cz/call-for-abstracts.html",
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/4028/",
+        "label": "LINGUIST List"
+      },
+      {
+        "type": "official",
+        "url": "https://linguisticsprague.ff.cuni.cz/call-for-abstracts.html",
+        "label": "Официальный источник"
+      }
+    ],
+    "history": [],
+    "notes": [
+      "Официальный CFP открылся и подтверждает отдельные секции с общими правилами и дедлайном. Точный день ответа, взнос и лимиты по статусу не подтверждены."
+    ],
+    "classification": "mixed",
+    "classification_reason": "Психолингвистика широкого профиля, а не специализированная нейролингвистика.",
+    "checked_at": "2026-12-05",
+    "verification": "reviewed",
+    "source_order": [
+      37,
+      4028
+    ],
+    "_reviewed_at": "2026-12-05",
+    "_review_source": "https://linguisticsprague.ff.cuni.cz/call-for-abstracts.html",
+    "_review_basis": "Официальный CFP открылся и подтверждает отдельные секции с общими правилами и дедлайном. Точный день ответа, взнос и лимиты по статусу не подтверждены."
+  },
+  "487c6b3811030ce9": {
+    "id": "487c6b3811030ce9",
+    "name": "4th International Conference on Tone and Intonation",
+    "start": "2027-05-27",
+    "end": "2027-05-29",
+    "location": "Гонконг · Китайский университет Гонконга",
+    "deadline": "2026-12-20",
+    "deadline_at": "2026-12-20T23:59:59-12:00",
+    "deadline_timezone": "Etc/GMT+12",
+    "notification": "2027-02-15",
+    "notification_text": null,
+    "fee": "Без регистрационного сбора; проезд и проживание за счёт участников",
+    "topics": "Универсальное и специфическое в системах тона и интонации, их фонетика, фонология, типология, вариативность и интерфейсы с семантикой и прагматикой.",
+    "subject_languages": "Языки мира; особое внимание межъязыковым сравнениям, диалектам и многоязычию",
+    "working_languages": null,
+    "speaker_restrictions": "Одна заявка первым автором, число соавторских работ не ограничено. Для каждой работы нужна отдельная регистрация.",
+    "submission_rules": "Анонимный PDF через Microsoft CMT, до двух страниц A4 (одна основного текста, одна для иллюстраций и литературы), до пяти ключевых слов. Двойное слепое рецензирование.",
+    "format": "Очный",
+    "website": "https://ling.cuhk.edu.hk/tai2027/",
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/2997/",
+        "label": "LINGUIST List"
+      },
+      {
+        "type": "official",
+        "url": "https://ling.cuhk.edu.hk/tai2027/",
+        "label": "Сайт конференции"
+      },
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/2265/",
+        "label": "LINGUIST List"
+      },
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/3989/",
+        "label": "LINGUIST List"
+      },
+      {
+        "type": "official",
+        "url": "https://ling.cuhk.edu.hk/tai2027/submission.html",
+        "label": "Официальный источник"
+      }
+    ],
+    "history": [
+      {
+        "field": "deadline",
+        "old": "2026-12-06",
+        "new": "2026-12-20",
+        "type": "extended",
+        "observed_at": "2026-12-05",
+        "source": "https://ling.cuhk.edu.hk/tai2027/submission.html"
+      }
+    ],
+    "notes": [
+      "Ограничения на авторов, языки выступлений и сбор не проверены полностью. Отсутствие сведений не означает отсутствие ограничений.",
+      "Официальный CFP подтверждает продление с 6 до 20 декабря AoE, ответ 15 февраля и формат подачи. Рабочие языки не указаны."
+    ],
+    "classification": "theory",
+    "classification_reason": "По названию и рубрикам объявления; смешанные конференции отмечаются отдельно.",
+    "checked_at": "2026-12-05",
+    "verification": "reviewed",
+    "source_order": [
+      37,
+      2997
+    ],
+    "_reviewed_at": "2026-12-05",
+    "_review_source": "https://ling.cuhk.edu.hk/tai2027/submission.html",
+    "_review_basis": "Официальный CFP подтверждает продление с 6 до 20 декабря AoE, ответ 15 февраля и формат подачи. Рабочие языки не указаны."
+  },
+  "70e52f189ac6fe24": {
+    "id": "70e52f189ac6fe24",
+    "name": "Workshop at SLE 2027: Lexical and Derived Antonymy Across Languages – Typological, Morphosyntactic, and Semantic Perspectives",
+    "start": "2027-08-25",
+    "end": "2027-08-28",
+    "location": "Кошице, Словакия",
+    "deadline": "2026-11-10",
+    "deadline_at": null,
+    "deadline_timezone": null,
+    "notification": null,
+    "notification_text": null,
+    "fee": null,
+    "topics": "Лексическая и морфологически производная антонимия: взаимодействие словообразования с распределением значений, типологическое сравнение и корпусные данные.",
+    "subject_languages": "Языки разных семей и структурных типов.",
+    "working_languages": null,
+    "speaker_restrictions": null,
+    "submission_rules": "Предварительные тезисы до 100 слов, 4–5 ключевых слов и аффилиация к 10 ноября. Если предложение воркшопа примут, участники подают тезисы до 500 слов к 15 января.",
+    "format": null,
+    "website": "https://societaslinguistica.eu/sle2027/",
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/3385/",
+        "label": "LINGUIST List"
+      }
+    ],
+    "history": [],
+    "notes": [
+      "Ограничения на авторов, языки выступлений и сбор не проверены полностью. Отсутствие сведений не означает отсутствие ограничений.",
+      "Полные правила взяты из поисковой копии CFP. Общий сайт SLE открыт, отдельное продление воркшопа не подтверждено. Условный второй этап не заменяет предварительный дедлайн."
+    ],
+    "classification": "theory",
+    "classification_reason": "По названию и рубрикам объявления; смешанные конференции отмечаются отдельно.",
+    "checked_at": "2026-12-05",
+    "verification": "partial",
+    "source_order": [
+      37,
+      3385
+    ],
+    "_reviewed_at": "2026-12-05",
+    "_review_source": "https://linguistlist.org/issues/37/3385/",
+    "_review_basis": "Полные правила взяты из поисковой копии CFP. Общий сайт SLE открыт, отдельное продление воркшопа не подтверждено. Условный второй этап не заменяет предварительный дедлайн."
   }
 }
