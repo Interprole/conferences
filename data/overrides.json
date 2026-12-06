@@ -999,7 +999,79 @@
   "538af70074ac4fb0": {
     "classification": "mixed",
     "classification_reason": "Смежная или смешанная тематика.",
-    "_reviewed_at": "2026-11-03"
+    "_reviewed_at": "2026-12-06",
+    "id": "538af70074ac4fb0",
+    "name": "18th International Cognitive Linguistics Conference",
+    "start": "2027-08-20",
+    "end": "2027-08-24",
+    "location": "Эрланген, Германия · Эрлангенский университет имени Фридриха и Александра",
+    "deadline": "2026-12-08",
+    "deadline_at": null,
+    "deadline_timezone": null,
+    "notification": null,
+    "notification_text": "Ориентировочно 15 марта 2027.",
+    "fee": "Обычный взнос 350 EUR, ранний 295 EUR. Члены ICLA: 290/240 EUR. Сниженные тарифы для аспирантов и участников из стран соответствующей категории: 265/200 EUR, для членов ICLA 215/170 EUR. Сотрудники FAU и студенты бакалавриата и магистратуры: 50 EUR.",
+    "topics": "Когнитивные и конструкционные подходы к языку, включая грамматику конструкций, семантику, типологию, дискурс и методы исследования языка и познания.",
+    "subject_languages": null,
+    "working_languages": "Английский — язык конференции.",
+    "speaker_restrictions": "Не более двух тезисов. В портале Converia указано не более одной заявки первым автором, тогда как текст второго CFP формулирует лимит иначе.",
+    "submission_rules": "Анонимный PDF до 500 слов без примеров и литературы, максимум три страницы. Шрифт 12 pt, интервал 1,15, до пяти ключевых слов. Подача через Converia. Указать доклад, постер или оба варианта, а для тематической секции — её название.",
+    "format": null,
+    "website": "https://www.iclc18.fau.de/",
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/2556/",
+        "label": "LINGUIST List"
+      },
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/4039/",
+        "label": "LINGUIST List · второй CFP, поисковая копия"
+      },
+      {
+        "type": "official",
+        "url": "https://www.iclc18.fau.de/wp-content/uploads/sites/22/2026/08/ICLC18_1st-call-for-papers-and-theme-sessions.pdf#page=1",
+        "label": "Первый официальный CFP"
+      },
+      {
+        "type": "official",
+        "url": "https://www.iclc18.fau.de/",
+        "label": "Официальный источник"
+      },
+      {
+        "type": "official",
+        "url": "https://express.converia.de/frontend/index.php?folder_id=12804",
+        "label": "Портал подачи"
+      },
+      {
+        "type": "official",
+        "url": "https://www.iclc18.fau.de/practical-information/registration/",
+        "label": "Тарифы"
+      }
+    ],
+    "history": [
+      {
+        "field": "deadline",
+        "old": "2026-12-01",
+        "new": "2026-12-08",
+        "type": "extended",
+        "observed_at": "2026-12-06",
+        "source": "https://www.iclc18.fau.de/"
+      }
+    ],
+    "notes": [
+      "Ограничения на авторов, языки выступлений и сбор не проверены полностью. Отсутствие сведений не означает отсутствие ограничений.",
+      "Первый официальный CFP называет 1 декабря. Официальный сайт, Converia и второй CFP устанавливают 8 декабря. Час закрытия не указан. Текст CFP и портал расходятся в лимите первых авторств. Предварительные воркшопы идут 18–20 августа, основная конференция 20–24 августа."
+    ],
+    "checked_at": "2026-12-06",
+    "verification": "partial",
+    "source_order": [
+      37,
+      2556
+    ],
+    "_review_source": "https://www.iclc18.fau.de/",
+    "_review_basis": "Первый официальный CFP называет 1 декабря. Официальный сайт, Converia и второй CFP устанавливают 8 декабря. Час закрытия не указан. Текст CFP и портал расходятся в лимите первых авторств. Предварительные воркшопы идут 18–20 августа, основная конференция 20–24 августа."
   },
   "838cf57c2305807c": {
     "classification": "theory",
@@ -2036,12 +2108,117 @@
   "52740270834843df": {
     "classification": "theory",
     "classification_reason": "Широкий критерий: грамматика, описание языков, типология и общая лингвистика; корпусные методы не исключают теоретическую тематику.",
-    "_reviewed_at": "2026-11-03"
+    "_reviewed_at": "2026-12-06",
+    "id": "52740270834843df",
+    "name": "The English Linguistic Society of Japan 20th International Spring Forum",
+    "start": "2027-05-22",
+    "end": "2027-05-23",
+    "location": "Кобе, Япония · Университет Кобе, второй кампус Роккодай",
+    "deadline": "2026-12-08",
+    "deadline_at": "2026-12-08T23:59:00+09:00",
+    "deadline_timezone": "Asia/Tokyo",
+    "notification": null,
+    "notification_text": "Начиная с 18 января 2027 года.",
+    "fee": "2000 JPY для членов ELSJ, 5000 JPY для остальных, 3000 JPY для студентов без членства.",
+    "topics": "Описание и теория английского, общая теория языка и сопоставление английского с другими языками. Включает фонологию, морфологию, синтаксис, семантику, прагматику и корпусную грамматику.",
+    "subject_languages": "Английский, в том числе в сопоставлении с другими языками, особенно японским.",
+    "working_languages": null,
+    "speaker_restrictions": "До двух работ на участника, не более одной первым автором. Работы в рамках воркшопов в этот лимит не входят. Членство оговорено отдельно для журнальной публикации и конкурса.",
+    "submission_rules": "Анонимный PDF: до двух страниц для тезисов и до трёх для предложения воркшопа, включая литературу и таблицы. Шрифт 12 pt, A4 или Letter, поля 1 дюйм. Указать одну или две области. Параллельная подача в другие конференции или издания исключена.",
+    "format": null,
+    "website": "https://elsj.jp/about-the-elsj-spring-forum/elsj-spring-forum-calls-guidelines-visa-information/#call",
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/2839/",
+        "label": "LINGUIST List"
+      },
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/4014/",
+        "label": "LINGUIST List · поисковая копия"
+      },
+      {
+        "type": "official",
+        "url": "https://elsj.jp/about-the-elsj-spring-forum/elsj-spring-forum-calls-guidelines-visa-information/",
+        "label": "Официальный CFP"
+      }
+    ],
+    "history": [
+      {
+        "field": "deadline",
+        "old": "2026-12-01",
+        "new": "2026-12-08",
+        "type": "extended",
+        "observed_at": "2026-12-06",
+        "source": "https://elsj.jp/about-the-elsj-spring-forum/elsj-spring-forum-calls-guidelines-visa-information/"
+      }
+    ],
+    "notes": [
+      "Ограничения на авторов, языки выступлений и сбор не проверены полностью. Отсутствие сведений не означает отсутствие ограничений.",
+      "Общество прямо продлило срок с 1 до 8 декабря 23:59 JST. Сверены взнос и правила. Рабочие языки и язык тезисов отдельно не указаны."
+    ],
+    "checked_at": "2026-12-06",
+    "verification": "reviewed",
+    "source_order": [
+      37,
+      2839
+    ],
+    "_review_source": "https://elsj.jp/about-the-elsj-spring-forum/elsj-spring-forum-calls-guidelines-visa-information/",
+    "_review_basis": "Общество прямо продлило срок с 1 до 8 декабря 23:59 JST. Сверены взнос и правила. Рабочие языки и язык тезисов отдельно не указаны."
   },
   "f76f86344a91cc44": {
     "classification": "theory",
     "classification_reason": "Широкий критерий: грамматика, описание языков, типология и общая лингвистика; корпусные методы не исключают теоретическую тематику.",
-    "_reviewed_at": "2026-11-03"
+    "_reviewed_at": "2026-12-06",
+    "id": "f76f86344a91cc44",
+    "name": "Theme Session at ICLC18: Iconicity Between Specificity and Universality Across Languages and Modalities",
+    "start": "2027-08-20",
+    "end": "2027-08-24",
+    "location": "Эрланген, Германия · Эрлангенский университет имени Фридриха и Александра",
+    "deadline": "2026-12-08",
+    "deadline_at": null,
+    "deadline_timezone": null,
+    "notification": null,
+    "notification_text": "По общему графику ICLC18 ориентировочно 15 марта 2027.",
+    "fee": "Обычный взнос 350 EUR, ранний 295 EUR. Члены ICLA: 290/240 EUR. Сниженные тарифы для аспирантов и участников из стран соответствующей категории: 265/200 EUR, для членов ICLA 215/170 EUR. Сотрудники FAU и студенты бакалавриата и магистратуры: 50 EUR.",
+    "topics": "Иконичность в устных и жестовых языках: устойчивые межъязыковые соответствия формы и значения, звукосимволизм и идеофоны, языковая и модальная специфика.",
+    "subject_languages": "Устные и жестовые языки в межъязыковой и межмодальной перспективе.",
+    "working_languages": "Английский — язык конференции.",
+    "speaker_restrictions": "Не более двух тезисов. В портале Converia указано не более одной заявки первым автором, тогда как текст второго CFP формулирует лимит иначе.",
+    "submission_rules": "Анонимный PDF до 500 слов без примеров и литературы, максимум три страницы. Шрифт 12 pt, интервал 1,15, до пяти ключевых слов. Подача через Converia. Выбрать TS10 при подаче и указать название секции в тезисах. В секции только устные доклады (20 минут и 5 минут обсуждения).",
+    "format": null,
+    "website": "https://www.iclc18.fau.de/academic-program/theme-sessions/#ts10-iconicity-between-specificity-and-universality-across-languages-and-modalities",
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/3569/",
+        "label": "LINGUIST List"
+      },
+      {
+        "type": "official",
+        "url": "https://www.iclc18.fau.de/academic-program/theme-sessions/#ts10-iconicity-between-specificity-and-universality-across-languages-and-modalities",
+        "label": "Официальный источник"
+      },
+      {
+        "type": "official",
+        "url": "https://www.iclc18.fau.de/practical-information/registration/",
+        "label": "Тарифы"
+      }
+    ],
+    "history": [],
+    "notes": [
+      "Ограничения на авторов, языки выступлений и сбор не проверены полностью. Отсутствие сведений не означает отсутствие ограничений.",
+      "Официальный список подтверждает принятие TS10 и самостоятельный устный формат. Дедлайн 8 декабря совпадает с уже сохранённым. Отдельный день секции и точное время закрытия не указаны."
+    ],
+    "checked_at": "2026-12-06",
+    "verification": "partial",
+    "source_order": [
+      37,
+      3569
+    ],
+    "_review_source": "https://www.iclc18.fau.de/academic-program/theme-sessions/#ts10-iconicity-between-specificity-and-universality-across-languages-and-modalities",
+    "_review_basis": "Официальный список подтверждает принятие TS10 и самостоятельный устный формат. Дедлайн 8 декабря совпадает с уже сохранённым. Отдельный день секции и точное время закрытия не указаны."
   },
   "47d33231258160f7": {
     "classification": "theory",
@@ -7804,5 +7981,414 @@
     "_reviewed_at": "2026-12-05",
     "_review_source": "https://linguistlist.org/issues/37/3385/",
     "_review_basis": "Полные правила взяты из поисковой копии CFP. Общий сайт SLE открыт, отдельное продление воркшопа не подтверждено. Условный второй этап не заменяет предварительный дедлайн."
+  },
+  "b1a60549f5b2b227": {
+    "id": "b1a60549f5b2b227",
+    "name": "11th Conference of the International Society for Gesture Studies",
+    "start": "2027-12-14",
+    "end": "2027-12-16",
+    "location": "Гонконг",
+    "deadline": "2026-12-16",
+    "deadline_at": "2026-12-16T23:59:00+08:00",
+    "deadline_timezone": "Asia/Hong_Kong",
+    "notification": null,
+    "notification_text": "К началу апреля 2027 года.",
+    "fee": null,
+    "topics": "Жесты и мультимодальность: связь жестов со значением, языком, познанием и социальным взаимодействием, а также методы, технологии и экология жестовой коммуникации.",
+    "subject_languages": null,
+    "working_languages": null,
+    "speaker_restrictions": "До трёх тезисов на выступающего. Первое авторство допустимо один раз для индивидуального доклада или постера, дополнительное первое авторство возможно в тематической панели.",
+    "submission_rules": "Анонимные тезисы до 350 слов без литературы через портал организаторов. Для панели единый документ: обоснование до 250 слов и до пяти тезисов по 150 слов. Повтор уже представленных тезисов не допускается.",
+    "format": null,
+    "website": "https://events.polyu.edu.hk/isgs2027/home",
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/2309/",
+        "label": "LINGUIST List"
+      },
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/4013/",
+        "label": "LINGUIST List · поисковая копия"
+      },
+      {
+        "type": "official",
+        "url": "https://events.polyu.edu.hk/isgs2027/abstractcollection",
+        "label": "Официальный CFP"
+      }
+    ],
+    "history": [
+      {
+        "field": "deadline",
+        "old": "2026-11-30",
+        "new": "2026-12-16",
+        "type": "extended",
+        "observed_at": "2026-12-06",
+        "source": "https://events.polyu.edu.hk/isgs2027/abstractcollection"
+      }
+    ],
+    "notes": [
+      "Ограничения на авторов, языки выступлений и сбор не проверены полностью. Отсутствие сведений не означает отсутствие ограничений.",
+      "Официальный CFP устанавливает 16 декабря 23:59 по Гонконгу вместо 30 ноября. Размер взноса не указан, объявлены ограниченные студенческие освобождения. Указан перевод на International Sign. Перечень рабочих языков и отдельная страница места не подтверждены."
+    ],
+    "classification": "mixed",
+    "classification_reason": "Жестовая и мультимодальная коммуникация сочетается с широкими технологическими и социальными направлениями.",
+    "checked_at": "2026-12-06",
+    "verification": "partial",
+    "source_order": [
+      37,
+      2309
+    ],
+    "_reviewed_at": "2026-12-06",
+    "_review_source": "https://events.polyu.edu.hk/isgs2027/abstractcollection",
+    "_review_basis": "Официальный CFP устанавливает 16 декабря 23:59 по Гонконгу вместо 30 ноября. Размер взноса не указан, объявлены ограниченные студенческие освобождения. Указан перевод на International Sign. Перечень рабочих языков и отдельная страница места не подтверждены."
+  },
+  "03e1db0aee10e353": {
+    "id": "03e1db0aee10e353",
+    "name": "Gestures in Motion: Hands That Carry Worlds",
+    "start": "2027-09-28",
+    "end": "2027-10-02",
+    "location": "Швебиш-Гмюнд, Германия · Педагогический университет Швебиш-Гмюнда",
+    "deadline": "2026-12-07",
+    "deadline_at": null,
+    "deadline_timezone": null,
+    "notification": "2026-12-15",
+    "notification_text": null,
+    "fee": null,
+    "topics": "Жесты и миграция: жестовые репертуары в языковом контакте, лексикография эмблем, цифровая коммуникация, способы выражения идентичности и мультимодальный анализ.",
+    "subject_languages": null,
+    "working_languages": "Английский — язык тезисов. Язык докладов отдельно не указан.",
+    "speaker_restrictions": null,
+    "submission_rules": "PDF на 300–500 слов без литературы, с названием, сведениями об авторах, аффилиациями, 3–5 ключевыми словами и кратким академическим CV. Подать организаторам по электронной почте.",
+    "format": null,
+    "website": "https://www.semiotik.eu/signs-in-motion-2027?lang=en",
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/3419/",
+        "label": "LINGUIST List"
+      },
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/4041/",
+        "label": "LINGUIST List · прямой пост недоступен"
+      },
+      {
+        "type": "other",
+        "url": "https://list.sigdial.org/empathy/thread/XNBDGGKGL5M2DQX24SCS7I27RISYFPXW",
+        "label": "Публичное продление от организаторов в SIGdial"
+      },
+      {
+        "type": "official",
+        "url": "https://www.semiotik.eu/signs-in-motion-2027?lang=en",
+        "label": "Сайт основного конгресса"
+      }
+    ],
+    "history": [
+      {
+        "field": "deadline",
+        "old": "2026-11-30",
+        "new": "2026-12-07",
+        "type": "extended",
+        "observed_at": "2026-12-06",
+        "source": "https://list.sigdial.org/empathy/thread/XNBDGGKGL5M2DQX24SCS7I27RISYFPXW"
+      }
+    ],
+    "notes": [
+      "Ограничения на авторов, языки выступлений и сбор не проверены полностью. Отсутствие сведений не означает отсутствие ограничений.",
+      "Полный исходный пост указывает 30 ноября. Организаторы продлили срок до 7 декабря и указали ответ 15 декабря 2026 года. Год ответа в исходном объявлении был 2027, использован исправленный год из нового CFP. Даты относятся ко всему конгрессу. День панели и величина взноса неизвестны."
+    ],
+    "classification": "mixed",
+    "classification_reason": "Лингвистика жестов и языковых контактов в междисциплинарной панели по семиотике миграции.",
+    "checked_at": "2026-12-06",
+    "verification": "partial",
+    "source_order": [
+      37,
+      3419
+    ],
+    "_reviewed_at": "2026-12-06",
+    "_review_source": "https://list.sigdial.org/empathy/thread/XNBDGGKGL5M2DQX24SCS7I27RISYFPXW",
+    "_review_basis": "Полный исходный пост указывает 30 ноября. Организаторы продлили срок до 7 декабря и указали ответ 15 декабря 2026 года. Год ответа в исходном объявлении был 2027, использован исправленный год из нового CFP. Даты относятся ко всему конгрессу. День панели и величина взноса неизвестны."
+  },
+  "b01ce361fa8940cd": {
+    "id": "b01ce361fa8940cd",
+    "name": "7th International Conference on Tense, Aspect and Modality in L2",
+    "start": "2027-09-23",
+    "end": "2027-09-24",
+    "location": "Йена, Германия · Йенский университет имени Фридриха Шиллера",
+    "deadline": "2026-12-31",
+    "deadline_at": null,
+    "deadline_timezone": null,
+    "notification": "2027-03-01",
+    "notification_text": null,
+    "fee": "Студенты 90 EUR при ранней регистрации, затем 100 EUR. Обычный тариф 130 EUR при ранней регистрации, затем 150 EUR. Ужин отдельно 49 EUR.",
+    "topics": "Время, вид, модальность и эвиденциальность в усвоении второго и последующих языков. Корпусные и экспериментальные методы, межъязыковое влияние и вопросы преподавания.",
+    "subject_languages": "Вторые и последующие языки, включая наследные и миноритарные. Конкретный список не задан.",
+    "working_languages": null,
+    "speaker_restrictions": "Допускается более одной заявки от автора. Особенно приветствуются аспиранты и начинающие исследователи. Верхний лимит не указан.",
+    "submission_rules": "Тезисы оригинальной неопубликованной работы до 500 слов вместе с заголовком и литературой. Анонимизация и ссылки по APA 7. Подача через Indico на доклад или постер.",
+    "format": null,
+    "website": "https://www.taml2.uni-jena.de",
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/3057/",
+        "label": "LINGUIST List"
+      },
+      {
+        "type": "official",
+        "url": "https://www.gw.uni-jena.de/en/103026/call-for-papers",
+        "label": "Официальный CFP"
+      },
+      {
+        "type": "official",
+        "url": "https://www.gw.uni-jena.de/en/102960/dates-fees",
+        "label": "Даты и взносы"
+      }
+    ],
+    "history": [],
+    "notes": [
+      "Ограничения на авторов, языки выступлений и сбор не проверены полностью. Отсутствие сведений не означает отсутствие ограничений.",
+      "Официальные страницы подтверждают срок 31 декабря, ответ 1 марта и взносы. Точное время подачи, языки тезисов и докладов не указаны."
+    ],
+    "classification": "theory",
+    "classification_reason": "По названию и рубрикам объявления; смешанные конференции отмечаются отдельно.",
+    "checked_at": "2026-12-06",
+    "verification": "reviewed",
+    "source_order": [
+      37,
+      3057
+    ],
+    "_reviewed_at": "2026-12-06",
+    "_review_source": "https://www.gw.uni-jena.de/en/103026/call-for-papers",
+    "_review_basis": "Официальные страницы подтверждают срок 31 декабря, ответ 1 марта и взносы. Точное время подачи, языки тезисов и докладов не указаны."
+  },
+  "223f350931df436a": {
+    "id": "223f350931df436a",
+    "name": "15th Mediterranean Morphology Meeting",
+    "start": "2027-09-16",
+    "end": "2027-09-18",
+    "location": "Альмерия, Испания · Университет Альмерии",
+    "deadline": null,
+    "deadline_at": null,
+    "deadline_timezone": null,
+    "notification": null,
+    "notification_text": null,
+    "fee": null,
+    "topics": "Морфология разных теоретических направлений. Тематическая секция о ядре и периферии морфологических образований, а также открытая секция по морфологии.",
+    "subject_languages": null,
+    "working_languages": null,
+    "speaker_restrictions": null,
+    "submission_rules": null,
+    "format": null,
+    "website": null,
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/3387/",
+        "label": "LINGUIST List"
+      }
+    ],
+    "history": [],
+    "notes": [
+      "Ограничения на авторов, языки выступлений и сбор не проверены полностью. Отсутствие сведений не означает отсутствие ограничений.",
+      "Полностью прочитан исходный анонс 37.3387. Организаторы подтвердили 16–18 сентября и темы секций, CFP ещё не опубликован. Отдельный сайт, сроки подачи и ответа, взнос и правила неизвестны."
+    ],
+    "classification": "theory",
+    "classification_reason": "По названию и рубрикам объявления; смешанные конференции отмечаются отдельно.",
+    "checked_at": "2026-12-06",
+    "verification": "partial",
+    "source_order": [
+      37,
+      3387
+    ],
+    "_reviewed_at": "2026-12-06",
+    "_review_source": "https://linguistlist.org/issues/37/3387/",
+    "_review_basis": "Полностью прочитан исходный анонс 37.3387. Организаторы подтвердили 16–18 сентября и темы секций, CFP ещё не опубликован. Отдельный сайт, сроки подачи и ответа, взнос и правила неизвестны."
+  },
+  "b872ac881f801033": {
+    "id": "b872ac881f801033",
+    "name": "Workshop at SLE 2027 - The Fringes of Voice: Rare, Non-Prototypical, and Understudied Phenomena in Voice Marking",
+    "start": "2027-08-25",
+    "end": "2027-08-28",
+    "location": "Кошице, Словакия",
+    "deadline": "2026-11-10",
+    "deadline_at": null,
+    "deadline_timezone": null,
+    "notification": null,
+    "notification_text": "К 15 декабря 2026 года при принятии предложения воркшопа.",
+    "fee": null,
+    "topics": "Редкие и непрототипические явления в маркировании залога, связь с валентностью, синкретизм, синхронная и историческая типология.",
+    "subject_languages": null,
+    "working_languages": null,
+    "speaker_restrictions": null,
+    "submission_rules": "Для первоначального предложения — короткие тезисы оригинальной неопубликованной работы до 100 слов без литературы, в Word и PDF. При принятии воркшопа участникам предложат подать полные тезисы до 500 слов к 15 января 2027.",
+    "format": null,
+    "website": "https://societaslinguistica.eu/sle2027/workshop-proposals-call-for-abstracts/",
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/3423/",
+        "label": "LINGUIST List"
+      }
+    ],
+    "history": [],
+    "notes": [
+      "Ограничения на авторов, языки выступлений и сбор не проверены полностью. Отсутствие сведений не означает отсутствие ограничений.",
+      "Прямой пост недоступен, правила прочитаны в поисковой копии организаторского CFP. Подтверждения продления первоначального срока 10 ноября нет. Второй, условный этап не заменяет 10 ноября."
+    ],
+    "classification": "theory",
+    "classification_reason": "По названию и рубрикам объявления; смешанные конференции отмечаются отдельно.",
+    "checked_at": "2026-12-06",
+    "verification": "partial",
+    "source_order": [
+      37,
+      3423
+    ],
+    "_reviewed_at": "2026-12-06",
+    "_review_source": "https://linguistlist.org/issues/37/3423/",
+    "_review_basis": "Прямой пост недоступен, правила прочитаны в поисковой копии организаторского CFP. Подтверждения продления первоначального срока 10 ноября нет. Второй, условный этап не заменяет 10 ноября."
+  },
+  "manual-ll-37-4017": {
+    "id": "manual-ll-37-4017",
+    "name": "9th Vielfaltslinguistik Conference",
+    "start": "2027-06-03",
+    "end": "2027-06-04",
+    "location": "Фрайбург-им-Брайсгау, Германия · Фрайбургский институт перспективных исследований",
+    "deadline": "2027-01-31",
+    "deadline_at": null,
+    "deadline_timezone": null,
+    "notification": null,
+    "notification_text": "К концу февраля 2027 года.",
+    "fee": null,
+    "topics": "Языковое разнообразие, сравнительное и полевое языкознание. Принимаются работы по любым темам в этих областях.",
+    "subject_languages": null,
+    "working_languages": "Английский и немецкий — языки докладов. Язык тезисов отдельно не указан.",
+    "speaker_restrictions": "Основная аудитория — сравнительные и полевые лингвисты из немецкоязычных стран. Приглашение открыто шире, авторские лимиты не указаны.",
+    "submission_rules": "PDF до 500 слов без библиографии через электронную почту организаторов.",
+    "format": null,
+    "website": "https://uni-freiburg.de/frias/vielfaltslinguistik/",
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/4017/",
+        "label": "LINGUIST List · поисковая копия"
+      },
+      {
+        "type": "official",
+        "url": "https://uni-freiburg.de/frias/vielfaltslinguistik/",
+        "label": "Официальный источник"
+      }
+    ],
+    "history": [],
+    "notes": [
+      "Полная официальная страница подтверждает даты, языки докладов и правила. Дата для слушателей 1 мая отдельная. Взнос и точное время закрытия не указаны."
+    ],
+    "classification": "theory",
+    "classification_reason": "Сравнительное, полевое и описательное языкознание.",
+    "checked_at": "2026-12-06",
+    "verification": "reviewed",
+    "source_order": [
+      37,
+      4017
+    ],
+    "_reviewed_at": "2026-12-06",
+    "_review_source": "https://uni-freiburg.de/frias/vielfaltslinguistik/",
+    "_review_basis": "Полная официальная страница подтверждает даты, языки докладов и правила. Дата для слушателей 1 мая отдельная. Взнос и точное время закрытия не указаны."
+  },
+  "manual-ll-37-4048": {
+    "id": "manual-ll-37-4048",
+    "name": "Lavender Languages and Linguistics 33",
+    "start": "2027-09-08",
+    "end": "2027-09-10",
+    "location": "Гамбург, Германия · Гамбургский университет, Философская башня",
+    "deadline": "2027-02-01",
+    "deadline_at": null,
+    "deadline_timezone": null,
+    "notification": null,
+    "notification_text": "В середине апреля 2027 года по письменному CFP.",
+    "fee": null,
+    "topics": "Язык, гендер и сексуальность. Лингвистика и лингвистическая антропология, включая эмпирические исследования, социолингвистику и критические подходы.",
+    "subject_languages": null,
+    "working_languages": "Английский — язык конференции.",
+    "speaker_restrictions": "Одна заявка первым автором и одна в соавторстве по всем форматам суммарно. Короткий формат — для незавершённых проектов студентов и начинающих исследователей.",
+    "submission_rules": "Анонимный PDF через EasyAbs. Доклад или постер до 350 слов, короткое сообщение до 150, панель из 3–6 выступлений (обоснование до 500 слов, каждый тезис до 350). Все лимиты без литературы.",
+    "format": "Очный",
+    "website": "https://www.lavlang33.uni-hamburg.de/home.html",
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/4048/",
+        "label": "LINGUIST List · поисковая копия"
+      },
+      {
+        "type": "other",
+        "url": "https://www.gendercampus.ch/public/user_upload/LavLang33_Call_for_Papers.pdf",
+        "label": "CFP организаторов, копия Gendercampus"
+      }
+    ],
+    "history": [],
+    "notes": [
+      "Официальный сайт не открылся. Письменный CFP организаторов доступен в публичной копии и указывает ответ в середине апреля. Ранний анонс называл 31 марта. Величина взноса пока неизвестна, предусмотрены ограниченные освобождения."
+    ],
+    "classification": "mixed",
+    "classification_reason": "Социолингвистика и лингвистическая антропология языка, гендера и сексуальности.",
+    "checked_at": "2026-12-06",
+    "verification": "partial",
+    "source_order": [
+      37,
+      4048
+    ],
+    "_reviewed_at": "2026-12-06",
+    "_review_source": "https://www.gendercampus.ch/public/user_upload/LavLang33_Call_for_Papers.pdf",
+    "_review_basis": "Официальный сайт не открылся. Письменный CFP организаторов доступен в публичной копии и указывает ответ в середине апреля. Ранний анонс называл 31 марта. Величина взноса пока неизвестна, предусмотрены ограниченные освобождения."
+  },
+  "manual-ll-37-4047": {
+    "id": "manual-ll-37-4047",
+    "name": "LingCologne 2027",
+    "start": "2027-06-10",
+    "end": "2027-06-11",
+    "location": "Кёльн, Германия · Кёльнский университет",
+    "deadline": null,
+    "deadline_at": null,
+    "deadline_timezone": null,
+    "notification": null,
+    "notification_text": null,
+    "fee": null,
+    "topics": "Координация в общении: сотрудничество, жесты, мультимодальность и жестовые языки, нейрокогнитивная адаптация и взаимодействие человека с ИИ.",
+    "subject_languages": null,
+    "working_languages": null,
+    "speaker_restrictions": null,
+    "submission_rules": null,
+    "format": "Очный",
+    "website": "https://lingcologne.uni-koeln.de/en/home",
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/4047/",
+        "label": "LINGUIST List · поисковая копия"
+      },
+      {
+        "type": "official",
+        "url": "https://lingcologne.uni-koeln.de/en/home",
+        "label": "Официальный источник"
+      }
+    ],
+    "history": [],
+    "notes": [
+      "Прочитан официальный анонс. Организаторы планируют CFP постеров в январе 2027 года. Дедлайн, взнос, язык выступлений и правила подачи пока неизвестны."
+    ],
+    "classification": "mixed",
+    "classification_reason": "Междисциплинарные исследования общения, включая конверсационный анализ и жестовые языки.",
+    "checked_at": "2026-12-06",
+    "verification": "partial",
+    "source_order": [
+      37,
+      4047
+    ],
+    "_reviewed_at": "2026-12-06",
+    "_review_source": "https://lingcologne.uni-koeln.de/en/home",
+    "_review_basis": "Прочитан официальный анонс. Организаторы планируют CFP постеров в январе 2027 года. Дедлайн, взнос, язык выступлений и правила подачи пока неизвестны."
   }
 }
