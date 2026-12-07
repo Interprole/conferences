@@ -2963,22 +2963,79 @@
     "deadline": "2026-12-05",
     "deadline_at": null,
     "deadline_timezone": null,
-    "notification": "2027-01-15",
-    "notification_text": "15 января 2027",
+    "notification": "2027-02-15",
+    "notification_text": "15 февраля 2027 по актуальной странице организаторов.",
     "topics": "Фонетическая, фонологическая и просодическая вариативность английского и её связи с лексикой, прагматикой и морфосинтаксисом; социальные и региональные континуумы, восприятие вариативности и усвоение.",
     "subject_languages": "Разновидности английского языка.",
     "working_languages": "Английский.",
     "speaker_restrictions": null,
     "submission_rules": "Заявки на устные доклады через сайт Sciencesconf; 25 минут доклада и 10 минут обсуждения. Лимит объёма тезисов в доступном новом посте не указан.",
-    "history": [],
-    "notes": [
-      "Прочитана актуальная поисковая копия полного поста 37.3673 и официальной страницы. Дедлайн 5 декабря 2026 подтверждён без изменения; сбор и ограничения соавторства неизвестны."
+    "history": [
+      {
+        "field": "notification",
+        "old": "2027-01-15",
+        "new": "2027-02-15",
+        "type": "changed",
+        "observed_at": "2026-12-07",
+        "source": "https://pac2027.sciencesconf.org/?forward-action=index&forward-controller=index&lang=en"
+      }
     ],
-    "verification": "reviewed",
-    "checked_at": "2026-11-12",
+    "notes": [
+      "Прочитана актуальная поисковая копия полного поста 37.3673 и официальной страницы. Дедлайн 5 декабря 2026 подтверждён без изменения; сбор и ограничения соавторства неизвестны.",
+      "Официальные английская и французская версии показывают слипшиеся даты подачи «5 января 5 декабря 2027». Отдельного однозначного подтверждения продления не найдено, в базе сохранён прежний срок 5 декабря 2026 года. На сайте ясно указан новый срок ответа 15 февраля. Подтверждённое продление не засчитано."
+    ],
+    "verification": "partial",
+    "checked_at": "2026-12-07",
     "classification": "theory",
-    "_reviewed_at": "2026-11-12",
-    "_review_basis": "Ручная проверка полного объявления и доступного официального CFP/страницы; источники и ограничения указаны в записи."
+    "_reviewed_at": "2026-12-07",
+    "_review_basis": "Официальные английская и французская версии показывают слипшиеся даты подачи «5 января 5 декабря 2027». Отдельного однозначного подтверждения продления не найдено, в базе сохранён прежний срок 5 декабря 2026 года. На сайте ясно указан новый срок ответа 15 февраля. Подтверждённое продление не засчитано.",
+    "id": "18f07390400f40c0",
+    "name": "PAC 2027 - Spoken English Varieties: Continua, Boundaries, and Meaning",
+    "start": "2027-06-17",
+    "end": "2027-06-18",
+    "fee": null,
+    "format": null,
+    "website": "https://pac2027.sciencesconf.org/",
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/3074/",
+        "label": "LINGUIST List"
+      },
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/3673/",
+        "label": "LINGUIST List · новый CFP"
+      },
+      {
+        "type": "official",
+        "url": "https://pac2027.sciencesconf.org/?forward-action=index&forward-controller=index&lang=en",
+        "label": "Официальный CFP"
+      }
+    ],
+    "classification_reason": "По названию и рубрикам объявления; смешанные конференции отмечаются отдельно.",
+    "source_order": [
+      37,
+      3074
+    ],
+    "date_conflict": {
+      "field": "deadline",
+      "retained": "2026-12-05",
+      "values": [
+        {
+          "date": "2026-12-05",
+          "source": "https://linguistlist.org/issues/37/3074/",
+          "context": "Прежний CFP и старый снимок официальной страницы."
+        },
+        {
+          "date": "2027-01-05",
+          "source": "https://pac2027.sciencesconf.org/?forward-action=index&forward-controller=index&lang=en",
+          "context": "В свежем тексте сайта рядом с «December 5th» появилось «January 5th», но даты слиты."
+        }
+      ],
+      "note": "Календарный срок сохранён до однозначного подтверждения продления."
+    },
+    "_review_source": "https://pac2027.sciencesconf.org/?forward-action=index&forward-controller=index&lang=en"
   },
   "667dcc96b25768b0": {
     "location": "Беркли, Калифорния, США · Калифорнийский университет в Беркли",
@@ -3368,7 +3425,7 @@
     "deadline_at": null,
     "deadline_timezone": null,
     "notification": "2027-02-07",
-    "notification_text": "February 7, 2027",
+    "notification_text": "7 февраля 2027.",
     "fee": null,
     "topics": "Формальные подходы к синтаксису, семантике и прагматике восточносредиземноморских разновидностей; диалектология, корпусные исследования и сохранение языков.",
     "subject_languages": "Разновидности арабского, иврит, языки Кипра и Мальты, ладино, арамейский, сирийский, диалекты турецкого и другие языки региона.",
@@ -3379,7 +3436,8 @@
     "classification": "theory",
     "classification_reason": "По названию и рубрикам объявления; смешанные конференции отмечаются отдельно.",
     "notes": [
-      "Официальный сайт подтверждает общий период 6–8 мая. В основном тексте нового поста названы 6–7 мая, тогда как заголовок поста и официальный сайт указывают 6–8 мая; расхождение сохранено в date_conflict. Двухдневная основная программа и воркшоп о диалектах Кипра описаны вместе; отдельные даты и условия подачи воркшопа ещё не установлены. Сбор будет объявлен позднее; рабочие языки, ограничения соавторства и часовой пояс дедлайна «midnight» неизвестны."
+      "Официальный сайт подтверждает общий период 6–8 мая. В основном тексте нового поста названы 6–7 мая, тогда как заголовок поста и официальный сайт указывают 6–8 мая; расхождение сохранено в date_conflict. Двухдневная основная программа и воркшоп о диалектах Кипра описаны вместе; отдельные даты и условия подачи воркшопа ещё не установлены. Сбор будет объявлен позднее; рабочие языки, ограничения соавторства и часовой пояс дедлайна «midnight» неизвестны.",
+      "EasyAbs повторно подтвердил 7 декабря и анонимные тезисы до 500 слов без литературы. Указана полночь, а часовой пояс и граница суток не разъяснены. Сайт конференции не открылся. Отдельный срок кипрского воркшопа не установлен, конфликт дат 6–7/6–8 мая сохранён."
     ],
     "history": [],
     "sources": [
@@ -3397,14 +3455,19 @@
         "type": "linguistlist",
         "url": "https://linguistlist.org/issues/37/3770/",
         "label": "LINGUIST List"
+      },
+      {
+        "type": "official",
+        "url": "https://easyabs.linguistlist.org/conference/MiddleSea27/",
+        "label": "Официальный CFP и форма подачи"
       }
     ],
-    "verification": "reviewed",
-    "checked_at": "2026-11-14",
+    "verification": "partial",
+    "checked_at": "2026-12-07",
     "website": "https://middleseaconference-netizen.github.io/conference-website/",
-    "_reviewed_at": "2026-11-14",
-    "_review_basis": "Полный пост 37.3770, официальный CFP и страница регистрации; ручной анализ. Общее мероприятие и отдельная программа не смешиваются.",
-    "_review_source": "https://middleseaconference-netizen.github.io/conference-website/",
+    "_reviewed_at": "2026-12-07",
+    "_review_basis": "EasyAbs повторно подтвердил 7 декабря и анонимные тезисы до 500 слов без литературы. Указана полночь, а часовой пояс и граница суток не разъяснены. Сайт конференции не открылся. Отдельный срок кипрского воркшопа не установлен, конфликт дат 6–7/6–8 мая сохранён.",
+    "_review_source": "https://easyabs.linguistlist.org/conference/MiddleSea27/",
     "date_conflict": {
       "field": "end",
       "retained": "2027-05-08",
@@ -3420,7 +3483,15 @@
           "context": "общие даты на официальном сайте и в заголовке поста"
         }
       ]
-    }
+    },
+    "id": "38d45e0ebf052bfb",
+    "name": "Our Great Middle Sea: Formal Explorations of Eastern Mediterranean Varieties",
+    "start": "2027-05-06",
+    "end": "2027-05-08",
+    "source_order": [
+      37,
+      2499
+    ]
   },
   "06a1e2479aaf0d8a": {
     "location": "Зальцбург, Австрия · секция 50-й Австрийской лингвистической конференции (ÖLT)",
@@ -4475,17 +4546,57 @@
     "submissions_open": "2026-12-01",
     "notification": "2027-02-15",
     "notification_text": null,
-    "location": "Вена, Австрия",
+    "location": "Вена, Австрия · Австрийская академия наук",
     "topics": "Вариативность ротических звуков /r/: производство и восприятие, фонологический статус, социофонетика, диахрония, усвоение L1/L2 и сандхи.",
     "subject_languages": "Языки мира; исследования одного языка, языковой семьи и межъязыковые сопоставления ротических звуков.",
     "notes": [
-      "Полный пост 37.2095 содержит предварительный график: открытие 1 декабря, подача 31 января, ответ 15 февраля. Официальный сайт не открылся, поэтому график не удалось независимо подтвердить; правила, сбор, рабочие языки и авторские лимиты неизвестны."
+      "Полный пост 37.2095 содержит предварительный график: открытие 1 декабря, подача 31 января, ответ 15 февраля. Официальный сайт не открылся, поэтому график не удалось независимо подтвердить; правила, сбор, рабочие языки и авторские лимиты неизвестны.",
+      "Новый CFP и страницы Австрийской академии наук подтверждают срок 31 января и ответ 15 февраля. Регистрация до 5 марта отдельная. Домен r-atics9.org не открылся, оргвзнос, часовой пояс закрытия и авторские лимиты не указаны."
     ],
-    "verification": "partial",
-    "checked_at": "2026-11-17",
-    "_reviewed_at": "2026-11-17",
-    "_review_source": "https://linguistlist.org/issues/37/2095/",
-    "_review_basis": "Полный пост, включая график в основном тексте; официальный сайт недоступен."
+    "verification": "reviewed",
+    "checked_at": "2026-12-07",
+    "_reviewed_at": "2026-12-07",
+    "_review_source": "https://www.oeaw.ac.at/isf/aktuelles/veranstaltungen/r-atics9",
+    "_review_basis": "Новый CFP и страницы Австрийской академии наук подтверждают срок 31 января и ответ 15 февраля. Регистрация до 5 марта отдельная. Домен r-atics9.org не открылся, оргвзнос, часовой пояс закрытия и авторские лимиты не указаны.",
+    "id": "335c9c01dc973550",
+    "name": "'R-atics: An International Workshop for All Researchers Working on the Variation of /r/ Within and Between Languages",
+    "start": "2027-06-02",
+    "end": "2027-06-04",
+    "fee": null,
+    "working_languages": "Английский — язык тезисов. Язык докладов отдельно не указан.",
+    "speaker_restrictions": null,
+    "submission_rules": "PDF на английском до 500 слов основного текста по шаблону организаторов. Библиографию, примеры и иллюстрации можно вынести на отдельную страницу. Times New Roman 12 pt, одинарный интервал, поля 1 дюйм. Подача через EasyChair с тремя ключевыми словами и выбором доклада, постера или обоих форматов. Устное выступление 20 + 10 минут.",
+    "format": "Очный",
+    "website": "https://www.r-atics9.org/",
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/2095/",
+        "label": "LINGUIST List"
+      },
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/4092/",
+        "label": "LINGUIST List · новый CFP, поисковая копия"
+      },
+      {
+        "type": "official",
+        "url": "https://www.oeaw.ac.at/isf/aktuelles/veranstaltungen/r-atics9",
+        "label": "CFP Австрийской академии наук"
+      },
+      {
+        "type": "official",
+        "url": "https://www.oeaw.ac.at/isf/aktuelles/veranstaltungen/r-atics9/deadlines",
+        "label": "Официальные сроки"
+      }
+    ],
+    "history": [],
+    "classification": "theory",
+    "classification_reason": "По названию и рубрикам объявления; смешанные конференции отмечаются отдельно.",
+    "source_order": [
+      37,
+      2095
+    ]
   },
   "9590a591fde8521f": {
     "location": "Тайбэй, Тайвань · Национальный педагогический университет Тайваня, корпус образования, конференц-зал 202",
@@ -5493,29 +5604,40 @@
     "_review_basis": "Ручное чтение полного официального объявления; неизвестное сохранено null."
   },
   "1056d55b82521022": {
-    "deadline": "2026-12-06",
+    "deadline": "2026-12-08",
     "deadline_at": null,
-    "deadline_timezone": null,
-    "notification": "2027-02-19",
-    "notification_text": "Решения 19 февраля 2027 по текущему официальному календарю.",
+    "deadline_timezone": "America/Los_Angeles",
+    "notification": "2027-02-15",
+    "notification_text": "По текущему календарю: первые решения и отзывы 15 января, доработанные тезисы к 1 февраля, окончательные решения 15 февраля 2027.",
     "location": "Дейвис, Калифорния, США · Калифорнийский университет в Дейвисе",
     "topics": "Все области исследования иранских языков: грамматика, фонетика/фонология, типология, документация, историческое языкознание и смежные методы.",
     "subject_languages": "Иранские языки; особенно приветствуются недостаточно описанные и исчезающие разновидности.",
-    "submission_rules": "Анонимные тезисы до 1000 слов без примеров, таблиц и графиков; данные должны быть минимальными. Подача через OpenReview по официальной ссылке.",
+    "submission_rules": "Анонимные тезисы до 1000 слов без примеров, таблиц и графиков, объём данных должен быть минимальным. Подача через OpenReview по ссылке организаторов. Использование генеративных моделей при подготовке тезисов декларируется отдельным кратким примечанием вне лимита.",
     "notes": [
       "Официальный сайт прямо сообщает Abstract Submission Deadline Extended to Dec 6. Прежний пост 37.3132 сохраняет 20 ноября и ответ 15 февраля; актуальный календарь задаёт 6 декабря и решения 19 февраля, изменения сохранены в истории.",
       "Сбор, языки тезисов/выступлений и авторские лимиты не найдены. Ссылка регистрации ведёт на некорректный адрес http://s; не используется. OpenReview показывает только Loading, дополнительные ограничения платформы не прочитаны.",
-      "На сайте названы воркшопы Defining Definiteness и Iranian Languages, Fieldwork, Typology, and Technology; отдельные полные CFP, даты и условия не опубликованы в прочитанном тексте, самостоятельные сроки не предполагаются."
+      "На сайте названы воркшопы Defining Definiteness и Iranian Languages, Fieldwork, Typology, and Technology; отдельные полные CFP, даты и условия не опубликованы в прочитанном тексте, самостоятельные сроки не предполагаются.",
+      "Организаторы прямо продлили подачу с 6 до 8 декабря, указав Midnight Pacific Time. Точное время сброшено, поскольку не указано, какую границу суток понимать под полуночью. Нижняя таблица сохраняет старый дедлайн и показывает два этапа решения. Новое объявление допускает подачу для исследователей, проживающих в Иране, пока организаторы настраивают процедуру участия. Самостоятельные CFP воркшопов всё ещё не опубликованы."
     ],
     "date_conflict": {
-      "field": "notification",
-      "linguistlist": "2027-02-15",
-      "official": "2027-02-19",
-      "source": "https://www.iranianlinguistics.com/",
-      "note": "Предпочтён текущий календарь организаторов; прежний пост не обновлён."
+      "field": "deadline",
+      "retained": "2026-12-08",
+      "values": [
+        {
+          "date": "2026-12-06",
+          "source": "https://www.iranianlinguistics.com/",
+          "context": "Старый срок в таблице."
+        },
+        {
+          "date": "2026-12-08",
+          "source": "https://www.iranianlinguistics.com/",
+          "context": "Новое объявление о продлении выше таблицы."
+        }
+      ],
+      "note": "Новый срок из явного объявления. Объявление говорит Midnight Pacific Time, но не уточняет границу суток."
     },
     "verification": "partial",
-    "checked_at": "2026-11-21",
+    "checked_at": "2026-12-07",
     "sources": [
       {
         "type": "linguistlist",
@@ -5544,11 +5666,42 @@
         "type": "changed",
         "observed_at": "2026-11-21",
         "source": "https://www.iranianlinguistics.com/"
+      },
+      {
+        "field": "deadline",
+        "old": "2026-12-06",
+        "new": "2026-12-08",
+        "type": "extended",
+        "observed_at": "2026-12-07",
+        "source": "https://www.iranianlinguistics.com/"
+      },
+      {
+        "field": "notification",
+        "old": "2027-02-19",
+        "new": "2027-02-15",
+        "type": "changed",
+        "observed_at": "2026-12-07",
+        "source": "https://www.iranianlinguistics.com/"
       }
     ],
-    "_reviewed_at": "2026-11-21",
+    "_reviewed_at": "2026-12-07",
     "_review_source": "https://www.iranianlinguistics.com/",
-    "_review_basis": "Полный официальный сайт и прежний пост прочитаны; явное продление и изменённый календарь."
+    "_review_basis": "Организаторы прямо продлили подачу с 6 до 8 декабря, указав Midnight Pacific Time. Точное время сброшено, поскольку не указано, какую границу суток понимать под полуночью. Нижняя таблица сохраняет старый дедлайн и показывает два этапа решения. Новое объявление допускает подачу для исследователей, проживающих в Иране, пока организаторы настраивают процедуру участия. Самостоятельные CFP воркшопов всё ещё не опубликованы.",
+    "id": "1056d55b82521022",
+    "name": "5th North American Conference in Iranian Linguistics",
+    "start": "2027-04-22",
+    "end": "2027-04-25",
+    "fee": null,
+    "working_languages": null,
+    "speaker_restrictions": null,
+    "format": null,
+    "website": "https://www.iranianlinguistics.com/",
+    "classification": "theory",
+    "classification_reason": "По названию и рубрикам объявления; смешанные конференции отмечаются отдельно.",
+    "source_order": [
+      37,
+      3132
+    ]
   },
   "a32ba404609e08fa": {
     "location": "Неймеген, Нидерланды · Университет Радбауда, башня Эразма, E9.18",
@@ -8390,5 +8543,246 @@
     "_reviewed_at": "2026-12-06",
     "_review_source": "https://lingcologne.uni-koeln.de/en/home",
     "_review_basis": "Прочитан официальный анонс. Организаторы планируют CFP постеров в январе 2027 года. Дедлайн, взнос, язык выступлений и правила подачи пока неизвестны."
+  },
+  "8c3b854014bd8e2f": {
+    "id": "8c3b854014bd8e2f",
+    "name": "Sailing through Words. Maritime Technical Terminology from Antiquity to the Middle Ages",
+    "start": "2026-12-10",
+    "end": "2026-12-11",
+    "location": "Трир, Германия · Трирский университет",
+    "deadline": "2026-10-10",
+    "deadline_at": null,
+    "deadline_timezone": null,
+    "notification": "2026-10-20",
+    "notification_text": null,
+    "fee": null,
+    "topics": "Историческая морская терминология, её образование и распространение в судостроении, мореплавании, торговле и управлении. Сопоставление от античности до Средневековья.",
+    "subject_languages": null,
+    "working_languages": null,
+    "speaker_restrictions": null,
+    "submission_rules": "Тезисы около 250 слов без библиографии через электронную почту организаторов. Отбор научным комитетом.",
+    "format": "Очно и онлайн",
+    "website": "https://transmare.uni-trier.de/cfp-workshop-sailing-through-words-maritime-technical-terminology-from-antiquity-to-the-middle-ages/",
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/2871/",
+        "label": "LINGUIST List"
+      },
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/4099/",
+        "label": "LINGUIST List · новый пост недоступен"
+      },
+      {
+        "type": "official",
+        "url": "https://transmare.uni-trier.de/cfp-workshop-sailing-through-words-maritime-technical-terminology-from-antiquity-to-the-middle-ages/",
+        "label": "Официальный источник"
+      },
+      {
+        "type": "other",
+        "url": "https://www.propylaeum.de/blog/artikel/2026/09/18/call-for-papers-sailing-through-words-maritime-technical-terminology-from-antiquity-to-the-middle-ages",
+        "label": "Копия CFP на Propylaeum"
+      }
+    ],
+    "history": [],
+    "notes": [
+      "Ограничения на авторов, языки выступлений и сбор не проверены полностью. Отсутствие сведений не означает отсутствие ограничений.",
+      "Сверены исходный CFP Трирского университета и объявление о программе Propylaeum. Срок тезисов остался 10 октября. Новая регистрация касается слушателей. Языки докладов, взнос и лимиты соавторства не подтверждены."
+    ],
+    "classification": "mixed",
+    "classification_reason": "Историческая лексикология и терминология в сочетании с филологией и историей морских технологий.",
+    "checked_at": "2026-12-07",
+    "verification": "reviewed",
+    "source_order": [
+      37,
+      2871
+    ],
+    "_reviewed_at": "2026-12-07",
+    "_review_source": "https://transmare.uni-trier.de/cfp-workshop-sailing-through-words-maritime-technical-terminology-from-antiquity-to-the-middle-ages/",
+    "_review_basis": "Сверены исходный CFP Трирского университета и объявление о программе Propylaeum. Срок тезисов остался 10 октября. Новая регистрация касается слушателей. Языки докладов, взнос и лимиты соавторства не подтверждены."
+  },
+  "manual-ll-37-4094": {
+    "id": "manual-ll-37-4094",
+    "name": "12th Brno Conference on Linguistics Studies in English 2027",
+    "start": "2027-09-06",
+    "end": "2027-09-07",
+    "location": "Брно, Чехия · Педагогический факультет Университета Масарика",
+    "deadline": "2027-04-20",
+    "deadline_at": null,
+    "deadline_timezone": null,
+    "notification": "2027-06-01",
+    "notification_text": null,
+    "fee": "100 EUR / 2500 CZK до 15 июля, 130 EUR / 3250 CZK по обычному тарифу до 15 августа.",
+    "topics": "Изменение значения при переносе между жанрами и медиа, прагматика и анализ дискурса, корпусные исследования, вариативность и прикладные вопросы английского.",
+    "subject_languages": "Английский, включая межъязыковые сопоставления английской коммуникации.",
+    "working_languages": "Английский — рабочий язык.",
+    "speaker_restrictions": null,
+    "submission_rules": "В регистрационной форме указать название и приложить тезисы на 200–250 слов с предметом исследования, методами и данными. Доклад 20 минут и 10 минут обсуждения.",
+    "format": "Очный",
+    "website": "https://bclse.ped.muni.cz/",
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/4094/",
+        "label": "LINGUIST List · поисковая копия"
+      },
+      {
+        "type": "official",
+        "url": "https://bclse.ped.muni.cz/call-for-papers",
+        "label": "Официальный CFP"
+      }
+    ],
+    "history": [],
+    "notes": [
+      "Прочитаны официальный CFP и поисковая копия LINGUIST List. Дата заявки на доклад подтверждена отдельно от оплаты. Авторские лимиты и точное время подачи не указаны."
+    ],
+    "classification": "mixed",
+    "classification_reason": "Общелингвистические исследования английского сочетаются с прикладными и педагогическими секциями.",
+    "checked_at": "2026-12-07",
+    "verification": "reviewed",
+    "source_order": [
+      37,
+      4094
+    ],
+    "_reviewed_at": "2026-12-07",
+    "_review_source": "https://bclse.ped.muni.cz/call-for-papers",
+    "_review_basis": "Прочитаны официальный CFP и поисковая копия LINGUIST List. Дата заявки на доклад подтверждена отдельно от оплаты. Авторские лимиты и точное время подачи не указаны."
+  },
+  "manual-ll-37-4098": {
+    "id": "manual-ll-37-4098",
+    "name": "Expectations, Emotions and Evaluations in Language",
+    "start": "2027-06-10",
+    "end": "2027-06-11",
+    "location": "Тюбинген, Германия",
+    "deadline": "2027-01-10",
+    "deadline_at": "2027-01-10T23:59:00+01:00",
+    "deadline_timezone": "Europe/Berlin",
+    "notification": "2027-01-24",
+    "notification_text": null,
+    "fee": "Для принятых докладчиков, сохраняющих статус аспиранта, организаторы покрывают проживание и расходы воркшопа, включая питание. Проезд за свой счёт. Другие тарифы неизвестны.",
+    "topics": "Ожидания, эмоции и оценочность в языке: миративность, экспрессивность, модальные частицы, просодия и развитие соответствующих конструкций. Формальные, функциональные и эмпирические подходы.",
+    "subject_languages": "Любые языки по CFP.",
+    "working_languages": "Английский — рабочий язык.",
+    "speaker_restrictions": "CFP адресован аспирантам. Для компенсации расходов нужно сохранять статус аспиранта на момент мероприятия. Лимиты соавторства не указаны.",
+    "submission_rules": "Тезисы 300–500 слов без примеров и списка литературы отправляются организаторам. На выступление вместе с обсуждением 45 минут.",
+    "format": null,
+    "website": null,
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/4098/",
+        "label": "LINGUIST List · поисковая копия"
+      }
+    ],
+    "history": [],
+    "notes": [
+      "Прямой пост не открылся. Даты, ограничения и точное время подачи прочитаны в полной поисковой копии организаторского CFP. Отдельный официальный сайт и язык тезисов не подтверждены."
+    ],
+    "classification": "theory",
+    "classification_reason": "Содержательное исследование грамматики, семантики или вариативности языка.",
+    "checked_at": "2026-12-07",
+    "verification": "partial",
+    "source_order": [
+      37,
+      4098
+    ],
+    "_reviewed_at": "2026-12-07",
+    "_review_source": "https://linguistlist.org/issues/37/4098/",
+    "_review_basis": "Прямой пост не открылся. Даты, ограничения и точное время подачи прочитаны в полной поисковой копии организаторского CFP. Отдельный официальный сайт и язык тезисов не подтверждены."
+  },
+  "manual-ll-37-4073": {
+    "id": "manual-ll-37-4073",
+    "name": "Workshop on the Effects of Multilingualism on Language Learning and Cognition",
+    "start": "2027-09-09",
+    "end": "2027-09-10",
+    "location": "Утрехт, Нидерланды · Утрехтский университет",
+    "deadline": "2027-02-28",
+    "deadline_at": null,
+    "deadline_timezone": null,
+    "notification": "2027-03-31",
+    "notification_text": null,
+    "fee": null,
+    "topics": "Влияние многоязычия на усвоение третьего и последующих языков, межъязыковой перенос, метаязыковую осведомлённость и когнитивные процессы.",
+    "subject_languages": null,
+    "working_languages": null,
+    "speaker_restrictions": null,
+    "submission_rules": "Тезисы до 500 слов без библиографии, файл Word по электронной почте организаторам. Доклад 20 минут и 10 минут обсуждения.",
+    "format": null,
+    "website": "https://lotschool.nl/call-for-papers-workshop-on-the-effects-of-multilingualism-on-language-learning-and-cognition/",
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/4073/",
+        "label": "LINGUIST List · поисковая копия"
+      },
+      {
+        "type": "official",
+        "url": "https://lotschool.nl/call-for-papers-workshop-on-the-effects-of-multilingualism-on-language-learning-and-cognition/",
+        "label": "CFP на сайте LOT"
+      }
+    ],
+    "history": [],
+    "notes": [
+      "Прочитан официальный CFP в LOT. Размер взноса, авторские ограничения, перечни рабочих и исследуемых языков отдельно не указаны."
+    ],
+    "classification": "mixed",
+    "classification_reason": "Усвоение языков и психолингвистика многоязычия.",
+    "checked_at": "2026-12-07",
+    "verification": "reviewed",
+    "source_order": [
+      37,
+      4073
+    ],
+    "_reviewed_at": "2026-12-07",
+    "_review_source": "https://lotschool.nl/call-for-papers-workshop-on-the-effects-of-multilingualism-on-language-learning-and-cognition/",
+    "_review_basis": "Прочитан официальный CFP в LOT. Размер взноса, авторские ограничения, перечни рабочих и исследуемых языков отдельно не указаны."
+  },
+  "manual-ll-37-3986": {
+    "id": "manual-ll-37-3986",
+    "name": "Linguistic Variation in Romance-based Creole Languages — Section 8, 40th Romanistiktag",
+    "start": "2027-09-27",
+    "end": "2027-09-30",
+    "location": "Гиссен, Германия · Гиссенский университет имени Юстуса Либиха",
+    "deadline": "2026-12-31",
+    "deadline_at": null,
+    "deadline_timezone": null,
+    "notification": null,
+    "notification_text": null,
+    "fee": null,
+    "topics": "Грамматическая и фонологическая вариативность романских креольских языков, в частности нулевые аргументы, выражение подлежащего, ТАМ и порядок слов. Приветствуются теоретически обоснованные корпусные и экспериментальные работы.",
+    "subject_languages": "Креольские языки на романской основе.",
+    "working_languages": "Французский, испанский, португальский, английский и немецкий — рабочие языки секции.",
+    "speaker_restrictions": null,
+    "submission_rules": null,
+    "format": null,
+    "website": "https://www.romanistiktag.de/sektion-8/",
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/3986/",
+        "label": "LINGUIST List · поисковая копия"
+      },
+      {
+        "type": "official",
+        "url": "https://www.romanistiktag.de/sektion-8/",
+        "label": "Официальная страница секции"
+      }
+    ],
+    "history": [],
+    "notes": [
+      "Официальная страница подтверждает самостоятельную секцию 8, тематику и рабочие языки. Дедлайн взят из поисковой копии CFP и совпадает с каталогом. Дополнительный англоязычный PDF недоступен. День секции, срок ответа, сбор, требования к тезисам и соавторам не подтверждены."
+    ],
+    "classification": "theory",
+    "classification_reason": "Содержательное исследование грамматики, семантики или вариативности языка.",
+    "checked_at": "2026-12-07",
+    "verification": "partial",
+    "source_order": [
+      37,
+      3986
+    ],
+    "_reviewed_at": "2026-12-07",
+    "_review_source": "https://www.romanistiktag.de/sektion-8/",
+    "_review_basis": "Официальная страница подтверждает самостоятельную секцию 8, тематику и рабочие языки. Дедлайн взят из поисковой копии CFP и совпадает с каталогом. Дополнительный англоязычный PDF недоступен. День секции, срок ответа, сбор, требования к тезисам и соавторам не подтверждены."
   }
 }

@@ -1,8 +1,8 @@
 {
-  "attempted_at": "2026-12-06T05:58:42Z",
-  "last_success_at": "2026-12-06T06:03:59Z",
-  "pages_read": 2,
-  "issues_read": 2,
+  "attempted_at": "2026-12-07T06:04:25Z",
+  "last_success_at": "2026-12-07T06:09:07Z",
+  "pages_read": 3,
+  "issues_read": 0,
   "feeds_read": 0,
   "complete": false,
   "discovery_complete": false,
@@ -10,6 +10,28 @@
   "pending_count": 26,
   "coverage": {
     "current_manual_review": {
+      "catalogue_pages_read": 3,
+      "catalogue_page_numbers": [
+        56,
+        57
+      ],
+      "catalogue_pages_additional_stale": [
+        {
+          "page": 6,
+          "type": "Call"
+        }
+      ],
+      "catalogue_page_numbers_failed": [
+        44,
+        45
+      ],
+      "recent_issue_pages_read": 5,
+      "full_posts_read": 0,
+      "new_records": 4,
+      "existing_records_enriched": 5,
+      "extensions_found": 1
+    },
+    "previous_manual_review": {
       "catalogue_pages_read": 2,
       "catalogue_page_numbers": [
         54,
@@ -27,19 +49,6 @@
       "new_records": 3,
       "existing_records_enriched": 8,
       "extensions_found": 4
-    },
-    "previous_manual_review": {
-      "catalogue_pages_read": 2,
-      "catalogue_page_numbers": [
-        52,
-        53
-      ],
-      "recent_issue_pages_read": 4,
-      "full_posts_read": 0,
-      "posts_failed": 10,
-      "new_records": 9,
-      "existing_records_enriched": 8,
-      "extensions_found": 2
     },
     "previous_automated_cycle": {
       "cycle": {
@@ -74,11 +83,11 @@
       "records_needing_review": 505,
       "official_sites_verified": false
     },
-    "records_total": 606,
+    "records_total": 610,
     "records_without_issue": 18,
     "official_sites_verified": false
   },
-  "error_count": 13,
+  "error_count": 15,
   "errors": [
     {
       "url": "https://linguistlist.org/conf/search/?page=44",
@@ -89,48 +98,56 @@
       "error": "Страница недоступна при повторной проверке."
     },
     {
-      "url": "https://linguistlist.org/conf/search/?page=54",
-      "error": "Доступен старый снимок. Сроки ICLC18 и ICGL18 сверены с организаторами."
+      "url": "https://linguistlist.org/issues/?topic=Calls&topic=Conferences",
+      "error": "Первая страница фильтра отстаёт от общего списка. Проверен общий список и отдельный фильтр Calls."
     },
     {
-      "url": "https://linguistlist.org/issues/37/4039/",
-      "error": "Прямой пост не открылся. Для проверки использованы доступные поисковые копии и источники организаторов."
+      "url": "https://linguistlist.org/issues/37/4099/",
+      "error": "Прямой пост недоступен. Для части постов использованы поисковые копии и официальные страницы. WSCLA и Mind Style полностью не разобраны."
     },
     {
-      "url": "https://linguistlist.org/issues/37/4041/",
-      "error": "Прямой пост не открылся. Для проверки использованы доступные поисковые копии и источники организаторов."
+      "url": "https://linguistlist.org/issues/37/4098/",
+      "error": "Прямой пост недоступен. Для части постов использованы поисковые копии и официальные страницы. WSCLA и Mind Style полностью не разобраны."
     },
     {
-      "url": "https://linguistlist.org/issues/37/2556/",
-      "error": "Прямой пост не открылся. Для проверки использованы доступные поисковые копии и источники организаторов."
+      "url": "https://linguistlist.org/issues/37/4096/",
+      "error": "Прямой пост недоступен. Для части постов использованы поисковые копии и официальные страницы. WSCLA и Mind Style полностью не разобраны."
     },
     {
-      "url": "https://linguistlist.org/issues/37/3423/",
-      "error": "Прямой пост не открылся. Для проверки использованы доступные поисковые копии и источники организаторов."
+      "url": "https://linguistlist.org/issues/37/4094/",
+      "error": "Прямой пост недоступен. Для части постов использованы поисковые копии и официальные страницы. WSCLA и Mind Style полностью не разобраны."
     },
     {
-      "url": "https://linguistlist.org/issues/37/4017/",
-      "error": "Прямой пост не открылся. Для проверки использованы доступные поисковые копии и источники организаторов."
+      "url": "https://linguistlist.org/issues/37/4093/",
+      "error": "Прямой пост недоступен. Для части постов использованы поисковые копии и официальные страницы. WSCLA и Mind Style полностью не разобраны."
     },
     {
-      "url": "https://linguistlist.org/issues/37/4048/",
-      "error": "Прямой пост не открылся. Для проверки использованы доступные поисковые копии и источники организаторов."
+      "url": "https://linguistlist.org/issues/37/4092/",
+      "error": "Прямой пост недоступен. Для части постов использованы поисковые копии и официальные страницы. WSCLA и Mind Style полностью не разобраны."
     },
     {
-      "url": "https://linguistlist.org/issues/37/4013/",
-      "error": "Прямой пост не открылся. Для проверки использованы доступные поисковые копии и источники организаторов."
+      "url": "https://linguistlist.org/issues/37/4073/",
+      "error": "Прямой пост недоступен. Для части постов использованы поисковые копии и официальные страницы. WSCLA и Mind Style полностью не разобраны."
     },
     {
-      "url": "https://linguistlist.org/issues/37/4014/",
-      "error": "Прямой пост не открылся. Для проверки использованы доступные поисковые копии и источники организаторов."
+      "url": "https://linguistlist.org/issues/37/3986/",
+      "error": "Прямой пост недоступен. Для части постов использованы поисковые копии и официальные страницы. WSCLA и Mind Style полностью не разобраны."
     },
     {
-      "url": "https://www.lavlang33.uni-hamburg.de/home.html",
-      "error": "Сайт организаторов не открылся. Прочитан их CFP в публичной копии."
+      "url": "https://www.r-atics9.org/",
+      "error": "Основной домен не открылся. Проверка проведена на сайте Австрийской академии наук."
     },
     {
-      "url": "https://events.polyu.edu.hk/isgs2027/venue",
-      "error": "Страница места не открылась. CFP организаторов доступен."
+      "url": "https://middleseaconference-netizen.github.io/conference-website/",
+      "error": "Сайт не открылся. Проверена официальная страница подачи EasyAbs."
+    },
+    {
+      "url": "https://pac2027.sciencesconf.org/?forward-action=index&forward-controller=index&lang=en",
+      "error": "Две даты подачи слиты в текущем тексте английской и французской страниц. Возможный перенос на 5 января ждёт однозначного подтверждения."
+    },
+    {
+      "url": "https://romanistik.phil-fak.uni-koeln.de/sites/romanistik/Mitarbeiter/CanesNapoles/romanistiktagSek8_2027en.pdf",
+      "error": "Англоязычный PDF недоступен. Проверены публичная страница секции и копия LL."
     }
   ],
   "deadline_conflicts": [
@@ -157,10 +174,10 @@
       "note": "Официальный сайт сохраняет прежний срок; новая поисковая копия CFP дважды задаёт 15 декабря."
     }
   ],
-  "note": "Проверены общий список и страницы 1–3 Calls/Conferences. Новейшие доступные записи датированы 4 декабря. Продолжен разбор объявлений и каталога: прочитаны страницы 54–55, 54-я по старому снимку. Повторный доступ к 44–45 не получен. Добавлены Vielfaltslinguistik, Lavender Languages and Linguistics 33 и LingCologne. Подтверждены сроки ICLC18 (1→8 декабря), ELSJ (1→8 декабря 23:59 JST), ISGS (30 ноября→16 декабря 23:59 по Гонконгу), Gestures in Motion (30 ноября→7 декабря). ICLC18: сравнение первого официального PDF и текущего сайта с Converia. Срок TS10 уже составлял 8 декабря. Старый снимок ICGL18 отстаёт от уже учтённого срока 30 ноября, дальнейшего продления на официальном сайте не найдено. Уточнены TAML2, MMM15 и предварительное предложение SLE The Fringes of Voice. Некоторые прямые посты и официальные страницы недоступны. Прежние пробелы и неразобранные заявки сохраняются, все будущие мероприятия и продления целиком не перепроверены.",
-  "added": 3,
-  "updated": 8,
-  "extensions_found": 4,
+  "note": "Проверены общий список, оглавление тома 37, отдельный Calls и страницы 1–2 совмещённого фильтра. Первая страница фильтра отстаёт от общего списка, где появились записи 6–7 декабря. Прочитаны страницы каталога 56–57 и выборочная более старая страница 6 активных CFP. Страницы 44–45 снова недоступны. Добавлены Brno BCLSE, Expectations, Emotions and Evaluations, воркшоп по эффектам многоязычия в Утрехте и секция 8 Romanistiktag. NACIL 5 перенесён с 6 на 8 декабря по тихоокеанскому времени по явному объявлению организаторов. Уточнены R-atics, PAC, Middle Sea и Sailing through Words. Новое значение PAC 5 января пока неоднозначно, срок оставлен и конфликт записан. Сверены недавние и ближайшие сроки ICHL28, Middle Sea, NACIL, PAC и Maltese Linguistics, но все будущие мероприятия целиком не перепроверены. WSCLA, Mind Style и некоторые другие свежие анонсы остаются в очереди. Закрытые сроки и история сохранены.",
+  "added": 4,
+  "updated": 5,
+  "extensions_found": 1,
   "cross_source_updated": 0,
   "previous_errors": [
     {
@@ -713,6 +730,58 @@
     {
       "url": "https://sites.google.com/view/prefer2027/call-for-papers",
       "error": "Публичный PDF открылся в просмотрщике без текста; требования сверены по поисковой копии объявления."
+    },
+    {
+      "url": "https://linguistlist.org/conf/search/?page=44",
+      "error": "Страница недоступна при повторной проверке."
+    },
+    {
+      "url": "https://linguistlist.org/conf/search/?page=45",
+      "error": "Страница недоступна при повторной проверке."
+    },
+    {
+      "url": "https://linguistlist.org/conf/search/?page=54",
+      "error": "Доступен старый снимок. Сроки ICLC18 и ICGL18 сверены с организаторами."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/4039/",
+      "error": "Прямой пост не открылся. Для проверки использованы доступные поисковые копии и источники организаторов."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/4041/",
+      "error": "Прямой пост не открылся. Для проверки использованы доступные поисковые копии и источники организаторов."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/2556/",
+      "error": "Прямой пост не открылся. Для проверки использованы доступные поисковые копии и источники организаторов."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/3423/",
+      "error": "Прямой пост не открылся. Для проверки использованы доступные поисковые копии и источники организаторов."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/4017/",
+      "error": "Прямой пост не открылся. Для проверки использованы доступные поисковые копии и источники организаторов."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/4048/",
+      "error": "Прямой пост не открылся. Для проверки использованы доступные поисковые копии и источники организаторов."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/4013/",
+      "error": "Прямой пост не открылся. Для проверки использованы доступные поисковые копии и источники организаторов."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/4014/",
+      "error": "Прямой пост не открылся. Для проверки использованы доступные поисковые копии и источники организаторов."
+    },
+    {
+      "url": "https://www.lavlang33.uni-hamburg.de/home.html",
+      "error": "Сайт организаторов не открылся. Прочитан их CFP в публичной копии."
+    },
+    {
+      "url": "https://events.polyu.edu.hk/isgs2027/venue",
+      "error": "Страница места не открылась. CFP организаторов доступен."
     }
   ],
   "review_history": [
@@ -1499,6 +1568,87 @@
         "new_records": 9,
         "existing_records_enriched": 8,
         "extensions_found": 2
+      }
+    },
+    {
+      "attempted_at": "2026-12-06T05:58:42Z",
+      "last_success_at": "2026-12-06T06:03:59Z",
+      "note": "Проверены общий список и страницы 1–3 Calls/Conferences. Новейшие доступные записи датированы 4 декабря. Продолжен разбор объявлений и каталога: прочитаны страницы 54–55, 54-я по старому снимку. Повторный доступ к 44–45 не получен. Добавлены Vielfaltslinguistik, Lavender Languages and Linguistics 33 и LingCologne. Подтверждены сроки ICLC18 (1→8 декабря), ELSJ (1→8 декабря 23:59 JST), ISGS (30 ноября→16 декабря 23:59 по Гонконгу), Gestures in Motion (30 ноября→7 декабря). ICLC18: сравнение первого официального PDF и текущего сайта с Converia. Срок TS10 уже составлял 8 декабря. Старый снимок ICGL18 отстаёт от уже учтённого срока 30 ноября, дальнейшего продления на официальном сайте не найдено. Уточнены TAML2, MMM15 и предварительное предложение SLE The Fringes of Voice. Некоторые прямые посты и официальные страницы недоступны. Прежние пробелы и неразобранные заявки сохраняются, все будущие мероприятия и продления целиком не перепроверены.",
+      "errors": [
+        {
+          "url": "https://linguistlist.org/conf/search/?page=44",
+          "error": "Страница недоступна при повторной проверке."
+        },
+        {
+          "url": "https://linguistlist.org/conf/search/?page=45",
+          "error": "Страница недоступна при повторной проверке."
+        },
+        {
+          "url": "https://linguistlist.org/conf/search/?page=54",
+          "error": "Доступен старый снимок. Сроки ICLC18 и ICGL18 сверены с организаторами."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/4039/",
+          "error": "Прямой пост не открылся. Для проверки использованы доступные поисковые копии и источники организаторов."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/4041/",
+          "error": "Прямой пост не открылся. Для проверки использованы доступные поисковые копии и источники организаторов."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/2556/",
+          "error": "Прямой пост не открылся. Для проверки использованы доступные поисковые копии и источники организаторов."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/3423/",
+          "error": "Прямой пост не открылся. Для проверки использованы доступные поисковые копии и источники организаторов."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/4017/",
+          "error": "Прямой пост не открылся. Для проверки использованы доступные поисковые копии и источники организаторов."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/4048/",
+          "error": "Прямой пост не открылся. Для проверки использованы доступные поисковые копии и источники организаторов."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/4013/",
+          "error": "Прямой пост не открылся. Для проверки использованы доступные поисковые копии и источники организаторов."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/4014/",
+          "error": "Прямой пост не открылся. Для проверки использованы доступные поисковые копии и источники организаторов."
+        },
+        {
+          "url": "https://www.lavlang33.uni-hamburg.de/home.html",
+          "error": "Сайт организаторов не открылся. Прочитан их CFP в публичной копии."
+        },
+        {
+          "url": "https://events.polyu.edu.hk/isgs2027/venue",
+          "error": "Страница места не открылась. CFP организаторов доступен."
+        }
+      ],
+      "added": 3,
+      "updated": 8,
+      "extensions_found": 4,
+      "coverage": {
+        "catalogue_pages_read": 2,
+        "catalogue_page_numbers": [
+          54,
+          55
+        ],
+        "catalogue_pages_stale": [
+          54
+        ],
+        "catalogue_page_numbers_failed": [
+          44,
+          45
+        ],
+        "recent_issue_pages_read": 4,
+        "full_posts_read": 2,
+        "new_records": 3,
+        "existing_records_enriched": 8,
+        "extensions_found": 4
       }
     }
   ],
