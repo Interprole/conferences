@@ -1,8 +1,8 @@
 {
-  "attempted_at": "2026-12-07T06:04:25Z",
-  "last_success_at": "2026-12-07T06:09:07Z",
-  "pages_read": 3,
-  "issues_read": 0,
+  "attempted_at": "2026-12-08T06:00:37Z",
+  "last_success_at": "2026-12-08T06:04:22Z",
+  "pages_read": 2,
+  "issues_read": 1,
   "feeds_read": 0,
   "complete": false,
   "discovery_complete": false,
@@ -10,6 +10,25 @@
   "pending_count": 26,
   "coverage": {
     "current_manual_review": {
+      "catalogue_pages_read": 2,
+      "catalogue_page_numbers": [
+        58,
+        59
+      ],
+      "catalogue_pages_stale": [
+        59
+      ],
+      "catalogue_page_numbers_failed": [
+        44,
+        45
+      ],
+      "recent_issue_pages_read": 3,
+      "full_posts_read": 1,
+      "new_records": 2,
+      "existing_records_enriched": 4,
+      "extensions_found": 0
+    },
+    "previous_manual_review": {
       "catalogue_pages_read": 3,
       "catalogue_page_numbers": [
         56,
@@ -30,25 +49,6 @@
       "new_records": 4,
       "existing_records_enriched": 5,
       "extensions_found": 1
-    },
-    "previous_manual_review": {
-      "catalogue_pages_read": 2,
-      "catalogue_page_numbers": [
-        54,
-        55
-      ],
-      "catalogue_pages_stale": [
-        54
-      ],
-      "catalogue_page_numbers_failed": [
-        44,
-        45
-      ],
-      "recent_issue_pages_read": 4,
-      "full_posts_read": 2,
-      "new_records": 3,
-      "existing_records_enriched": 8,
-      "extensions_found": 4
     },
     "previous_automated_cycle": {
       "cycle": {
@@ -83,11 +83,11 @@
       "records_needing_review": 505,
       "official_sites_verified": false
     },
-    "records_total": 610,
+    "records_total": 612,
     "records_without_issue": 18,
     "official_sites_verified": false
   },
-  "error_count": 15,
+  "error_count": 8,
   "errors": [
     {
       "url": "https://linguistlist.org/conf/search/?page=44",
@@ -98,56 +98,28 @@
       "error": "Страница недоступна при повторной проверке."
     },
     {
-      "url": "https://linguistlist.org/issues/?topic=Calls&topic=Conferences",
-      "error": "Первая страница фильтра отстаёт от общего списка. Проверен общий список и отдельный фильтр Calls."
+      "url": "https://linguistlist.org/conf/search/?page=59",
+      "error": "Доступен устаревший снимок. Сроки и места сверены по доступным страницам организаторов."
     },
     {
-      "url": "https://linguistlist.org/issues/37/4099/",
-      "error": "Прямой пост недоступен. Для части постов использованы поисковые копии и официальные страницы. WSCLA и Mind Style полностью не разобраны."
+      "url": "https://linguistlist.org/issues/37/3449/",
+      "error": "Прямой пост недоступен. Использована поисковая копия."
     },
     {
-      "url": "https://linguistlist.org/issues/37/4098/",
-      "error": "Прямой пост недоступен. Для части постов использованы поисковые копии и официальные страницы. WSCLA и Mind Style полностью не разобраны."
-    },
-    {
-      "url": "https://linguistlist.org/issues/37/4096/",
-      "error": "Прямой пост недоступен. Для части постов использованы поисковые копии и официальные страницы. WSCLA и Mind Style полностью не разобраны."
-    },
-    {
-      "url": "https://linguistlist.org/issues/37/4094/",
-      "error": "Прямой пост недоступен. Для части постов использованы поисковые копии и официальные страницы. WSCLA и Mind Style полностью не разобраны."
+      "url": "https://linguistlist.org/issues/37/3994/",
+      "error": "Прямой пост недоступен. Использована поисковая копия."
     },
     {
       "url": "https://linguistlist.org/issues/37/4093/",
-      "error": "Прямой пост недоступен. Для части постов использованы поисковые копии и официальные страницы. WSCLA и Mind Style полностью не разобраны."
+      "error": "Прямой пост недоступен. Использована поисковая копия."
     },
     {
-      "url": "https://linguistlist.org/issues/37/4092/",
-      "error": "Прямой пост недоступен. Для части постов использованы поисковые копии и официальные страницы. WSCLA и Mind Style полностью не разобраны."
+      "url": "https://linguistlist.org/issues/37/4096/",
+      "error": "WSCLA: прямой пост недоступен. Надёжные дата, место и форма подачи не найдены."
     },
     {
-      "url": "https://linguistlist.org/issues/37/4073/",
-      "error": "Прямой пост недоступен. Для части постов использованы поисковые копии и официальные страницы. WSCLA и Mind Style полностью не разобраны."
-    },
-    {
-      "url": "https://linguistlist.org/issues/37/3986/",
-      "error": "Прямой пост недоступен. Для части постов использованы поисковые копии и официальные страницы. WSCLA и Mind Style полностью не разобраны."
-    },
-    {
-      "url": "https://www.r-atics9.org/",
-      "error": "Основной домен не открылся. Проверка проведена на сайте Австрийской академии наук."
-    },
-    {
-      "url": "https://middleseaconference-netizen.github.io/conference-website/",
-      "error": "Сайт не открылся. Проверена официальная страница подачи EasyAbs."
-    },
-    {
-      "url": "https://pac2027.sciencesconf.org/?forward-action=index&forward-controller=index&lang=en",
-      "error": "Две даты подачи слиты в текущем тексте английской и французской страниц. Возможный перенос на 5 января ждёт однозначного подтверждения."
-    },
-    {
-      "url": "https://romanistik.phil-fak.uni-koeln.de/sites/romanistik/Mitarbeiter/CanesNapoles/romanistiktagSek8_2027en.pdf",
-      "error": "Англоязычный PDF недоступен. Проверены публичная страница секции и копия LL."
+      "url": "https://pac2027.sciencesconf.org/",
+      "error": "В строке срока по-прежнему слиты 5 января и 5 декабря. Продление не подтверждено."
     }
   ],
   "deadline_conflicts": [
@@ -174,10 +146,10 @@
       "note": "Официальный сайт сохраняет прежний срок; новая поисковая копия CFP дважды задаёт 15 декабря."
     }
   ],
-  "note": "Проверены общий список, оглавление тома 37, отдельный Calls и страницы 1–2 совмещённого фильтра. Первая страница фильтра отстаёт от общего списка, где появились записи 6–7 декабря. Прочитаны страницы каталога 56–57 и выборочная более старая страница 6 активных CFP. Страницы 44–45 снова недоступны. Добавлены Brno BCLSE, Expectations, Emotions and Evaluations, воркшоп по эффектам многоязычия в Утрехте и секция 8 Romanistiktag. NACIL 5 перенесён с 6 на 8 декабря по тихоокеанскому времени по явному объявлению организаторов. Уточнены R-atics, PAC, Middle Sea и Sailing through Words. Новое значение PAC 5 января пока неоднозначно, срок оставлен и конфликт записан. Сверены недавние и ближайшие сроки ICHL28, Middle Sea, NACIL, PAC и Maltese Linguistics, но все будущие мероприятия целиком не перепроверены. WSCLA, Mind Style и некоторые другие свежие анонсы остаются в очереди. Закрытые сроки и история сохранены.",
-  "added": 4,
-  "updated": 5,
-  "extensions_found": 1,
+  "note": "Проверены общий список и страницы 1–2 фильтра Calls/Conferences. В начале общего списка более свежие книжные новости, свежие конференционные анонсы в основном совпадают с 7 декабря. Прочитаны страницы каталога 58–59, вторая по старому снимку. 44–45 снова недоступны. Добавлены Mind Style и основная запись ICL22. Конкурс воркшопов ICL22 уточнён по официальному CFP и сгруппирован с конгрессом отдельной строкой. Дополнены Advances in Sociotonetics, Workshop on Sound Change и FDSL20. По официальным источникам сверены NACIL 5, PAC 2027, FASAL17 и Maltese Linguistics. У NACIL 5 сохраняется учтённое продление, нового переноса не найдено. Строка PAC 2027 неоднозначна. WSCLA и часть остальных будущих анонсов не разобраны полностью. Новых подтверждённых продлений не найдено.",
+  "added": 2,
+  "updated": 4,
+  "extensions_found": 0,
   "cross_source_updated": 0,
   "previous_errors": [
     {
@@ -782,6 +754,58 @@
     {
       "url": "https://events.polyu.edu.hk/isgs2027/venue",
       "error": "Страница места не открылась. CFP организаторов доступен."
+    },
+    {
+      "url": "https://linguistlist.org/issues/?topic=Calls&topic=Conferences",
+      "error": "Первая страница фильтра отстаёт от общего списка. Проверен общий список и отдельный фильтр Calls."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/4099/",
+      "error": "Прямой пост недоступен. Для части постов использованы поисковые копии и официальные страницы. WSCLA и Mind Style полностью не разобраны."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/4098/",
+      "error": "Прямой пост недоступен. Для части постов использованы поисковые копии и официальные страницы. WSCLA и Mind Style полностью не разобраны."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/4096/",
+      "error": "Прямой пост недоступен. Для части постов использованы поисковые копии и официальные страницы. WSCLA и Mind Style полностью не разобраны."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/4094/",
+      "error": "Прямой пост недоступен. Для части постов использованы поисковые копии и официальные страницы. WSCLA и Mind Style полностью не разобраны."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/4093/",
+      "error": "Прямой пост недоступен. Для части постов использованы поисковые копии и официальные страницы. WSCLA и Mind Style полностью не разобраны."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/4092/",
+      "error": "Прямой пост недоступен. Для части постов использованы поисковые копии и официальные страницы. WSCLA и Mind Style полностью не разобраны."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/4073/",
+      "error": "Прямой пост недоступен. Для части постов использованы поисковые копии и официальные страницы. WSCLA и Mind Style полностью не разобраны."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/3986/",
+      "error": "Прямой пост недоступен. Для части постов использованы поисковые копии и официальные страницы. WSCLA и Mind Style полностью не разобраны."
+    },
+    {
+      "url": "https://www.r-atics9.org/",
+      "error": "Основной домен не открылся. Проверка проведена на сайте Австрийской академии наук."
+    },
+    {
+      "url": "https://middleseaconference-netizen.github.io/conference-website/",
+      "error": "Сайт не открылся. Проверена официальная страница подачи EasyAbs."
+    },
+    {
+      "url": "https://pac2027.sciencesconf.org/?forward-action=index&forward-controller=index&lang=en",
+      "error": "Две даты подачи слиты в текущем тексте английской и французской страниц. Возможный перенос на 5 января ждёт однозначного подтверждения."
+    },
+    {
+      "url": "https://romanistik.phil-fak.uni-koeln.de/sites/romanistik/Mitarbeiter/CanesNapoles/romanistiktagSek8_2027en.pdf",
+      "error": "Англоязычный PDF недоступен. Проверены публичная страница секции и копия LL."
     }
   ],
   "review_history": [
@@ -1649,6 +1673,98 @@
         "new_records": 3,
         "existing_records_enriched": 8,
         "extensions_found": 4
+      }
+    },
+    {
+      "attempted_at": "2026-12-07T06:04:25Z",
+      "last_success_at": "2026-12-07T06:09:07Z",
+      "note": "Проверены общий список, оглавление тома 37, отдельный Calls и страницы 1–2 совмещённого фильтра. Первая страница фильтра отстаёт от общего списка, где появились записи 6–7 декабря. Прочитаны страницы каталога 56–57 и выборочная более старая страница 6 активных CFP. Страницы 44–45 снова недоступны. Добавлены Brno BCLSE, Expectations, Emotions and Evaluations, воркшоп по эффектам многоязычия в Утрехте и секция 8 Romanistiktag. NACIL 5 перенесён с 6 на 8 декабря по тихоокеанскому времени по явному объявлению организаторов. Уточнены R-atics, PAC, Middle Sea и Sailing through Words. Новое значение PAC 5 января пока неоднозначно, срок оставлен и конфликт записан. Сверены недавние и ближайшие сроки ICHL28, Middle Sea, NACIL, PAC и Maltese Linguistics, но все будущие мероприятия целиком не перепроверены. WSCLA, Mind Style и некоторые другие свежие анонсы остаются в очереди. Закрытые сроки и история сохранены.",
+      "errors": [
+        {
+          "url": "https://linguistlist.org/conf/search/?page=44",
+          "error": "Страница недоступна при повторной проверке."
+        },
+        {
+          "url": "https://linguistlist.org/conf/search/?page=45",
+          "error": "Страница недоступна при повторной проверке."
+        },
+        {
+          "url": "https://linguistlist.org/issues/?topic=Calls&topic=Conferences",
+          "error": "Первая страница фильтра отстаёт от общего списка. Проверен общий список и отдельный фильтр Calls."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/4099/",
+          "error": "Прямой пост недоступен. Для части постов использованы поисковые копии и официальные страницы. WSCLA и Mind Style полностью не разобраны."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/4098/",
+          "error": "Прямой пост недоступен. Для части постов использованы поисковые копии и официальные страницы. WSCLA и Mind Style полностью не разобраны."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/4096/",
+          "error": "Прямой пост недоступен. Для части постов использованы поисковые копии и официальные страницы. WSCLA и Mind Style полностью не разобраны."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/4094/",
+          "error": "Прямой пост недоступен. Для части постов использованы поисковые копии и официальные страницы. WSCLA и Mind Style полностью не разобраны."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/4093/",
+          "error": "Прямой пост недоступен. Для части постов использованы поисковые копии и официальные страницы. WSCLA и Mind Style полностью не разобраны."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/4092/",
+          "error": "Прямой пост недоступен. Для части постов использованы поисковые копии и официальные страницы. WSCLA и Mind Style полностью не разобраны."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/4073/",
+          "error": "Прямой пост недоступен. Для части постов использованы поисковые копии и официальные страницы. WSCLA и Mind Style полностью не разобраны."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/3986/",
+          "error": "Прямой пост недоступен. Для части постов использованы поисковые копии и официальные страницы. WSCLA и Mind Style полностью не разобраны."
+        },
+        {
+          "url": "https://www.r-atics9.org/",
+          "error": "Основной домен не открылся. Проверка проведена на сайте Австрийской академии наук."
+        },
+        {
+          "url": "https://middleseaconference-netizen.github.io/conference-website/",
+          "error": "Сайт не открылся. Проверена официальная страница подачи EasyAbs."
+        },
+        {
+          "url": "https://pac2027.sciencesconf.org/?forward-action=index&forward-controller=index&lang=en",
+          "error": "Две даты подачи слиты в текущем тексте английской и французской страниц. Возможный перенос на 5 января ждёт однозначного подтверждения."
+        },
+        {
+          "url": "https://romanistik.phil-fak.uni-koeln.de/sites/romanistik/Mitarbeiter/CanesNapoles/romanistiktagSek8_2027en.pdf",
+          "error": "Англоязычный PDF недоступен. Проверены публичная страница секции и копия LL."
+        }
+      ],
+      "added": 4,
+      "updated": 5,
+      "extensions_found": 1,
+      "coverage": {
+        "catalogue_pages_read": 3,
+        "catalogue_page_numbers": [
+          56,
+          57
+        ],
+        "catalogue_pages_additional_stale": [
+          {
+            "page": 6,
+            "type": "Call"
+          }
+        ],
+        "catalogue_page_numbers_failed": [
+          44,
+          45
+        ],
+        "recent_issue_pages_read": 5,
+        "full_posts_read": 0,
+        "new_records": 4,
+        "existing_records_enriched": 5,
+        "extensions_found": 1
       }
     }
   ],

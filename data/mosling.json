@@ -2190,5 +2190,40 @@
     "classification_reason": "Междисциплинарная лингвистическая конференция.",
     "checked_at": "2026-12-05",
     "verification": "partial"
+  },
+  {
+    "id": "mos-slovoobrazovanie-internet-kommunikatsiya-2026",
+    "name": "Словообразование в эпоху интернет-коммуникации",
+    "start": "2026-12-11",
+    "end": "2026-12-11",
+    "location": "Москва, Россия · РГГУ, главный корпус, аудитория 228",
+    "deadline": null,
+    "deadline_at": null,
+    "deadline_timezone": null,
+    "notification": null,
+    "notification_text": null,
+    "fee": null,
+    "topics": "Словообразование XXI века в интернет-коммуникации: новые модели деривации и словосложения, оценочная морфология и связь формы со значением.",
+    "subject_languages": "В программе представлены русский и бурятский. Ограничения на языки исследования не объявлены.",
+    "working_languages": null,
+    "speaker_restrictions": null,
+    "submission_rules": null,
+    "format": "Очно и онлайн",
+    "website": null,
+    "history": [],
+    "classification": "theory",
+    "classification_reason": "Морфология, словообразовательные модели и лексическая семантика.",
+    "checked_at": "2026-12-08",
+    "verification": "partial",
+    "sources": [
+      {
+        "type": "mosling",
+        "url": "https://groups.google.com/g/mosling",
+        "label": "Мослинг"
+      }
+    ],
+    "notes": [
+      "Прочитаны два полных сообщения и отдельный документ с программой. Конференция 11 декабря, программа с 11:00 до 18:30 по Москве. Указана процедура для слушателей, открытый приём тезисов не объявлен. Дедлайн, срок ответа, сбор, рабочие языки и ограничения выступающих неизвестны. Отдельный публичный сайт не найден."
+    ]
   }
 ]
