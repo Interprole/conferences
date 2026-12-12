@@ -1,8 +1,8 @@
 {
-  "attempted_at": "2026-12-10T05:57:25Z",
-  "last_success_at": "2026-12-10T06:01:45Z",
-  "pages_read": 11,
-  "issues_read": 0,
+  "attempted_at": "2026-12-12T05:59:18Z",
+  "last_success_at": "2026-12-12T06:04:34Z",
+  "pages_read": 8,
+  "issues_read": 7,
   "feeds_read": 0,
   "complete": false,
   "discovery_complete": false,
@@ -10,6 +10,61 @@
   "pending_count": 26,
   "coverage": {
     "current_manual_review": {
+      "catalogue_pages_read": 8,
+      "catalogue_page_numbers": [
+        1,
+        2,
+        3,
+        23,
+        24,
+        25,
+        26,
+        59
+      ],
+      "catalogue_pages_stale": [
+        23,
+        24,
+        25,
+        26
+      ],
+      "catalogue_page_numbers_failed": [
+        21,
+        22,
+        27,
+        44,
+        45
+      ],
+      "recent_issue_pages_read": 5,
+      "full_posts_read": 7,
+      "partial_posts_read": 2,
+      "new_records": 6,
+      "existing_records_enriched": 6,
+      "extensions_found": 4,
+      "extensions_visible": 3,
+      "extensions_archived": 1,
+      "official_deadlines_checked": [
+        "RED 2027",
+        "ARGAGE 2027",
+        "SLAT 2027",
+        "MDTT 2027",
+        "UsePhon2027"
+      ],
+      "excluded_by_scope": [
+        {
+          "id": "https://linguistlist.org/issues/37/4171/",
+          "reason": "Специализированный NLP."
+        },
+        {
+          "id": "https://linguistlist.org/issues/37/4166/",
+          "reason": "Специализированные технологии автоматического упрощения текста."
+        },
+        {
+          "id": "https://linguistlist.org/issues/37/4162/",
+          "reason": "Специализированная цифровая терминология, автоматическая обработка и специальные переводы. Имеющаяся запись скрыта и сохранена."
+        }
+      ]
+    },
+    "previous_manual_review": {
       "catalogue_pages_read": 11,
       "catalogue_page_numbers": [
         1,
@@ -81,61 +136,6 @@
         }
       ]
     },
-    "previous_manual_review": {
-      "catalogue_pages_read": 15,
-      "catalogue_page_numbers": [
-        1,
-        2,
-        3,
-        46,
-        47,
-        48,
-        49,
-        50,
-        51,
-        52,
-        53,
-        54,
-        55,
-        59,
-        60
-      ],
-      "catalogue_pages_stale": [
-        60
-      ],
-      "catalogue_page_numbers_failed": [
-        44,
-        45
-      ],
-      "recent_issue_pages_read": 6,
-      "full_posts_read": 1,
-      "search_copies_used": true,
-      "new_records": 6,
-      "existing_records_enriched": 9,
-      "extensions_found": 3,
-      "official_deadlines_checked": [
-        "MiddleSea27",
-        "OSUCHiLL",
-        "III SOCIOLING",
-        "ILLS 18",
-        "CLOx27",
-        "InCoLORE",
-        "MBLE",
-        "WSCLA 28",
-        "TEAL-16",
-        "LSRL57",
-        "GLOW in Asia XV",
-        "SALT 37",
-        "ICLC18",
-        "WCCFL45",
-        "Semantics and Word Formation",
-        "Maltese Linguistics",
-        "FASAL17",
-        "PAC 2027",
-        "ICML XIII",
-        "Language and Trauma"
-      ]
-    },
     "previous_automated_cycle": {
       "cycle": {
         "catalogue": {
@@ -169,38 +169,22 @@
       "records_needing_review": 505,
       "official_sites_verified": false
     },
-    "records_total": 624,
+    "records_total": 630,
     "records_without_issue": 16,
     "official_sites_verified": false
   },
-  "error_count": 26,
+  "error_count": 21,
   "errors": [
     {
-      "url": "https://linguistlist.org/conf/search/?page=11",
+      "url": "https://linguistlist.org/conf/search/?page=21",
       "error": "Страница недоступна с текущего доступа."
     },
     {
-      "url": "https://linguistlist.org/conf/search/?page=12",
+      "url": "https://linguistlist.org/conf/search/?page=22",
       "error": "Страница недоступна с текущего доступа."
     },
     {
-      "url": "https://linguistlist.org/conf/search/?page=13",
-      "error": "Страница недоступна с текущего доступа."
-    },
-    {
-      "url": "https://linguistlist.org/conf/search/?page=16",
-      "error": "Страница недоступна с текущего доступа."
-    },
-    {
-      "url": "https://linguistlist.org/conf/search/?page=17",
-      "error": "Страница недоступна с текущего доступа."
-    },
-    {
-      "url": "https://linguistlist.org/conf/search/?page=18",
-      "error": "Страница недоступна с текущего доступа."
-    },
-    {
-      "url": "https://linguistlist.org/conf/search/?page=19",
+      "url": "https://linguistlist.org/conf/search/?page=27",
       "error": "Страница недоступна с текущего доступа."
     },
     {
@@ -212,72 +196,67 @@
       "error": "Страница недоступна с текущего доступа."
     },
     {
-      "url": "https://linguistlist.org/issues/?topic=Conferences",
-      "error": "Отдельный фильтр не открылся; прочитаны совмещённый фильтр, общий список и том 37."
+      "url": "https://linguistlist.org/issues/37/4158/",
+      "error": "Есть заголовок в томе 37, но прямое объявление не открылось. Даты и условия этого выпуска не подтверждены."
     },
     {
-      "url": "https://linguistlist.org/issues/37/4117/",
-      "error": "Прямой пост недоступен. Прочитана поисковая копия полного объявления."
+      "url": "https://linguistlist.org/issues/37/4161/",
+      "error": "Есть заголовок в томе 37, но прямое объявление не открылось. Даты и условия этого выпуска не подтверждены."
     },
     {
-      "url": "https://linguistlist.org/issues/37/4118/",
-      "error": "Прямой пост недоступен. Прочитана поисковая копия полного объявления."
+      "url": "https://linguistlist.org/issues/37/4168/",
+      "error": "Прямой пост не открылся, продление и тарифы проверены на сайте университета."
     },
     {
-      "url": "https://linguistlist.org/issues/37/4119/",
-      "error": "Прямой пост недоступен. Прочитана поисковая копия полного объявления."
+      "url": "https://linguistlist.org/issues/37/2626/",
+      "error": "Прямой пост не открылся, прочитана поисковая копия."
     },
     {
-      "url": "https://linguistlist.org/issues/37/4120/",
-      "error": "Прямой пост недоступен. Прочитана поисковая копия полного объявления."
+      "url": "https://linguistlist.org/issues/37/4159/",
+      "error": "Объявление прочитано в поисковой копии; правила сверены с EasyAbs."
     },
     {
-      "url": "https://linguistlist.org/issues/37/4121/",
-      "error": "Прямой пост недоступен. Прочитана поисковая копия полного объявления."
+      "url": "https://linguistlist.org/issues/37/4163/",
+      "error": "Доступна основная часть объявления; конец и повторная загрузка недоступны."
     },
     {
-      "url": "https://linguistlist.org/issues/37/4123/",
-      "error": "Прямой пост недоступен. Прочитана поисковая копия полного объявления."
+      "url": "https://linguistlist.org/issues/37/4165/",
+      "error": "Доступна основная часть объявления; конец и повторная загрузка недоступны."
     },
     {
-      "url": "https://linguistlist.org/issues/37/4124/",
-      "error": "Прямой пост недоступен. Прочитана поисковая копия полного объявления."
+      "url": "https://sites.google.com/view/usephon2027/home",
+      "error": "По официальной странице не удалось подтвердить недостающие данные; использованы доступные объявления и альтернативные официальные страницы, где они есть."
     },
     {
-      "url": "https://linguistlist.org/issues/37/4128/",
-      "error": "Прямой пост недоступен. Прочитана поисковая копия полного объявления."
+      "url": "https://rfp2027.sciencesconf.org/",
+      "error": "По официальной странице не удалось подтвердить недостающие данные; использованы доступные объявления и альтернативные официальные страницы, где они есть."
     },
     {
-      "url": "https://lime.meertens.knaw.nl/en/events/comparative-germanic-syntax-workshop-39/",
-      "error": "Сайт Института Мертенса не открылся; подробные правила подачи не проверены."
+      "url": "https://qlltconference.teluq.ca/",
+      "error": "По официальной странице не удалось подтвердить недостающие данные; использованы доступные объявления и альтернативные официальные страницы, где они есть."
     },
     {
-      "url": "https://pala24.uniroma3.it/",
-      "error": "Сайт форума PALA 24 не открылся."
+      "url": "https://l2theories.sciencesconf.org/",
+      "error": "По официальной странице не удалось подтвердить недостающие данные; использованы доступные объявления и альтернативные официальные страницы, где они есть."
     },
     {
-      "url": "https://iclrc.unm.edu/clasic/registration/",
-      "error": "Не открылась страница регистрации. Действующий CFP и правила для 2027 доступны."
+      "url": "https://homepage.uni-graz.at/de/bernhard.hurch/schuchardt-100/",
+      "error": "По официальной странице не удалось подтвердить недостающие данные; использованы доступные объявления и альтернативные официальные страницы, где они есть."
     },
     {
-      "url": "https://pac2027.sciencesconf.org/",
-      "error": "Новый пост указывает 4 января и ответ 15 января, официальный сайт содержит слитые даты подачи и ответ 15 февраля."
+      "url": "https://www.historicalsociolinguistics.be/activities/hsyrf-2027",
+      "error": "По официальной странице не удалось подтвердить недостающие данные; использованы доступные объявления и альтернативные официальные страницы, где они есть."
     },
     {
-      "url": "https://pac2027.sciencesconf.org/data/pages/Abstract_Template_for_PAC_2028.docx",
-      "error": "Шаблон тезисов не открылся."
+      "error": "По официальной странице не удалось подтвердить недостающие данные; использованы доступные объявления и альтернативные официальные страницы, где они есть."
     },
     {
-      "url": "https://sites.google.com/view/fasal17/home",
-      "error": "CFP: дедлайн 21 декабря в 23:59 AoE, период приёма ниже оканчивается 18 декабря; OpenReview не отобразил даты."
+      "url": "https://serdarshen.github.io/slat-roundtable-2027/",
+      "error": "Новая страница подачи SLAT не открылась, старый университетский анонс противоречит новому CFP."
     },
     {
-      "url": "https://easyabs.linguistlist.org/conference/MiddleSea27/",
-      "error": "Новый CFP подтверждает 21 декабря, но техническое поле формы пока показывает 7 декабря."
-    },
-    {
-      "url": "https://wccfl45.github.io/index.html",
-      "error": "Основной сайт не открылся; 15 января повторно сверено с официальной формой EasyAbs."
+      "url": "https://eventi.unibo.it/red2027/call-for-papers",
+      "error": "На университетской странице сохранился срок 15 декабря, новый CFP указывает 10 января."
     }
   ],
   "deadline_conflicts": [
@@ -337,12 +316,26 @@
       "retained_deadline": "2026-12-21",
       "updated_source": "https://sites.google.com/view/fasal17/home",
       "observed_at": "2026-12-10"
+    },
+    {
+      "url": "https://eventi.unibo.it/red2027/call-for-papers",
+      "source_deadline": "2026-12-15",
+      "retained_deadline": "2027-01-10",
+      "updated_source": "https://linguistlist.org/issues/37/4174/",
+      "observed_at": "2026-12-12"
+    },
+    {
+      "url": "https://slat.arizona.edu/news/26th-slat-interdisciplinary-roundtable-call-proposals",
+      "source_deadline": "2026-12-15",
+      "retained_deadline": "2027-01-05",
+      "updated_source": "https://linguistlist.org/issues/37/4164/",
+      "observed_at": "2026-12-12"
     }
   ],
-  "note": "Вручную проверены общий список, том 37, отдельный Calls и две страницы совмещённого фильтра; каталог — страницы 1, 4–10, 14–15 и 20. Некоторые страницы представлены старыми снимками. Девять запрошенных страниц каталога не открылись. Добавлено шесть мероприятий. Уточнены PAC 2027, FASAL 17, MiddleSea27 и CLOx27. Зафиксированы два новых продления, для MiddleSea добавлен свежий CFP без повторной записи продления. Сроки и расхождения сверены по доступным организаторским источникам. Полный каталог и все будущие записи в этом проходе не перепроверены.",
+  "note": "Проверены том 37, общий список, Calls и обе страницы совмещённого фильтра; каталог — страницы 1–3, 23–26 и 59 с частично старыми снимками. Пять запрошенных страниц недоступны. Добавлено шесть мероприятий LINGUIST List, уточнено шесть записей. Новые сроки RED, ARGAGE и SLAT внесены с историей. MDTT обновлена в архиве и скрыта по тематическому отбору. У MDTT и других скрытых мероприятий сохранены стабильные ID. В 37.4161 и 37.4158 видны лишь названия; подробности недоступны. Полный каталог и все будущие записи в этом проходе не перепроверены.",
   "added": 6,
-  "updated": 4,
-  "extensions_found": 2,
+  "updated": 6,
+  "extensions_found": 4,
   "cross_source_updated": 0,
   "previous_errors": [
     {
@@ -2167,6 +2160,192 @@
           "PAC 2027",
           "ICML XIII",
           "Language and Trauma"
+        ]
+      }
+    },
+    {
+      "attempted_at": "2026-12-10T05:57:25Z",
+      "last_success_at": "2026-12-10T06:01:45Z",
+      "note": "Вручную проверены общий список, том 37, отдельный Calls и две страницы совмещённого фильтра; каталог — страницы 1, 4–10, 14–15 и 20. Некоторые страницы представлены старыми снимками. Девять запрошенных страниц каталога не открылись. Добавлено шесть мероприятий. Уточнены PAC 2027, FASAL 17, MiddleSea27 и CLOx27. Зафиксированы два новых продления, для MiddleSea добавлен свежий CFP без повторной записи продления. Сроки и расхождения сверены по доступным организаторским источникам. Полный каталог и все будущие записи в этом проходе не перепроверены.",
+      "errors": [
+        {
+          "url": "https://linguistlist.org/conf/search/?page=11",
+          "error": "Страница недоступна с текущего доступа."
+        },
+        {
+          "url": "https://linguistlist.org/conf/search/?page=12",
+          "error": "Страница недоступна с текущего доступа."
+        },
+        {
+          "url": "https://linguistlist.org/conf/search/?page=13",
+          "error": "Страница недоступна с текущего доступа."
+        },
+        {
+          "url": "https://linguistlist.org/conf/search/?page=16",
+          "error": "Страница недоступна с текущего доступа."
+        },
+        {
+          "url": "https://linguistlist.org/conf/search/?page=17",
+          "error": "Страница недоступна с текущего доступа."
+        },
+        {
+          "url": "https://linguistlist.org/conf/search/?page=18",
+          "error": "Страница недоступна с текущего доступа."
+        },
+        {
+          "url": "https://linguistlist.org/conf/search/?page=19",
+          "error": "Страница недоступна с текущего доступа."
+        },
+        {
+          "url": "https://linguistlist.org/conf/search/?page=44",
+          "error": "Страница недоступна с текущего доступа."
+        },
+        {
+          "url": "https://linguistlist.org/conf/search/?page=45",
+          "error": "Страница недоступна с текущего доступа."
+        },
+        {
+          "url": "https://linguistlist.org/issues/?topic=Conferences",
+          "error": "Отдельный фильтр не открылся; прочитаны совмещённый фильтр, общий список и том 37."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/4117/",
+          "error": "Прямой пост недоступен. Прочитана поисковая копия полного объявления."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/4118/",
+          "error": "Прямой пост недоступен. Прочитана поисковая копия полного объявления."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/4119/",
+          "error": "Прямой пост недоступен. Прочитана поисковая копия полного объявления."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/4120/",
+          "error": "Прямой пост недоступен. Прочитана поисковая копия полного объявления."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/4121/",
+          "error": "Прямой пост недоступен. Прочитана поисковая копия полного объявления."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/4123/",
+          "error": "Прямой пост недоступен. Прочитана поисковая копия полного объявления."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/4124/",
+          "error": "Прямой пост недоступен. Прочитана поисковая копия полного объявления."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/4128/",
+          "error": "Прямой пост недоступен. Прочитана поисковая копия полного объявления."
+        },
+        {
+          "url": "https://lime.meertens.knaw.nl/en/events/comparative-germanic-syntax-workshop-39/",
+          "error": "Сайт Института Мертенса не открылся; подробные правила подачи не проверены."
+        },
+        {
+          "url": "https://pala24.uniroma3.it/",
+          "error": "Сайт форума PALA 24 не открылся."
+        },
+        {
+          "url": "https://iclrc.unm.edu/clasic/registration/",
+          "error": "Не открылась страница регистрации. Действующий CFP и правила для 2027 доступны."
+        },
+        {
+          "url": "https://pac2027.sciencesconf.org/",
+          "error": "Новый пост указывает 4 января и ответ 15 января, официальный сайт содержит слитые даты подачи и ответ 15 февраля."
+        },
+        {
+          "url": "https://pac2027.sciencesconf.org/data/pages/Abstract_Template_for_PAC_2028.docx",
+          "error": "Шаблон тезисов не открылся."
+        },
+        {
+          "url": "https://sites.google.com/view/fasal17/home",
+          "error": "CFP: дедлайн 21 декабря в 23:59 AoE, период приёма ниже оканчивается 18 декабря; OpenReview не отобразил даты."
+        },
+        {
+          "url": "https://easyabs.linguistlist.org/conference/MiddleSea27/",
+          "error": "Новый CFP подтверждает 21 декабря, но техническое поле формы пока показывает 7 декабря."
+        },
+        {
+          "url": "https://wccfl45.github.io/index.html",
+          "error": "Основной сайт не открылся; 15 января повторно сверено с официальной формой EasyAbs."
+        }
+      ],
+      "added": 6,
+      "updated": 4,
+      "extensions_found": 2,
+      "coverage": {
+        "catalogue_pages_read": 11,
+        "catalogue_page_numbers": [
+          1,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          14,
+          15,
+          20
+        ],
+        "catalogue_pages_stale": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          14,
+          15,
+          20
+        ],
+        "catalogue_page_numbers_failed": [
+          11,
+          12,
+          13,
+          16,
+          17,
+          18,
+          19,
+          44,
+          45
+        ],
+        "recent_issue_pages_read": 5,
+        "full_posts_read": 0,
+        "full_search_copies_read": 9,
+        "new_records": 6,
+        "existing_records_enriched": 4,
+        "extensions_found": 2,
+        "official_deadlines_checked": [
+          "PAC 2027",
+          "FASAL 17",
+          "MiddleSea27",
+          "CLOx27",
+          "CLASIC 2027",
+          "Workshop on Body Movements",
+          "Language, Norm, and Society",
+          "Maltese Linguistics",
+          "SALT 37",
+          "WCCFL 45",
+          "LSRL 57",
+          "TEAL-16",
+          "PREFeR 2027"
+        ],
+        "excluded_by_scope": [
+          {
+            "id": "https://linguistlist.org/issues/37/4129/",
+            "reason": "Специализированный NLP."
+          },
+          {
+            "id": "https://linguistlist.org/issues/37/4127/",
+            "reason": "Семинар по корееведению и образованию, за пределами лингвистического отбора."
+          },
+          {
+            "id": "https://linguistlist.org/issues/37/4125/",
+            "reason": "Конференция по литературе и экологическим гуманитарным наукам."
+          }
         ]
       }
     }
