@@ -1,8 +1,8 @@
 {
-  "attempted_at": "2026-12-13T06:05:14Z",
-  "last_success_at": "2026-12-13T06:09:03Z",
-  "pages_read": 6,
-  "issues_read": 5,
+  "attempted_at": "2026-12-14T06:04:56Z",
+  "last_success_at": "2026-12-14T06:10:54Z",
+  "pages_read": 9,
+  "issues_read": 4,
   "feeds_read": 0,
   "complete": false,
   "discovery_complete": false,
@@ -10,6 +10,54 @@
   "pending_count": 26,
   "coverage": {
     "current_manual_review": {
+      "catalogue_pages_read": 9,
+      "catalogue_page_numbers": [
+        1,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "catalogue_pages_stale": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "catalogue_page_numbers_failed": [
+        44,
+        45
+      ],
+      "recent_issue_pages_read": 3,
+      "full_posts_read": 4,
+      "new_records": 2,
+      "existing_records_enriched": 5,
+      "extensions_found": 1,
+      "official_deadlines_checked": [
+        "LSRL 57",
+        "SALT 37",
+        "TEAL-16",
+        "WAFL 20",
+        "FASAL 17",
+        "CIDSM21",
+        "JK34",
+        "32mfm",
+        "GĦILM 10",
+        "TAALS (EasyAbs)",
+        "ACBLPE 25 и сателлит (EasyAbs)",
+        "CGG36 (вторичная копия)"
+      ],
+      "review_mode": "manual"
+    },
+    "previous_manual_review": {
       "catalogue_pages_read": 6,
       "catalogue_page_numbers": [
         1,
@@ -55,61 +103,6 @@
       ],
       "review_mode": "manual"
     },
-    "previous_manual_review": {
-      "catalogue_pages_read": 8,
-      "catalogue_page_numbers": [
-        1,
-        2,
-        3,
-        23,
-        24,
-        25,
-        26,
-        59
-      ],
-      "catalogue_pages_stale": [
-        23,
-        24,
-        25,
-        26
-      ],
-      "catalogue_page_numbers_failed": [
-        21,
-        22,
-        27,
-        44,
-        45
-      ],
-      "recent_issue_pages_read": 5,
-      "full_posts_read": 7,
-      "partial_posts_read": 2,
-      "new_records": 6,
-      "existing_records_enriched": 6,
-      "extensions_found": 4,
-      "extensions_visible": 3,
-      "extensions_archived": 1,
-      "official_deadlines_checked": [
-        "RED 2027",
-        "ARGAGE 2027",
-        "SLAT 2027",
-        "MDTT 2027",
-        "UsePhon2027"
-      ],
-      "excluded_by_scope": [
-        {
-          "id": "https://linguistlist.org/issues/37/4171/",
-          "reason": "Специализированный NLP."
-        },
-        {
-          "id": "https://linguistlist.org/issues/37/4166/",
-          "reason": "Специализированные технологии автоматического упрощения текста."
-        },
-        {
-          "id": "https://linguistlist.org/issues/37/4162/",
-          "reason": "Специализированная цифровая терминология, автоматическая обработка и специальные переводы. Имеющаяся запись скрыта и сохранена."
-        }
-      ]
-    },
     "previous_automated_cycle": {
       "cycle": {
         "catalogue": {
@@ -143,55 +136,35 @@
       "records_needing_review": 505,
       "official_sites_verified": false
     },
-    "records_total": 635,
-    "records_without_issue": 18,
+    "records_total": 637,
+    "records_without_issue": 20,
     "official_sites_verified": false
   },
-  "error_count": 11,
+  "error_count": 6,
   "errors": [
     {
-      "url": "https://linguistlist.org/conf/search/?page=29",
-      "error": "Страница недоступна с текущего доступа."
-    },
-    {
-      "url": "https://linguistlist.org/conf/search/?page=30",
-      "error": "Страница недоступна с текущего доступа."
-    },
-    {
-      "url": "https://linguistlist.org/conf/search/?page=31",
-      "error": "Страница недоступна с текущего доступа."
-    },
-    {
       "url": "https://linguistlist.org/conf/search/?page=44",
-      "error": "Страница недоступна с текущего доступа."
+      "error": "Страница пагинации не открылась."
     },
     {
       "url": "https://linguistlist.org/conf/search/?page=45",
-      "error": "Страница недоступна с текущего доступа."
+      "error": "Страница пагинации не открылась."
     },
     {
-      "url": "https://www.imm23.uzh.ch/",
-      "error": "Сайт конференции не открылся; прочитан прямой публичный анонс LINGUIST List."
+      "url": "https://linguistlist.org/issues/37/4174/",
+      "error": "Прямой пост RED не открылся. Заголовок виден в томе 37, прежнее уточнение сохранено."
     },
     {
-      "url": "https://heritagelanguagelearning.charlotte.edu/2027-heritage-language-learning-symposium-feb-18-19/",
-      "error": "Сайт не открылся; использован прямой пост LINGUIST List."
+      "url": "https://linguistlist.org/issues/37/3128/",
+      "error": "Прямой пост JK34 не открылся, использован полный CFP организаторов."
     },
     {
-      "url": "https://ll18.sah.aegean.gr/",
-      "error": "Основной домен не открылся; сверены CFP EasyAbs и анонсы университетов."
+      "url": "https://acblpe2027.org/",
+      "error": "Сайт выпуска не открылся. Использованы обе полные страницы EasyAbs, часть условий и дата начала основной программы неизвестны."
     },
     {
-      "url": "https://esdeveniments.udg.edu/go/cgg2027",
-      "error": "Страница организатора вернула только служебный текст; срок проверен по доступной копии CFP."
-    },
-    {
-      "url": "https://easyabs.linguistlist.org/conference/TAALS/",
-      "error": "Организатор в тексте указывает 19 декабря, техническое поле — 20 декабря. Прежний пост указывал 18 декабря."
-    },
-    {
-      "url": "https://lime.meertens.knaw.nl/en/events/comparative-germanic-syntax-workshop-39/",
-      "error": "Официальная страница не открылась. Дата 15 февраля остаётся по публичному анонсу, новых условий не найдено."
+      "url": "https://vila7.sites.uu.nl/",
+      "error": "Читается главная страница, но доступ к странице условий ограничен проверкой браузера. Дата сверена по посту LINGUIST List."
     }
   ],
   "deadline_conflicts": [
@@ -274,8 +247,8 @@
       "observed_at": "2026-12-13"
     }
   ],
-  "note": "Вручную проверены том 37, обе страницы совмещённого Calls/Conferences и каталог: 1, 28, 32–35. Пять запрошенных страниц не открылись. Дочитаны ранее недоступные анонсы IMM23, Heritage Language Learning Symposium и ARGAGE. IMM23 и LL18 добавлены с самостоятельными записями воркшопов и явными группами; добавлен Heritage Language Learning Symposium. Уточнены пять записей. Одно новое продление TAALS зафиксировано по тексту организаторов; расхождение с технической датой поля подачи сохранено. Ранее внесённые продления не дублировались. Старые снимки каталога и непроверенные страницы не считаются полной проверкой.",
-  "added": 5,
+  "note": "Просмотрены том 37, обе страницы совмещённого списка Calls/Conferences и каталог (страница 1 и поисковые копии страниц 36–43, возраст около трёх недель). Страницы 44–45 не открылись. Добавлены основная ACBLPE 25 и её сателлит в Гоа с отдельными условиями и общей группой. Организаторы LSRL 57 продлили срок подачи с 15 декабря до 5 января. Уточнены ещё четыре записи. Остальные страницы и будущие записи в этом проходе полностью не перепроверены.",
+  "added": 2,
   "updated": 5,
   "extensions_found": 1,
   "cross_source_updated": 0,
@@ -934,6 +907,50 @@
     {
       "url": "https://romanistik.phil-fak.uni-koeln.de/sites/romanistik/Mitarbeiter/CanesNapoles/romanistiktagSek8_2027en.pdf",
       "error": "Англоязычный PDF недоступен. Проверены публичная страница секции и копия LL."
+    },
+    {
+      "url": "https://linguistlist.org/conf/search/?page=29",
+      "error": "Страница недоступна с текущего доступа."
+    },
+    {
+      "url": "https://linguistlist.org/conf/search/?page=30",
+      "error": "Страница недоступна с текущего доступа."
+    },
+    {
+      "url": "https://linguistlist.org/conf/search/?page=31",
+      "error": "Страница недоступна с текущего доступа."
+    },
+    {
+      "url": "https://linguistlist.org/conf/search/?page=44",
+      "error": "Страница недоступна с текущего доступа."
+    },
+    {
+      "url": "https://linguistlist.org/conf/search/?page=45",
+      "error": "Страница недоступна с текущего доступа."
+    },
+    {
+      "url": "https://www.imm23.uzh.ch/",
+      "error": "Сайт конференции не открылся; прочитан прямой публичный анонс LINGUIST List."
+    },
+    {
+      "url": "https://heritagelanguagelearning.charlotte.edu/2027-heritage-language-learning-symposium-feb-18-19/",
+      "error": "Сайт не открылся; использован прямой пост LINGUIST List."
+    },
+    {
+      "url": "https://ll18.sah.aegean.gr/",
+      "error": "Основной домен не открылся; сверены CFP EasyAbs и анонсы университетов."
+    },
+    {
+      "url": "https://esdeveniments.udg.edu/go/cgg2027",
+      "error": "Страница организатора вернула только служебный текст; срок проверен по доступной копии CFP."
+    },
+    {
+      "url": "https://easyabs.linguistlist.org/conference/TAALS/",
+      "error": "Организатор в тексте указывает 19 декабря, техническое поле — 20 декабря. Прежний пост указывал 18 декабря."
+    },
+    {
+      "url": "https://lime.meertens.knaw.nl/en/events/comparative-germanic-syntax-workshop-39/",
+      "error": "Официальная страница не открылась. Дата 15 февраля остаётся по публичному анонсу, новых условий не найдено."
     }
   ],
   "review_history": [
@@ -2437,6 +2454,106 @@
             "reason": "Специализированная цифровая терминология, автоматическая обработка и специальные переводы. Имеющаяся запись скрыта и сохранена."
           }
         ]
+      }
+    },
+    {
+      "attempted_at": "2026-12-13T06:05:14Z",
+      "last_success_at": "2026-12-13T06:09:03Z",
+      "note": "Вручную проверены том 37, обе страницы совмещённого Calls/Conferences и каталог: 1, 28, 32–35. Пять запрошенных страниц не открылись. Дочитаны ранее недоступные анонсы IMM23, Heritage Language Learning Symposium и ARGAGE. IMM23 и LL18 добавлены с самостоятельными записями воркшопов и явными группами; добавлен Heritage Language Learning Symposium. Уточнены пять записей. Одно новое продление TAALS зафиксировано по тексту организаторов; расхождение с технической датой поля подачи сохранено. Ранее внесённые продления не дублировались. Старые снимки каталога и непроверенные страницы не считаются полной проверкой.",
+      "errors": [
+        {
+          "url": "https://linguistlist.org/conf/search/?page=29",
+          "error": "Страница недоступна с текущего доступа."
+        },
+        {
+          "url": "https://linguistlist.org/conf/search/?page=30",
+          "error": "Страница недоступна с текущего доступа."
+        },
+        {
+          "url": "https://linguistlist.org/conf/search/?page=31",
+          "error": "Страница недоступна с текущего доступа."
+        },
+        {
+          "url": "https://linguistlist.org/conf/search/?page=44",
+          "error": "Страница недоступна с текущего доступа."
+        },
+        {
+          "url": "https://linguistlist.org/conf/search/?page=45",
+          "error": "Страница недоступна с текущего доступа."
+        },
+        {
+          "url": "https://www.imm23.uzh.ch/",
+          "error": "Сайт конференции не открылся; прочитан прямой публичный анонс LINGUIST List."
+        },
+        {
+          "url": "https://heritagelanguagelearning.charlotte.edu/2027-heritage-language-learning-symposium-feb-18-19/",
+          "error": "Сайт не открылся; использован прямой пост LINGUIST List."
+        },
+        {
+          "url": "https://ll18.sah.aegean.gr/",
+          "error": "Основной домен не открылся; сверены CFP EasyAbs и анонсы университетов."
+        },
+        {
+          "url": "https://esdeveniments.udg.edu/go/cgg2027",
+          "error": "Страница организатора вернула только служебный текст; срок проверен по доступной копии CFP."
+        },
+        {
+          "url": "https://easyabs.linguistlist.org/conference/TAALS/",
+          "error": "Организатор в тексте указывает 19 декабря, техническое поле — 20 декабря. Прежний пост указывал 18 декабря."
+        },
+        {
+          "url": "https://lime.meertens.knaw.nl/en/events/comparative-germanic-syntax-workshop-39/",
+          "error": "Официальная страница не открылась. Дата 15 февраля остаётся по публичному анонсу, новых условий не найдено."
+        }
+      ],
+      "added": 5,
+      "updated": 5,
+      "extensions_found": 1,
+      "coverage": {
+        "catalogue_pages_read": 6,
+        "catalogue_page_numbers": [
+          1,
+          28,
+          32,
+          33,
+          34,
+          35
+        ],
+        "catalogue_pages_stale": [
+          28,
+          32,
+          33,
+          34,
+          35
+        ],
+        "catalogue_page_numbers_failed": [
+          29,
+          30,
+          31,
+          44,
+          45
+        ],
+        "recent_issue_pages_read": 3,
+        "full_posts_read": 5,
+        "new_records": 5,
+        "existing_records_enriched": 5,
+        "extensions_found": 1,
+        "official_deadlines_checked": [
+          "IMM23 (публичный CFP)",
+          "LL18",
+          "TAALS",
+          "WAFL 20",
+          "FASL 36",
+          "SALT 37",
+          "LSRL 57",
+          "TEAL-16",
+          "Semantics and Word Formation",
+          "RED 2027",
+          "ARGAGE 2027",
+          "CGG36 (копия)",
+          "CGSW39 (копия)"
+        ],
+        "review_mode": "manual"
       }
     }
   ],

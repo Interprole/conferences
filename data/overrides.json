@@ -720,7 +720,33 @@
   "ba9d718dd1ecf540": {
     "classification": "theory",
     "classification_reason": "Широкий критерий: грамматика, описание языков, типология и общая лингвистика; корпусные методы не исключают теоретическую тематику.",
-    "_reviewed_at": "2026-11-03"
+    "_reviewed_at": "2026-12-14",
+    "location": "Читтаделла, остров Гоцо, Мальта",
+    "notification": "2027-01-31",
+    "notification_text": null,
+    "topics": "Все области мальтийского языкознания, включая мальтийский в контакте с другими языками.",
+    "subject_languages": "Мальтийский и мальтийский жестовый языки. Приглашаются сопоставления с другими языками.",
+    "working_languages": "Английский.",
+    "submission_rules": "Тезисы до 300 слов для устного или постерного доклада по адресу оргкомитета в публичном CFP. Рецензирование программным комитетом.",
+    "verification": "reviewed",
+    "notes": [
+      "Дедлайн 10 декабря остался прежним на официальной странице и в CFP. Сбор, лимиты авторства и точное время закрытия не указаны."
+    ],
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/3570/",
+        "label": "LINGUIST List"
+      },
+      {
+        "type": "official",
+        "url": "https://maltacentre.eu/research/conferences/",
+        "label": "Сайт организаторов"
+      }
+    ],
+    "checked_at": "2026-12-14",
+    "_review_source": "https://maltacentre.eu/research/conferences/",
+    "_review_basis": "CFP организаторов и полный пост LINGUIST List подтверждают дату, рабочий язык и условия подачи."
   },
   "abaccb6e2fe88432": {
     "classification": "theory",
@@ -1367,7 +1393,39 @@
   "728c8b9d77e814f4": {
     "classification": "theory",
     "classification_reason": "Широкий критерий: грамматика, описание языков, типология и общая лингвистика; корпусные методы не исключают теоретическую тематику.",
-    "_reviewed_at": "2026-11-03"
+    "_reviewed_at": "2026-12-14",
+    "location": "Стоуни-Брук, США · Университет Стоуни-Брук",
+    "deadline_timezone": "EST (UTC−05:00)",
+    "notification_text": "Конец февраля 2027 года.",
+    "topics": "Все области японского и корейского языкознания, включая синтаксис, семантику, морфологию, фонологию, фонетику и вариативность. Специальная секция о малоресурсных и исчезающих языках Японии и Кореи.",
+    "subject_languages": "Японский, корейский и другие языки в сопоставлении с ними. Специальная секция открыта для исследований малоресурсных языков и диалектов Японии и Кореи.",
+    "working_languages": null,
+    "speaker_restrictions": "На автора одна единоличная и одна совместная работа либо две совместные.",
+    "submission_rules": "Анонимный PDF с заголовком, до двух страниц A4 или Letter, включая примеры и ссылки. Поля 1 дюйм, одинарный интервал, шрифт от 11 pt. Устный доклад 20 минут и 10 минут обсуждения либо постер.",
+    "verification": "reviewed",
+    "notes": [
+      "Прямой пост LINGUIST List не открылся, условия прочитаны в полном CFP организаторов. Точное время закрытия, языки подачи и выступления, сбор, отдельный срок спецсекции и действующая ссылка подачи не указаны на прочитанных страницах."
+    ],
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/3128/",
+        "label": "LINGUIST List"
+      },
+      {
+        "type": "official",
+        "url": "https://sites.google.com/stonybrook.edu/jk34/call-for-papers",
+        "label": "Сайт организаторов"
+      },
+      {
+        "type": "official",
+        "url": "https://sites.google.com/stonybrook.edu/jk34/special-session",
+        "label": "Специальная секция"
+      }
+    ],
+    "checked_at": "2026-12-14",
+    "_review_source": "https://sites.google.com/stonybrook.edu/jk34/call-for-papers",
+    "_review_basis": "Официальный CFP и страница специальной секции подтверждают дату, тематику, исследуемые языки и правила."
   },
   "461b8ee9c768225f": {
     "classification": "mixed",
@@ -1455,7 +1513,57 @@
   "1854fdb3f7b74b69": {
     "classification": "theory",
     "classification_reason": "Широкий критерий: грамматика, описание языков, типология и общая лингвистика; корпусные методы не исключают теоретическую тематику.",
-    "_reviewed_at": "2026-11-03"
+    "_reviewed_at": "2026-12-14",
+    "location": "Сторрс, США · Коннектикутский университет",
+    "deadline": "2027-01-05",
+    "deadline_at": null,
+    "deadline_timezone": "Anywhere on Earth (AoE, UTC−12:00)",
+    "notification": "2027-02-28",
+    "topics": "Все области романского языкознания. Тематические секции посвящены историческим изменениям и синхронному варьированию глагольных категорий, а также теоретическому объяснению микровариативности.",
+    "subject_languages": "Романские языки.",
+    "working_languages": "Английский для тезисов. Язык выступлений отдельно не указан.",
+    "speaker_restrictions": "На автора одна единоличная и одна совместная заявка либо две совместные.",
+    "submission_rules": "Анонимные тезисы на английском через EasyAbs. До двух страниц US Letter, 12 pt, поля 1 дюйм. Третья страница может содержать только библиографию, таблицы и рисунки. Устный доклад 20 минут и 10 минут обсуждения либо постер.",
+    "verification": "reviewed",
+    "notes": [
+      "Официальный сайт прямо подтверждает продление срока с 15 декабря до 5 января по AoE и ответ 28 февраля. Точный час новой даты на сайте не опубликован.",
+      "Новый срок также подтверждён на актуальной странице EasyAbs. Сбор, язык выступлений и отдельные дедлайны тематических секций в проверенном CFP не указаны."
+    ],
+    "history": [
+      {
+        "field": "deadline",
+        "old": "2026-12-15",
+        "new": "2027-01-05",
+        "type": "extended",
+        "observed_at": "2026-12-14",
+        "source": "https://sites.google.com/view/lsrl57"
+      }
+    ],
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/3485/",
+        "label": "LINGUIST List"
+      },
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/3511/",
+        "label": "LINGUIST List"
+      },
+      {
+        "type": "official",
+        "url": "https://sites.google.com/view/lsrl57",
+        "label": "Сайт организаторов"
+      },
+      {
+        "type": "linguistlist",
+        "url": "https://easyabs.linguistlist.org/conference/LSRL57/",
+        "label": "LINGUIST List · EasyAbs"
+      }
+    ],
+    "checked_at": "2026-12-14",
+    "_review_source": "https://sites.google.com/view/lsrl57",
+    "_review_basis": "Организаторы объявили продление до 5 января, срок ответа и место конференции."
   },
   "822e6c0f4a93bfc6": {
     "classification": "theory",
@@ -4020,7 +4128,7 @@
     "fee": null,
     "subject_languages": "Любые языки в рамках фонологической проблематики.",
     "working_languages": null,
-    "speaker_restrictions": null,
+    "speaker_restrictions": "По предварительным условиям один единоличный и один совместный тезис либо два совместных. Организаторы считают маловероятным предложение двух устных выступлений одному автору.",
     "submission_rules": "Предварительно: одна страница A4/letter с примерами и ссылками, поля 2,5 см, одинарный интервал, не меньше 12 pt; анонимное рецензирование четырьмя экспертами. Полный CFP ожидается в конце ноября или начале декабря.",
     "format": "Только очно; онлайн-участие не предусмотрено.",
     "history": [],
@@ -4031,20 +4139,26 @@
     "website": "https://phoneybone.ppls.ed.ac.uk/mfm/32mfm.html",
     "classification_reason": "Фонология во всех теоретических подходах.",
     "notes": [
-      "Прочитаны полный пост и официальный сайт. Дедлайн лишь запланирован на середину января 2027, точная дата неизвестна — deadline null. Сбор 2027 ещё не установлен: суммы 225/115 GBP относятся к 2025 году и не перенесены. Рабочие языки и лимиты соавторства неизвестны."
+      "Прочитаны полный пост и официальный сайт. Дедлайн лишь запланирован на середину января 2027, точная дата неизвестна — deadline null. Сбор 2027 ещё не установлен: суммы 225/115 GBP относятся к 2025 году и не перенесены. Рабочие языки и лимиты соавторства неизвестны.",
+      "На 14 декабря полная версия CFP не опубликована на сайте встречи. Предварительный анонс прямо устанавливает лимит соавторства, точной даты подачи пока нет."
     ],
     "sources": [
       {
         "type": "linguistlist",
         "url": "https://linguistlist.org/issues/37/3784/",
         "label": "LINGUIST List"
+      },
+      {
+        "type": "official",
+        "url": "https://phoneybone.ppls.ed.ac.uk/mfm/32mfm.html",
+        "label": "Сайт организаторов"
       }
     ],
-    "checked_at": "2026-11-14",
+    "checked_at": "2026-12-14",
     "verification": "reviewed",
-    "_reviewed_at": "2026-11-14",
-    "_review_source": "https://linguistlist.org/issues/37/3784/",
-    "_review_basis": "Полный CFP прочитан вручную; официальный сайт проверен, где доступен. Неизвестные условия и границы самостоятельных мероприятий указаны в notes."
+    "_reviewed_at": "2026-12-14",
+    "_review_source": "https://phoneybone.ppls.ed.ac.uk/mfm/32mfm.html",
+    "_review_basis": "Ограничение авторства взято из предварительного CFP организаторов."
   },
   "manual-ll-37-3783": {
     "deadline_at": null,
@@ -10846,5 +10960,128 @@
     "_reviewed_at": "2026-12-13",
     "_review_source": "https://events.gwdg.de/event/1593/page/543-call-for-abstracts",
     "_review_basis": "Официальный CFP подтверждает 20 декабря, гибридный формат, тематику и лимит авторства. Для тематической секции действует общий CFP. Сбор, дата ответа, точный час и языки выступлений не указаны."
+  },
+  "81cec18262f40f46": {
+    "location": "Брно, Чехия · Масариков университет",
+    "deadline": "2027-02-07",
+    "deadline_at": "2027-02-07T23:59:00+01:00",
+    "deadline_timezone": "CET (UTC+01:00)",
+    "notification": "2027-03-22",
+    "notification_text": "Ответ не позднее 22 марта 2027 года.",
+    "fee": null,
+    "topics": "Синтаксис и морфология языков и диалектов Италии. Синхронные, диахронические, описательные и теоретические работы. Тематический воркшоп посвящён итало-романским языкам в условиях миграции.",
+    "subject_languages": "Языки и диалекты Италии, включая нероманские разновидности. Для тематического воркшопа — итало-романские разновидности в миграционных сообществах.",
+    "working_languages": "Итальянский и английский. Для выступлений организаторы по возможности рекомендуют английский.",
+    "speaker_restrictions": "На автора одна единоличная и одна совместная заявка либо две совместные.",
+    "submission_rules": "Анонимные тезисы с заголовком через EasyAbs. До двух страниц с примерами, иллюстрациями и литературой, шрифт 12 pt. Указать устный доклад или постер. Доклад 20 минут и 10 минут обсуждения. Шаблон обязателен для сборника принятых тезисов.",
+    "verification": "reviewed",
+    "notes": [
+      "Дедлайн и дата ответа сверены с полным CFP и EasyAbs. Сбор, точный формат участия и отдельный срок миграционного воркшопа в этих источниках не указаны."
+    ],
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/3468/",
+        "label": "LINGUIST List"
+      },
+      {
+        "type": "official",
+        "url": "https://sites.google.com/view/cidsm21/call-for-papers",
+        "label": "Сайт организаторов"
+      },
+      {
+        "type": "linguistlist",
+        "url": "https://easyabs.linguistlist.org/conference/CIDSM21/",
+        "label": "LINGUIST List · EasyAbs"
+      }
+    ],
+    "checked_at": "2026-12-14",
+    "_reviewed_at": "2026-12-14",
+    "_review_source": "https://sites.google.com/view/cidsm21/call-for-papers",
+    "_review_basis": "Полный CFP и EasyAbs подтверждают срок, языки, тему, формат заявки и лимит авторства."
+  },
+  "manual-acblpe-25-goa-2027": {
+    "start": null,
+    "end": "2027-09-03",
+    "location": "Гоа, Индия · Университет Гоа",
+    "deadline": "2027-01-29",
+    "deadline_at": null,
+    "deadline_timezone": null,
+    "notification": null,
+    "notification_text": null,
+    "fee": null,
+    "topics": "Иберолексические креольские языки и их сообщества. Исследования языковой структуры, истории и контактов, в том числе в Индийском океане.",
+    "subject_languages": "Креольские языки на португальской и испанской лексической основе.",
+    "working_languages": null,
+    "speaker_restrictions": null,
+    "submission_rules": "Подача через отдельную страницу EasyAbs. В тезисах сформулировать тему, изложить анализ и его вклад, указать литературу, при необходимости привести глоссированные данные. Объём и требования к файлу в доступном объявлении не указаны.",
+    "format": null,
+    "website": "https://acblpe2027.org/",
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://easyabs.linguistlist.org/conference/25ACBLPEGOA/",
+        "label": "LINGUIST List · EasyAbs"
+      },
+      {
+        "type": "linguistlist",
+        "url": "https://easyabs.linguistlist.org/conference/25ACBLPEGOASAT/",
+        "label": "LINGUIST List · EasyAbs"
+      }
+    ],
+    "history": [],
+    "notes": [
+      "Общий интервал выпуска 31 августа — 3 сентября включает сателлит 31 августа. Дата начала именно основной программы отдельно не опубликована в проверенном анонсе.",
+      "Сайт выпуска не открылся. Сбор, рабочие языки, дата решения, время закрытия и лимиты авторства не подтверждены. Срок рецензирования до 10 марта не является датой отправки ответа."
+    ],
+    "classification": "mixed",
+    "classification_reason": "Лингвистика языковых контактов с исторической и социолингвистической перспективами.",
+    "checked_at": "2026-12-14",
+    "verification": "partial",
+    "_reviewed_at": "2026-12-14",
+    "_review_source": "https://easyabs.linguistlist.org/conference/25ACBLPEGOA/",
+    "_review_basis": "Страница организаторов на EasyAbs и перекрёстное объявление основной конференции и сателлита."
+  },
+  "manual-acblpe-25-goa-satellite-2027": {
+    "start": "2027-08-31",
+    "end": "2027-08-31",
+    "location": "Гоа, Индия · Университет Гоа",
+    "deadline": "2027-01-29",
+    "deadline_at": null,
+    "deadline_timezone": null,
+    "notification": null,
+    "notification_text": null,
+    "fee": null,
+    "topics": "Языковые контакты в Южной Азии: процессы, результаты и динамика контактных ситуаций.",
+    "subject_languages": "Языки Южной Азии.",
+    "working_languages": null,
+    "speaker_restrictions": null,
+    "submission_rules": "Подача через отдельную страницу EasyAbs. В тезисах сформулировать тему, изложить анализ и его вклад, указать литературу, при необходимости привести глоссированные данные. Объём и требования к файлу в доступном объявлении не указаны.",
+    "format": null,
+    "website": "https://acblpe2027.org/",
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://easyabs.linguistlist.org/conference/25ACBLPEGOASAT/",
+        "label": "LINGUIST List · EasyAbs"
+      },
+      {
+        "type": "linguistlist",
+        "url": "https://easyabs.linguistlist.org/conference/25ACBLPEGOA/",
+        "label": "LINGUIST List · EasyAbs"
+      }
+    ],
+    "history": [],
+    "notes": [
+      "Основной анонс прямо назначает сателлит на 31 августа. Заголовок страницы подачи показывает общие даты выпуска, 31 августа — 3 сентября.",
+      "Сайт выпуска не открылся. Сбор, рабочие языки, дата решения, время закрытия и лимиты авторства не подтверждены. Срок рецензирования до 10 марта не является датой отправки ответа."
+    ],
+    "classification": "mixed",
+    "classification_reason": "Лингвистика языковых контактов с исторической и социолингвистической перспективами.",
+    "checked_at": "2026-12-14",
+    "verification": "partial",
+    "_reviewed_at": "2026-12-14",
+    "_review_source": "https://easyabs.linguistlist.org/conference/25ACBLPEGOASAT/",
+    "_review_basis": "Страница организаторов на EasyAbs и перекрёстное объявление основной конференции и сателлита."
   }
 }
