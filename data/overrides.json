@@ -3952,7 +3952,7 @@
   },
   "manual-ll-37-3765": {
     "location": "Шклярска-Поремба, Польша · гора Шреница, Карконоше",
-    "deadline": "2026-12-15",
+    "deadline": "2027-01-02",
     "deadline_at": null,
     "deadline_timezone": null,
     "notification": null,
@@ -3967,22 +3967,37 @@
     "classification": "theory",
     "classification_reason": "Семантика и прагматика, включая грамматическую темпоральность и интерфейс синтаксиса.",
     "notes": [
-      "Полный CFP прочитан; официальный сайт подтверждает место, даты и тему, но не публикует подробные условия. Сбор, исследуемые и рабочие языки, точный день ответа неизвестны."
+      "Полный CFP прочитан; официальный сайт подтверждает место, даты и тему, но не публикует подробные условия. Сбор, исследуемые и рабочие языки, точный день ответа неизвестны.",
+      "Организаторы прямо объявили продление до 2 января. Точный час и часовой пояс нового дедлайна не указаны. В новом сообщении нет уточнения срока ответа."
     ],
-    "history": [],
+    "history": [
+      {
+        "field": "deadline",
+        "old": "2026-12-15",
+        "new": "2027-01-02",
+        "type": "extended",
+        "observed_at": "2026-12-16",
+        "source": "https://sites.google.com/view/27thszklarskaporebaworkshop/welcome"
+      }
+    ],
     "sources": [
       {
         "type": "linguistlist",
         "url": "https://linguistlist.org/issues/37/3765/",
         "label": "LINGUIST List"
+      },
+      {
+        "type": "official",
+        "url": "https://sites.google.com/view/27thszklarskaporebaworkshop/welcome",
+        "label": "Сайт воркшопа · продление"
       }
     ],
     "verification": "reviewed",
-    "checked_at": "2026-11-14",
+    "checked_at": "2026-12-16",
     "website": "https://sites.google.com/view/27thszklarskaporebaworkshop/welcome",
-    "_reviewed_at": "2026-11-14",
-    "_review_basis": "Полное объявление прочитано вручную; доступные официальные страницы сверены, неизвестные поля и ограничения указаны в notes.",
-    "_review_source": "https://linguistlist.org/issues/37/3765/"
+    "_reviewed_at": "2026-12-16",
+    "_review_basis": "Новый срок явно отмечен как продление на сайте воркшопа.",
+    "_review_source": "https://sites.google.com/view/27thszklarskaporebaworkshop/welcome"
   },
   "manual-ll-37-3763": {
     "location": "Гиссен, Германия · Гиссенский университет имени Юстуса Либиха",
@@ -4947,7 +4962,7 @@
   },
   "9590a591fde8521f": {
     "location": "Тайбэй, Тайвань · Национальный педагогический университет Тайваня, корпус образования, конференц-зал 202",
-    "deadline_at": "2026-12-15T23:59:00+08:00",
+    "deadline_at": "2026-12-25T23:59:00+08:00",
     "deadline_timezone": "Asia/Taipei (UTC+08:00)",
     "notification": null,
     "notification_text": "Середина февраля 2027; точная дата неизвестна.",
@@ -4958,13 +4973,14 @@
     "submission_rules": "Полностью анонимный PDF и метаданные через Google Form; до двух страниц A4/Letter со всеми примерами, таблицами, рисунками и литературой; 12 pt, поля 1 дюйм; содержательное название. Выбрать доклад, постер или оба; доклад 30 + 10 минут.",
     "format": "Очный",
     "notes": [
-      "Новый пост 37.3803 и официальный CFP прочитаны. Точное время 23:59 GMT+8 указано в новом посте. Рабочий язык выступлений, сбор и ограничения исследуемых языков отдельно не установлены. Конференция посвящена теории языка, не специализированной нейролингвистике."
+      "Новый пост 37.3803 и официальный CFP прочитаны. Точное время 23:59 GMT+8 указано в новом посте. Рабочий язык выступлений, сбор и ограничения исследуемых языков отдельно не установлены. Конференция посвящена теории языка, не специализированной нейролингвистике.",
+      "Главная страница и актуальный CFP организаторов указывают 25 декабря, 23:59 по Тайбэю. В ноябрьском посте был указан прежний срок 15 декабря. Срок ответа по-прежнему ориентировочно середина февраля."
     ],
     "verification": "reviewed",
-    "checked_at": "2026-11-17",
-    "_reviewed_at": "2026-11-17",
-    "_review_source": "https://linguistlist.org/issues/37/3803/",
-    "_review_basis": "Новый пост и официальный CFP; уточнены подача, точное время и авторские лимиты.",
+    "checked_at": "2026-12-16",
+    "_reviewed_at": "2026-12-16",
+    "_review_source": "https://sites.google.com/view/glowinasia-xv/call-for-papers",
+    "_review_basis": "Сравнены первоначальный CFP и новая дата, одинаково указанная в двух официальных разделах.",
     "sources": [
       {
         "type": "linguistlist",
@@ -4985,6 +5001,22 @@
         "type": "official",
         "url": "https://sites.google.com/view/glowinasia-xv/call-for-papers",
         "label": "Официальные условия"
+      },
+      {
+        "type": "official",
+        "url": "https://sites.google.com/view/glowinasia-xv/",
+        "label": "Сайт организаторов"
+      }
+    ],
+    "deadline": "2026-12-25",
+    "history": [
+      {
+        "field": "deadline",
+        "old": "2026-12-15",
+        "new": "2026-12-25",
+        "type": "extended",
+        "observed_at": "2026-12-16",
+        "source": "https://sites.google.com/view/glowinasia-xv/call-for-papers"
       }
     ]
   },
@@ -11330,7 +11362,7 @@
       }
     ],
     "verification": "partial",
-    "checked_at": "2026-12-15",
+    "checked_at": "2026-12-16",
     "start": "2027-06-07",
     "end": "2027-06-08",
     "location": "Кан, Франция · Университет Кан-Нормандия",
@@ -11346,6 +11378,11 @@
         "type": "official",
         "url": "https://cerlicoasso.wordpress.com/2026/09/02/38e-colloque-international-du-cerlico-temporalite-et-relations-temporelles-de-la-langue-au-discours/",
         "label": "Первоначальный CFP CerLiCO"
+      },
+      {
+        "type": "official",
+        "url": "https://diachronie.org/2026/12/09/prolongation-aac-temporalite-et-relations-temporelles-de-la-langue-au-discours-cerlico-7-8-juin-caen/",
+        "label": "Републикация продления SIDF"
       }
     ],
     "classification": "theory",
@@ -11367,11 +11404,12 @@
       ]
     },
     "notes": [
-      "Новый организаторский CFP доступен через поисковую копию; отдельный сайт подачи не открылся, прежний срок сохранился на странице ассоциации. Размер взноса, точное время закрытия, языки исследования и лимиты авторов не подтверждены."
+      "Новый организаторский CFP доступен через поисковую копию; отдельный сайт подачи не открылся, прежний срок сохранился на странице ассоциации. Размер взноса, точное время закрытия, языки исследования и лимиты авторов не подтверждены.",
+      "Публичный анонс SIDF отдельно сообщает о переносе с декабря на январь, но в нём опечатка в годе и повторяется старый срок в инструкции. Дата 15 января 2027 из нового CFP LINGUIST List оставлена в силе."
     ],
-    "_reviewed_at": "2026-12-15",
+    "_reviewed_at": "2026-12-16",
     "_review_source": "https://linguistlist.org/issues/37/4180/",
-    "_review_basis": "Новый CFP того же выпуска сдвигает срок на месяц. Сентябрьский CFP сохранён для сверки."
+    "_review_basis": "Январская дата из нового CFP дополнительно сверена с публичной републикацией продления, содержащей опечатку в годе."
   },
   "manual-ll-37-4190": {
     "deadline_at": null,
@@ -11449,5 +11487,291 @@
     "_reviewed_at": "2026-12-15",
     "_review_source": "https://linguistlist.org/issues/37/4179/",
     "_review_basis": "Даты и область исследования взяты из опубликованного объявления, найденного в поисковых копиях."
+  },
+  "b7362f46c59a117d": {
+    "location": "Будапешт, Венгрия · Центр лингвистических исследований ELTE, ул. Бенцур, 33",
+    "topics": "Синтаксис, фонология, морфология, семантика, сравнительное языкознание и усвоение языка. Анонсирован воркшоп по эллипсису.",
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/3486/",
+        "label": "LINGUIST List"
+      },
+      {
+        "type": "official",
+        "url": "https://nytud.hu/en/esemeny/20th-syntax-phonology-and-language-analysis-conference-sinfonija-20",
+        "label": "Сайт организаторов"
+      },
+      {
+        "type": "official",
+        "url": "https://nytud.elte.hu/esemeny/20th-syntax-phonology-and-language-analysis-conference-sinfonija-20",
+        "label": "Страница ELTE с навигацией к площадке"
+      }
+    ],
+    "notes": [
+      "Ограничения на авторов, языки выступлений и сбор не проверены полностью. Отсутствие сведений не означает отсутствие ограничений.",
+      "Подтверждены сроки 29 сентября — 1 октября, площадка и наличие воркшопа по эллипсису. Отдельная дата и процедура подачи для воркшопа, общий дедлайн, сбор, рабочие языки и авторские лимиты в доступном анонсе не указаны."
+    ],
+    "checked_at": "2026-12-16",
+    "_reviewed_at": "2026-12-16",
+    "_review_source": "https://nytud.hu/en/esemeny/20th-syntax-phonology-and-language-analysis-conference-sinfonija-20",
+    "_review_basis": "Анонс сверён с сайтом и разделом практической информации ELTE."
+  },
+  "8644699c53e2c6db": {
+    "location": "Виго, Испания · Университет Виго",
+    "topics": "Внутренняя структура английской именной группы, детерминация, согласование, эллипсис, семантика референции и исчисляемости, информационная структура, история и вариативность.",
+    "subject_languages": "Английский язык и его разновидности.",
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/3016/",
+        "label": "LINGUIST List"
+      },
+      {
+        "type": "official",
+        "url": "https://alaesfrance.wordpress.com/2026/10/27/aac-colloque-international-the-english-noun-phrase-2027-universite-de-vigo-15-17-09-2027/",
+        "label": "Републикация CFP в ALAES"
+      }
+    ],
+    "notes": [
+      "Ограничения на авторов, языки выступлений и сбор не проверены полностью. Отсутствие сведений не означает отсутствие ограничений.",
+      "Дедлайн 15 января и тематика сверены с опубликованной републикацией CFP. Сайт конференции не открылся. Рабочие языки, срок ответа, сбор, авторские ограничения и полные правила подачи не подтверждены."
+    ],
+    "checked_at": "2026-12-16",
+    "_reviewed_at": "2026-12-16",
+    "_review_source": "https://alaesfrance.wordpress.com/2026/10/27/aac-colloque-international-the-english-noun-phrase-2027-universite-de-vigo-15-17-09-2027/",
+    "_review_basis": "Републикация объявления из Виго подтверждает предмет исследований, сроки и университет."
+  },
+  "manual-ichols-xvii-2027": {
+    "start": "2027-08-23",
+    "end": "2027-08-27",
+    "deadline": "2026-11-30",
+    "deadline_at": null,
+    "deadline_timezone": null,
+    "notification": "2027-01-21",
+    "notification_text": "Уведомления с 21 января 2027 года.",
+    "fee": "Опубликованы общие тарифы: исследователи 100–170 евро, докторанты 50–100 евро в зависимости от даты. В отдельном циркуляре приведены тарифы в бразильских реалах.",
+    "topics": "История, эпистемология и историография наук о языке. История грамматических традиций, отдельных направлений и методов лингвистики.",
+    "subject_languages": null,
+    "working_languages": null,
+    "speaker_restrictions": "Допускаются докторанты. Для совместной работы допускается до двух соавторов.",
+    "submission_rules": "До 400 слов с литературой и до пяти ключевых слов. Регистрация заявки на платформе конференции, с выбором секции. Доклад до 20 минут и 10 минут обсуждения.",
+    "format": null,
+    "history": [
+      {
+        "field": "deadline",
+        "old": "2026-11-19",
+        "new": "2026-11-30",
+        "type": "extended",
+        "observed_at": "2026-12-16",
+        "source": "https://anpoll.org.br/2022/ichols-xvii-prorrogacao-do-prazo-para-submissao-de-propostas-pt-en-es-fr/"
+      }
+    ],
+    "verification": "reviewed",
+    "checked_at": "2026-12-16",
+    "location": "Нитерой, Бразилия · Федеральный университет Флуминенсе",
+    "website": "https://ichols.org/en/aboutichols17/",
+    "classification": "mixed",
+    "classification_reason": "История лингвистических наук и аналитических традиций имеет широкий междисциплинарный охват.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://ichols.org/en/aboutichols17/",
+        "label": "Сайт организаторов"
+      },
+      {
+        "type": "official",
+        "url": "https://ichols.org/ichols-17-calendar-and-fees-en-pt-es-fr/",
+        "label": "Первоначальный CFP и тарифы"
+      },
+      {
+        "type": "official",
+        "url": "https://ichols.org/circular-2-submission-of-individual-and-co-authored-papers/",
+        "label": "Правила подачи"
+      },
+      {
+        "type": "official",
+        "url": "https://anpoll.org.br/2022/ichols-xvii-prorrogacao-do-prazo-para-submissao-de-propostas-pt-en-es-fr/",
+        "label": "Письмо организаторов о продлении"
+      }
+    ],
+    "date_conflict": {
+      "field": "deadline",
+      "retained": "2026-11-30",
+      "values": [
+        {
+          "date": "2026-11-30",
+          "source": "https://anpoll.org.br/2022/ichols-xvii-prorrogacao-do-prazo-para-submissao-de-propostas-pt-en-es-fr/",
+          "context": "Датированное письмо организаторов о продлении."
+        },
+        {
+          "date": "2026-11-19",
+          "source": "https://ichols.org/ichols-17-calendar-and-fees-en-pt-es-fr/",
+          "context": "Первоначальный календарь мероприятия."
+        }
+      ]
+    },
+    "notes": [
+      "Рассылка оргкомитета через ANPOLL продлевает приём в тематические и свободную секции до 30 ноября. На странице расписания остался первоначальный срок 19 ноября.",
+      "Рабочие языки, точный час закрытия, формат и ограничения исследуемых языков отдельно не подтверждены. Отдельный пост LINGUIST List для основной встречи не найден."
+    ],
+    "_reviewed_at": "2026-12-16",
+    "_review_source": "https://anpoll.org.br/2022/ichols-xvii-prorrogacao-do-prazo-para-submissao-de-propostas-pt-en-es-fr/",
+    "_review_basis": "Второй циркуляр и письмо о продлении позволяют различить сроки общей подачи и секций."
+  },
+  "manual-ll-37-3956": {
+    "start": "2027-08-23",
+    "end": "2027-08-27",
+    "deadline": "2026-11-30",
+    "deadline_at": null,
+    "deadline_timezone": null,
+    "notification": "2027-01-21",
+    "notification_text": "Уведомления с 21 января 2027 года.",
+    "fee": "Опубликованы общие тарифы: исследователи 100–170 евро, докторанты 50–100 евро в зависимости от даты. В отдельном циркуляре приведены тарифы в бразильских реалах.",
+    "topics": "История сравнения романских языков, кодификация грамматик, лексикография, историко-сравнительные методы и роль латинской традиции.",
+    "subject_languages": "Романские языки; латинский в роли объекта сопоставления и грамматической традиции.",
+    "working_languages": null,
+    "speaker_restrictions": "Допускаются докторанты. Для совместной работы допускается до двух соавторов.",
+    "submission_rules": "До 400 слов с литературой и до пяти ключевых слов. Регистрация заявки на платформе конференции, с выбором секции. Доклад до 20 минут и 10 минут обсуждения.",
+    "format": null,
+    "history": [
+      {
+        "field": "deadline",
+        "old": "2026-11-19",
+        "new": "2026-11-30",
+        "type": "extended",
+        "observed_at": "2026-12-16",
+        "source": "https://diachronie.org/2026/11/25/prolongation-forme-historique-de-la-comparaison-des-langues-romanes-23-27-08-27-rio-de-janeiro/"
+      }
+    ],
+    "verification": "reviewed",
+    "checked_at": "2026-12-16",
+    "location": "Нитерой, Бразилия · Федеральный университет Флуминенсе",
+    "website": "https://ichols.org/en/aboutichols17/",
+    "classification": "mixed",
+    "classification_reason": "История сравнительной грамматики вместе с историографией и историей лингвистических идей.",
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/3956/",
+        "label": "LINGUIST List"
+      },
+      {
+        "type": "official",
+        "url": "https://diachronie.org/2026/11/25/prolongation-forme-historique-de-la-comparaison-des-langues-romanes-23-27-08-27-rio-de-janeiro/",
+        "label": "Объявление о продлении секции"
+      },
+      {
+        "type": "official",
+        "url": "https://ichols.org/circular-2-submission-of-individual-and-co-authored-papers/",
+        "label": "Общие правила подачи"
+      }
+    ],
+    "notes": [
+      "Рассылка оргкомитета через ANPOLL продлевает приём в тематические и свободную секции до 30 ноября. На странице расписания остался первоначальный срок 19 ноября.",
+      "Пост LINGUIST List указывает 30 ноября. 23–27 августа — общий интервал ICHoLS XVII, конкретный день секции не объявлен в доступном CFP. Указан общий тариф конференции. Рабочие языки секции не подтверждены."
+    ],
+    "_reviewed_at": "2026-12-16",
+    "_review_source": "https://linguistlist.org/issues/37/3956/",
+    "_review_basis": "Сверены отдельный CFP, правила приёма в секции и сообщение о продлении."
+  },
+  "272be01c07664bcd": {
+    "start": "2027-08-23",
+    "end": "2027-08-27",
+    "location": "Нитерой, Бразилия · Федеральный университет Флуминенсе",
+    "deadline": "2026-11-30",
+    "notification": "2027-01-21",
+    "notification_text": "Уведомления с 21 января 2027 года.",
+    "fee": "Опубликованы общие тарифы: исследователи 100–170 евро, докторанты 50–100 евро в зависимости от даты. В отдельном циркуляре приведены тарифы в бразильских реалах.",
+    "speaker_restrictions": "Допускаются докторанты. Для совместной работы допускается до двух соавторов.",
+    "submission_rules": "До 400 слов с литературой и до пяти ключевых слов. Регистрация заявки на платформе конференции, с выбором секции. Доклад до 20 минут и 10 минут обсуждения.",
+    "website": "https://ichols.org/en/aboutichols17/",
+    "deadline_at": null,
+    "deadline_timezone": null,
+    "classification": "mixed",
+    "classification_reason": "Секция по истории и эпистемологии лингвистических направлений.",
+    "topics": "История телесного подхода в науках о языке, его истоки, перенос идей и преемственность традиций.",
+    "history": [
+      {
+        "field": "deadline",
+        "old": "2026-11-19",
+        "new": "2026-11-30",
+        "type": "extended",
+        "observed_at": "2026-12-16",
+        "source": "https://anpoll.org.br/2022/ichols-xvii-prorrogacao-do-prazo-para-submissao-de-propostas-pt-en-es-fr/"
+      }
+    ],
+    "sources": [
+      {
+        "type": "linguistlist",
+        "url": "https://linguistlist.org/issues/37/3301/",
+        "label": "LINGUIST List"
+      },
+      {
+        "type": "official",
+        "url": "https://anpoll.org.br/2022/ichols-xvii-prorrogacao-do-prazo-para-submissao-de-propostas-pt-en-es-fr/",
+        "label": "Письмо организаторов о продлении"
+      },
+      {
+        "type": "official",
+        "url": "https://ichols.org/circular-2-submission-of-individual-and-co-authored-papers/",
+        "label": "Общие правила подачи"
+      },
+      {
+        "type": "official",
+        "url": "https://ichols.org/ichols-17-calendar-and-fees-en-pt-es-fr/",
+        "label": "Тарифы конференции"
+      }
+    ],
+    "notes": [
+      "Ограничения на авторов, языки выступлений и сбор не проверены полностью. Отсутствие сведений не означает отсутствие ограничений.",
+      "Рассылка оргкомитета через ANPOLL продлевает приём в тематические и свободную секции до 30 ноября. На странице расписания остался первоначальный срок 19 ноября.",
+      "Срок продлён для всех тематических секций. Указан общий интервал конференции и общий тариф, собственные день проведения, рабочие языки и отдельные правила секции не подтверждены."
+    ],
+    "checked_at": "2026-12-16",
+    "_reviewed_at": "2026-12-16",
+    "_review_source": "https://anpoll.org.br/2022/ichols-xvii-prorrogacao-do-prazo-para-submissao-de-propostas-pt-en-es-fr/",
+    "_review_basis": "Прежний CFP секции и общее письмо организаторов о продлении."
+  },
+  "manual-dilegma4-2027": {
+    "start": "2027-04-08",
+    "end": "2027-04-09",
+    "deadline": "2026-12-20",
+    "deadline_at": null,
+    "deadline_timezone": null,
+    "notification": null,
+    "notification_text": null,
+    "fee": null,
+    "topics": "Использование старых грамматик, словарей, полевых записей и текстов в описании, документации, историческом анализе и ревитализации языков.",
+    "subject_languages": "Работы по любому языку или языковой семье принимаются по объявлению.",
+    "working_languages": null,
+    "speaker_restrictions": "Участники на всех этапах карьеры, включая специалистов из языковых сообществ. Число заявок на автора неизвестно.",
+    "submission_rules": "Анонимный тезис через EasyAbs, до одной страницы с примерами, литература сверх лимита. Шрифт 12 pt.",
+    "format": null,
+    "history": [],
+    "verification": "reviewed",
+    "checked_at": "2026-12-16",
+    "location": "Пассау, Германия · Университет Пассау",
+    "website": "https://www.geku.uni-passau.de/mcl/veranstaltungen/dilegma4",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.geku.uni-passau.de/mcl/veranstaltungen/dilegma4",
+        "label": "Сайт организаторов"
+      },
+      {
+        "type": "linguistlist",
+        "url": "https://easyabs.linguistlist.org/conference/DiLegMa4/",
+        "label": "LINGUIST List · EasyAbs"
+      }
+    ],
+    "classification": "theory",
+    "classification_reason": "Описательная лингвистика и грамматическая документация по историческим материалам.",
+    "notes": [
+      "Университет и текст CFP подтверждают апрель 2027. В верхней строке EasyAbs ошибочно указан 2026 год. 31 января — конец периода рецензирования; дата уведомления неизвестна. Сбор, рабочие языки, формат и точный час закрытия не указаны."
+    ],
+    "_reviewed_at": "2026-12-16",
+    "_review_source": "https://www.geku.uni-passau.de/mcl/veranstaltungen/dilegma4",
+    "_review_basis": "Пассауский университет и текст EasyAbs совпадают по сроку и датам воркшопа."
   }
 }

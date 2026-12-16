@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-12-15",
+  "reviewed_at": "2026-12-16",
   "note": "Редакторские русские подписи и явно проверенные связи мероприятий. Исходные объявления и даты не изменяются. Новые отношения не выводятся из совпадения слов, места или дат.",
   "locations": {
     "Abakaliki, Nigeria": "Абакалики, Нигерия",
@@ -41,7 +41,7 @@
     "Brussels, Belgium": "Брюссель, Бельгия",
     "Bucharest, Romania": "Бухарест, Румыния",
     "Bucuresti, Romania": "Бухарест, Румыния",
-    "Budapest, Hungary": "Будапешт, Венгрия",
+    "Budapest, Hungary": "Будапешт, Венгрия · Центр лингвистических исследований ELTE, ул. Бенцур, 33",
     "Cagliari, Italy": "Кальяри, Италия",
     "Cergy-Pontoise Cedex, France": "Сержи-Понтуаз, Франция",
     "Chambéry, France": "Шамбери, Франция",
@@ -68,7 +68,7 @@
     "Essen, Germany": "Эссен, Германия",
     "Ferrara, Italy": "Феррара, Италия",
     "Flensburg, Germany, Germany": "Фленсбург, Германия",
-    "Fluminense Federal University, Niterói, RJ, Brazil": "Флуминенский федеральный университет, Нитерой, Рио-де-Жанейро, Бразилия",
+    "Fluminense Federal University, Niterói, RJ, Brazil": "Нитерой, Бразилия · Федеральный университет Флуминенсе",
     "Fontainebleau, France": "Фонтенбло, Франция",
     "Frankfurt/Main, Germany": "Франкфурт-на-Майне, Германия",
     "Frankurt, Germany": "Франкфурт (так в источнике), Германия",
@@ -266,7 +266,7 @@
     "Vienna, Austria": "Вена, Австрия",
     "Viersen, Germany": "Фирзен, Германия",
     "Vigo & Vila Real, Portugal": "Виго, Испания · Университет Виго (31 марта–1 апреля); Вила-Реал, Португалия · Университет Траз-уж-Монтиш и Алту-Дору (2–3 апреля)",
-    "Vigo, Spain": "Виго, Испания",
+    "Vigo, Spain": "Виго, Испания · Университет Виго",
     "Vilnius, Lithuania": "Вильнюс, Литва",
     "Vitoria, Canada": "Витория (так в источнике), Канада",
     "Vitoria-Gasteiz, Spain": "Витория-Гастейс, Испания",
@@ -1223,6 +1223,21 @@
         "https://easyabs.linguistlist.org/conference/RALFe2027/",
         "https://linguistlist.org/issues/37/4183/"
       ]
+    },
+    "ichols-xvii-2027": {
+      "label": "ICHoLS XVII · Нитерой, 2027",
+      "parent_id": "manual-ichols-xvii-2027",
+      "members": [
+        "manual-ichols-xvii-2027",
+        "manual-ll-37-3956",
+        "272be01c07664bcd"
+      ],
+      "review_basis": "Обе самостоятельные тематические секции прямо названы секциями ICHoLS XVII в своих объявлениях.",
+      "sources": [
+        "https://ichols.org/en/aboutichols17/",
+        "https://linguistlist.org/issues/37/3956/",
+        "https://linguistlist.org/issues/37/3301/"
+      ]
     }
   },
   "conferences": {
@@ -1748,9 +1763,9 @@
     "manual-ll-37-3765": {
       "topics_summary": "Темпоральность: событийная структура и квантификация, время, аспект, модальность, эвиденциальность, временная анафора и согласование времён; также общая семантика и прагматика.",
       "subject_languages_summary": null,
-      "review_basis": "Полное объявление прочитано вручную; доступные официальные страницы сверены, неизвестные поля и ограничения указаны в notes.",
-      "review_source": "https://linguistlist.org/issues/37/3765/",
-      "reviewed_at": "2026-11-14"
+      "review_basis": "Новый срок явно отмечен как продление на сайте воркшопа.",
+      "review_source": "https://sites.google.com/view/27thszklarskaporebaworkshop/welcome",
+      "reviewed_at": "2026-12-16"
     },
     "manual-ll-37-3763": {
       "topics_summary": "Просодия романских языков: фонологические модели, диалектная и социальная вариативность, контакт, изменение, восприятие и интерфейс с синтаксисом и информационной структурой.",
@@ -1972,9 +1987,9 @@
     "9590a591fde8521f": {
       "topics_summary": "Теоретический вклад в устройство человеческого языка: синтаксис, семантика, фонология, морфология, усвоение языка; особо приветствуются сравнительные и межъязыковые исследования. Допускаются психо- и нейролингвистические работы с теоретическим вкладом.",
       "subject_languages_summary": null,
-      "review_source": "https://linguistlist.org/issues/37/3803/",
-      "review_basis": "Новый пост и официальный CFP; уточнены подача, точное время и авторские лимиты.",
-      "reviewed_at": "2026-11-17"
+      "review_source": "https://sites.google.com/view/glowinasia-xv/call-for-papers",
+      "review_basis": "Сравнены первоначальный CFP и новая дата, одинаково указанная в двух официальных разделах.",
+      "reviewed_at": "2026-12-16"
     },
     "c7455546fdfd0e39": {
       "topics_summary": "Семантика естественного языка с вкладом в лингвистическую теорию; доклады и постеры.",
@@ -3065,8 +3080,8 @@
       "topics_summary": "Время, вид, модальность и эвиденциальность, типология темпоральных систем, исторические изменения, просодия и временная организация речи и дискурса.",
       "subject_languages_summary": null,
       "review_source": "https://linguistlist.org/issues/37/4180/",
-      "review_basis": "Новый CFP того же выпуска сдвигает срок на месяц. Сентябрьский CFP сохранён для сверки.",
-      "reviewed_at": "2026-12-15"
+      "review_basis": "Январская дата из нового CFP дополнительно сверена с публичной републикацией продления, содержащей опечатку в годе.",
+      "reviewed_at": "2026-12-16"
     },
     "manual-ll-37-4190": {
       "topics_summary": "Обработка речи и языка у многоязычных носителей. Синтаксические, фонологические, семантические и прагматические подходы, психолингвистические эксперименты и вычислительные модели обработки и усвоения.",
@@ -3081,6 +3096,48 @@
       "review_source": "https://linguistlist.org/issues/37/4179/",
       "review_basis": "Даты и область исследования взяты из опубликованного объявления, найденного в поисковых копиях.",
       "reviewed_at": "2026-12-15"
+    },
+    "b7362f46c59a117d": {
+      "topics_summary": "Синтаксис, фонология, морфология, семантика, сравнительное языкознание и усвоение языка. Анонсирован воркшоп по эллипсису.",
+      "subject_languages_summary": null,
+      "review_source": "https://nytud.hu/en/esemeny/20th-syntax-phonology-and-language-analysis-conference-sinfonija-20",
+      "review_basis": "Анонс сверён с сайтом и разделом практической информации ELTE.",
+      "reviewed_at": "2026-12-16"
+    },
+    "8644699c53e2c6db": {
+      "topics_summary": "Внутренняя структура английской именной группы, детерминация, согласование, эллипсис, семантика референции и исчисляемости, информационная структура, история и вариативность.",
+      "subject_languages_summary": "Английский язык и его разновидности.",
+      "review_source": "https://alaesfrance.wordpress.com/2026/10/27/aac-colloque-international-the-english-noun-phrase-2027-universite-de-vigo-15-17-09-2027/",
+      "review_basis": "Републикация объявления из Виго подтверждает предмет исследований, сроки и университет.",
+      "reviewed_at": "2026-12-16"
+    },
+    "manual-ichols-xvii-2027": {
+      "topics_summary": "История, эпистемология и историография наук о языке. История грамматических традиций, отдельных направлений и методов лингвистики.",
+      "subject_languages_summary": null,
+      "review_source": "https://anpoll.org.br/2022/ichols-xvii-prorrogacao-do-prazo-para-submissao-de-propostas-pt-en-es-fr/",
+      "review_basis": "Второй циркуляр и письмо о продлении позволяют различить сроки общей подачи и секций.",
+      "reviewed_at": "2026-12-16"
+    },
+    "manual-ll-37-3956": {
+      "topics_summary": "История сравнения романских языков, кодификация грамматик, лексикография, историко-сравнительные методы и роль латинской традиции.",
+      "subject_languages_summary": "Романские языки; латинский в роли объекта сопоставления и грамматической традиции.",
+      "review_source": "https://linguistlist.org/issues/37/3956/",
+      "review_basis": "Сверены отдельный CFP, правила приёма в секции и сообщение о продлении.",
+      "reviewed_at": "2026-12-16"
+    },
+    "272be01c07664bcd": {
+      "topics_summary": "История телесного подхода в науках о языке, его истоки, перенос идей и преемственность традиций.",
+      "subject_languages_summary": null,
+      "review_source": "https://anpoll.org.br/2022/ichols-xvii-prorrogacao-do-prazo-para-submissao-de-propostas-pt-en-es-fr/",
+      "review_basis": "Прежний CFP секции и общее письмо организаторов о продлении.",
+      "reviewed_at": "2026-12-16"
+    },
+    "manual-dilegma4-2027": {
+      "topics_summary": "Использование старых грамматик, словарей, полевых записей и текстов в описании, документации, историческом анализе и ревитализации языков.",
+      "subject_languages_summary": "Работы по любому языку или языковой семье принимаются по объявлению.",
+      "review_source": "https://www.geku.uni-passau.de/mcl/veranstaltungen/dilegma4",
+      "review_basis": "Пассауский университет и текст EasyAbs совпадают по сроку и датам воркшопа.",
+      "reviewed_at": "2026-12-16"
     }
   },
   "subject_languages": {

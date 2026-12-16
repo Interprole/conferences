@@ -1,7 +1,7 @@
 {
-  "attempted_at": "2026-12-15T05:58:13Z",
-  "last_success_at": "2026-12-15T06:03:59Z",
-  "pages_read": 4,
+  "attempted_at": "2026-12-16T06:05:23Z",
+  "last_success_at": "2026-12-16T06:10:00Z",
+  "pages_read": 7,
   "issues_read": 2,
   "feeds_read": 0,
   "complete": false,
@@ -10,6 +10,57 @@
   "pending_count": 26,
   "coverage": {
     "current_manual_review": {
+      "catalogue_pages_read": 7,
+      "catalogue_page_numbers": [
+        1,
+        49,
+        55,
+        56,
+        57,
+        59,
+        60
+      ],
+      "catalogue_pages_stale": [
+        55,
+        56,
+        57,
+        59,
+        60
+      ],
+      "catalogue_page_numbers_failed": [
+        44,
+        45,
+        46,
+        50,
+        51,
+        52,
+        54,
+        58
+      ],
+      "recent_issue_pages_read": 2,
+      "fallback_issue_pages_read": 1,
+      "full_posts_read": 2,
+      "new_records": 3,
+      "existing_records_enriched": 6,
+      "extensions_found": 3,
+      "extension_records_updated": 5,
+      "official_deadlines_checked": [
+        "GLOW in Asia XV",
+        "Roots of Pragmasemantics",
+        "ILLS18",
+        "TEAL-16",
+        "SALT 37",
+        "TAI 4",
+        "WAFL 20",
+        "FASAL 17",
+        "ICGL18",
+        "ICHoLS XVII",
+        "DiLegMa 4",
+        "Semantics and Word Formation"
+      ],
+      "review_mode": "manual"
+    },
+    "previous_manual_review": {
       "catalogue_pages_read": 4,
       "catalogue_page_numbers": [
         1,
@@ -57,54 +108,6 @@
         }
       ]
     },
-    "previous_manual_review": {
-      "catalogue_pages_read": 9,
-      "catalogue_page_numbers": [
-        1,
-        36,
-        37,
-        38,
-        39,
-        40,
-        41,
-        42,
-        43
-      ],
-      "catalogue_pages_stale": [
-        36,
-        37,
-        38,
-        39,
-        40,
-        41,
-        42,
-        43
-      ],
-      "catalogue_page_numbers_failed": [
-        44,
-        45
-      ],
-      "recent_issue_pages_read": 3,
-      "full_posts_read": 4,
-      "new_records": 2,
-      "existing_records_enriched": 5,
-      "extensions_found": 1,
-      "official_deadlines_checked": [
-        "LSRL 57",
-        "SALT 37",
-        "TEAL-16",
-        "WAFL 20",
-        "FASAL 17",
-        "CIDSM21",
-        "JK34",
-        "32mfm",
-        "GĦILM 10",
-        "TAALS (EasyAbs)",
-        "ACBLPE 25 и сателлит (EasyAbs)",
-        "CGG36 (вторичная копия)"
-      ],
-      "review_mode": "manual"
-    },
     "previous_automated_cycle": {
       "cycle": {
         "catalogue": {
@@ -138,11 +141,11 @@
       "records_needing_review": 505,
       "official_sites_verified": false
     },
-    "records_total": 642,
-    "records_without_issue": 20,
+    "records_total": 645,
+    "records_without_issue": 22,
     "official_sites_verified": false
   },
-  "error_count": 25,
+  "error_count": 17,
   "errors": [
     {
       "url": "https://linguistlist.org/conf/search/?page=44",
@@ -154,10 +157,6 @@
     },
     {
       "url": "https://linguistlist.org/conf/search/?page=46",
-      "error": "Страница пагинации не открылась."
-    },
-    {
-      "url": "https://linguistlist.org/conf/search/?page=49",
       "error": "Страница пагинации не открылась."
     },
     {
@@ -173,76 +172,48 @@
       "error": "Страница пагинации не открылась."
     },
     {
-      "url": "https://linguistlist.org/issues/37/4179/",
-      "error": "Прямой пост не открылся. Использован доступный текст объявления в поисковой копии или на отдельной странице организаторов."
+      "url": "https://linguistlist.org/conf/search/?page=54",
+      "error": "Страница пагинации не открылась."
     },
     {
-      "url": "https://linguistlist.org/issues/37/4180/",
-      "error": "Прямой пост не открылся. Использован доступный текст объявления в поисковой копии или на отдельной странице организаторов."
+      "url": "https://linguistlist.org/conf/search/?page=58",
+      "error": "Страница пагинации не открылась."
     },
     {
-      "url": "https://linguistlist.org/issues/37/4183/",
-      "error": "Прямой пост не открылся. Использован доступный текст объявления в поисковой копии или на отдельной странице организаторов."
+      "url": "https://linguistlist.org/issues/?topic=Calls&topic=Conferences&page=2",
+      "error": "Совмещённая страница 2 недоступна, использована поисковая копия второй страницы списка Calls."
     },
     {
-      "url": "https://linguistlist.org/issues/37/4184/",
-      "error": "Прямой пост не открылся. Использован доступный текст объявления в поисковой копии или на отдельной странице организаторов."
+      "url": "https://linguistlist.org/issues/37/3387/",
+      "error": "MMM15: прямой пост не открылся. Поисковая копия не содержит нового CFP."
     },
     {
-      "url": "https://linguistlist.org/issues/37/4185/",
-      "error": "Прямой пост не открылся. Использован доступный текст объявления в поисковой копии или на отдельной странице организаторов."
+      "url": "https://linguistlist.org/issues/37/3944/",
+      "error": "Анонс секции о китайском языкознании не открылся для полной проверки."
     },
     {
-      "url": "https://linguistlist.org/issues/37/4187/",
-      "error": "Прямой пост не открылся. Использован доступный текст объявления в поисковой копии или на отдельной странице организаторов."
+      "url": "https://linguistlist.org/issues/37/3765/",
+      "error": "Исходный пост не открылся. Продление подтверждено на сайте воркшопа."
     },
     {
-      "url": "https://linguistlist.org/issues/37/4190/",
-      "error": "Прямой пост не открылся. Использован доступный текст объявления в поисковой копии или на отдельной странице организаторов."
+      "url": "https://linguistlist.org/issues/37/3016/",
+      "error": "Прямой пост и сайт конференции недоступны, прочитан анонс ALAES."
     },
     {
-      "url": "https://linguistlist.org/issues/37/4191/",
-      "error": "Прямой пост не открылся. Использован доступный текст объявления в поисковой копии или на отдельной странице организаторов."
+      "url": "https://enp2027.webs.uvigo.es/",
+      "error": "Сайт ENP2027 не открылся, полные технические условия недоступны."
     },
     {
-      "url": "https://linguistlist.org/issues/37/4181/",
-      "error": "Полный текст запрошенного объявления недоступен. Для PREFeR и панелей Romanistiktag сверены страницы организаторов, прежние сведения сохранены, если нет подтверждённых изменений."
-    },
-    {
-      "url": "https://linguistlist.org/issues/37/4188/",
-      "error": "Полный текст запрошенного объявления недоступен. Для PREFeR и панелей Romanistiktag сверены страницы организаторов, прежние сведения сохранены, если нет подтверждённых изменений."
-    },
-    {
-      "url": "https://linguistlist.org/issues/37/3472/",
-      "error": "Полный текст запрошенного объявления недоступен. Для PREFeR и панелей Romanistiktag сверены страницы организаторов, прежние сведения сохранены, если нет подтверждённых изменений."
-    },
-    {
-      "url": "https://events.gwdg.de/event/1593/page/543-call-for-abstracts",
-      "error": "На сайте прежний срок 20 декабря; в новом CFP организаторов 8 января."
-    },
-    {
-      "url": "https://openreview.net/group?id=WAFL/2027/Conference",
-      "error": "Форма отобразила только экран загрузки. Точное время закрытия не проверено."
+      "url": "https://nwaag3.unisalento.it/",
+      "error": "Сайт NWAA Greek 3 не открылся, новейший срок независимо не подтверждён."
     },
     {
       "url": "https://cerlico38.sciencesconf.org/",
-      "error": "Страница секции и форма подачи Sciencesconf недоступны."
+      "error": "Страница подачи недоступна. Републикация продления SIDF содержит ошибку года и старую строку в тексте."
     },
     {
-      "url": "https://sites.google.com/view/mppt-2027/home",
-      "error": "Сайт выпуска не открылся, условия взяты из CFP."
-    },
-    {
-      "url": "https://ifr.uwr.edu.pl/nauka/konferencje/6-7-maja-2027-iv-wroclawskie-spotkania-terminologiczne-termos/",
-      "error": "Страница университета недоступна, сведения проверены по объявлению."
-    },
-    {
-      "url": "https://publish.illinois.edu/fasl36-uiuc/call-for-papers/",
-      "error": "Подстраница с CFP недоступна. Срок сверён по главной странице и копии CFP."
-    },
-    {
-      "url": "https://sites.google.com/view/prefer2027/call-for-papers",
-      "error": "Прямой адрес при первом обращении не открылся. Страница прочитана по навигационной ссылке, внешний PDF отобразился без текста."
+      "url": "https://easyabs.linguistlist.org/conference/DiLegMa4/",
+      "error": "Заголовок EasyAbs показывает апрель 2026, но полный CFP и университет подтверждают апрель 2027."
     }
   ],
   "deadline_conflicts": [
@@ -337,12 +308,19 @@
       "retained_deadline": "2027-01-15",
       "updated_source": "https://linguistlist.org/issues/37/4180/",
       "observed_at": "2026-12-15"
+    },
+    {
+      "url": "https://ichols.org/ichols-17-calendar-and-fees-en-pt-es-fr/",
+      "source_deadline": "2026-11-19",
+      "retained_deadline": "2026-11-30",
+      "updated_source": "https://anpoll.org.br/2022/ichols-xvii-prorrogacao-do-prazo-para-submissao-de-propostas-pt-en-es-fr/",
+      "observed_at": "2026-12-16"
     }
   ],
-  "note": "Проверены том 37, обе страницы Calls/Conferences и каталог: страница 1 и копии страниц 47, 48, 53 (около пяти дней). Семь других запрошенных страниц каталога не открылись. Прямые страницы ряда новых постов недоступны, использованы копии и страницы организаторов. Добавлены RALFe 2027 и её сателлит, CerLiCO 38, MPPT 2027 и TERMOS 2027. Продления WAFL 20 и CerLiCO 38 сохранены с исходными сроками и расхождениями. Полный каталог и все официальные сайты в этом проходе не перепроверены.",
-  "added": 5,
+  "note": "Том 37 и первая страница Calls/Conferences прочитаны. Вторая страница совмещённого списка не открылась; использована копия страницы 2 Calls. Проверены страница 1 и страницы 49, 55–57, 59–60 каталога, восемь других запрошенных страниц не открылись. Добавлены ICHoLS XVII, отдельная секция о романских языках и DiLegMa 4. Три объявления о продлении учтены в пяти карточках, включая три записи ICHoLS XVII с общим перенесённым сроком. Старые объявления и все будущие записи не перепроверены целиком.",
+  "added": 3,
   "updated": 6,
-  "extensions_found": 2,
+  "extensions_found": 3,
   "cross_source_updated": 0,
   "previous_errors": [
     {
@@ -1067,6 +1045,98 @@
     {
       "url": "https://vila7.sites.uu.nl/",
       "error": "Читается главная страница, но доступ к странице условий ограничен проверкой браузера. Дата сверена по посту LINGUIST List."
+    },
+    {
+      "url": "https://linguistlist.org/conf/search/?page=46",
+      "error": "Страница пагинации не открылась."
+    },
+    {
+      "url": "https://linguistlist.org/conf/search/?page=49",
+      "error": "Страница пагинации не открылась."
+    },
+    {
+      "url": "https://linguistlist.org/conf/search/?page=50",
+      "error": "Страница пагинации не открылась."
+    },
+    {
+      "url": "https://linguistlist.org/conf/search/?page=51",
+      "error": "Страница пагинации не открылась."
+    },
+    {
+      "url": "https://linguistlist.org/conf/search/?page=52",
+      "error": "Страница пагинации не открылась."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/4179/",
+      "error": "Прямой пост не открылся. Использован доступный текст объявления в поисковой копии или на отдельной странице организаторов."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/4180/",
+      "error": "Прямой пост не открылся. Использован доступный текст объявления в поисковой копии или на отдельной странице организаторов."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/4183/",
+      "error": "Прямой пост не открылся. Использован доступный текст объявления в поисковой копии или на отдельной странице организаторов."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/4184/",
+      "error": "Прямой пост не открылся. Использован доступный текст объявления в поисковой копии или на отдельной странице организаторов."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/4185/",
+      "error": "Прямой пост не открылся. Использован доступный текст объявления в поисковой копии или на отдельной странице организаторов."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/4187/",
+      "error": "Прямой пост не открылся. Использован доступный текст объявления в поисковой копии или на отдельной странице организаторов."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/4190/",
+      "error": "Прямой пост не открылся. Использован доступный текст объявления в поисковой копии или на отдельной странице организаторов."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/4191/",
+      "error": "Прямой пост не открылся. Использован доступный текст объявления в поисковой копии или на отдельной странице организаторов."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/4181/",
+      "error": "Полный текст запрошенного объявления недоступен. Для PREFeR и панелей Romanistiktag сверены страницы организаторов, прежние сведения сохранены, если нет подтверждённых изменений."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/4188/",
+      "error": "Полный текст запрошенного объявления недоступен. Для PREFeR и панелей Romanistiktag сверены страницы организаторов, прежние сведения сохранены, если нет подтверждённых изменений."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/3472/",
+      "error": "Полный текст запрошенного объявления недоступен. Для PREFeR и панелей Romanistiktag сверены страницы организаторов, прежние сведения сохранены, если нет подтверждённых изменений."
+    },
+    {
+      "url": "https://events.gwdg.de/event/1593/page/543-call-for-abstracts",
+      "error": "На сайте прежний срок 20 декабря; в новом CFP организаторов 8 января."
+    },
+    {
+      "url": "https://openreview.net/group?id=WAFL/2027/Conference",
+      "error": "Форма отобразила только экран загрузки. Точное время закрытия не проверено."
+    },
+    {
+      "url": "https://cerlico38.sciencesconf.org/",
+      "error": "Страница секции и форма подачи Sciencesconf недоступны."
+    },
+    {
+      "url": "https://sites.google.com/view/mppt-2027/home",
+      "error": "Сайт выпуска не открылся, условия взяты из CFP."
+    },
+    {
+      "url": "https://ifr.uwr.edu.pl/nauka/konferencje/6-7-maja-2027-iv-wroclawskie-spotkania-terminologiczne-termos/",
+      "error": "Страница университета недоступна, сведения проверены по объявлению."
+    },
+    {
+      "url": "https://publish.illinois.edu/fasl36-uiuc/call-for-papers/",
+      "error": "Подстраница с CFP недоступна. Срок сверён по главной странице и копии CFP."
+    },
+    {
+      "url": "https://sites.google.com/view/prefer2027/call-for-papers",
+      "error": "Прямой адрес при первом обращении не открылся. Страница прочитана по навигационной ссылке, внешний PDF отобразился без текста."
     }
   ],
   "review_history": [
@@ -2752,6 +2822,164 @@
           "CGG36 (вторичная копия)"
         ],
         "review_mode": "manual"
+      }
+    },
+    {
+      "attempted_at": "2026-12-15T05:58:13Z",
+      "last_success_at": "2026-12-15T06:03:59Z",
+      "note": "Проверены том 37, обе страницы Calls/Conferences и каталог: страница 1 и копии страниц 47, 48, 53 (около пяти дней). Семь других запрошенных страниц каталога не открылись. Прямые страницы ряда новых постов недоступны, использованы копии и страницы организаторов. Добавлены RALFe 2027 и её сателлит, CerLiCO 38, MPPT 2027 и TERMOS 2027. Продления WAFL 20 и CerLiCO 38 сохранены с исходными сроками и расхождениями. Полный каталог и все официальные сайты в этом проходе не перепроверены.",
+      "errors": [
+        {
+          "url": "https://linguistlist.org/conf/search/?page=44",
+          "error": "Страница пагинации не открылась."
+        },
+        {
+          "url": "https://linguistlist.org/conf/search/?page=45",
+          "error": "Страница пагинации не открылась."
+        },
+        {
+          "url": "https://linguistlist.org/conf/search/?page=46",
+          "error": "Страница пагинации не открылась."
+        },
+        {
+          "url": "https://linguistlist.org/conf/search/?page=49",
+          "error": "Страница пагинации не открылась."
+        },
+        {
+          "url": "https://linguistlist.org/conf/search/?page=50",
+          "error": "Страница пагинации не открылась."
+        },
+        {
+          "url": "https://linguistlist.org/conf/search/?page=51",
+          "error": "Страница пагинации не открылась."
+        },
+        {
+          "url": "https://linguistlist.org/conf/search/?page=52",
+          "error": "Страница пагинации не открылась."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/4179/",
+          "error": "Прямой пост не открылся. Использован доступный текст объявления в поисковой копии или на отдельной странице организаторов."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/4180/",
+          "error": "Прямой пост не открылся. Использован доступный текст объявления в поисковой копии или на отдельной странице организаторов."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/4183/",
+          "error": "Прямой пост не открылся. Использован доступный текст объявления в поисковой копии или на отдельной странице организаторов."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/4184/",
+          "error": "Прямой пост не открылся. Использован доступный текст объявления в поисковой копии или на отдельной странице организаторов."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/4185/",
+          "error": "Прямой пост не открылся. Использован доступный текст объявления в поисковой копии или на отдельной странице организаторов."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/4187/",
+          "error": "Прямой пост не открылся. Использован доступный текст объявления в поисковой копии или на отдельной странице организаторов."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/4190/",
+          "error": "Прямой пост не открылся. Использован доступный текст объявления в поисковой копии или на отдельной странице организаторов."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/4191/",
+          "error": "Прямой пост не открылся. Использован доступный текст объявления в поисковой копии или на отдельной странице организаторов."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/4181/",
+          "error": "Полный текст запрошенного объявления недоступен. Для PREFeR и панелей Romanistiktag сверены страницы организаторов, прежние сведения сохранены, если нет подтверждённых изменений."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/4188/",
+          "error": "Полный текст запрошенного объявления недоступен. Для PREFeR и панелей Romanistiktag сверены страницы организаторов, прежние сведения сохранены, если нет подтверждённых изменений."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/3472/",
+          "error": "Полный текст запрошенного объявления недоступен. Для PREFeR и панелей Romanistiktag сверены страницы организаторов, прежние сведения сохранены, если нет подтверждённых изменений."
+        },
+        {
+          "url": "https://events.gwdg.de/event/1593/page/543-call-for-abstracts",
+          "error": "На сайте прежний срок 20 декабря; в новом CFP организаторов 8 января."
+        },
+        {
+          "url": "https://openreview.net/group?id=WAFL/2027/Conference",
+          "error": "Форма отобразила только экран загрузки. Точное время закрытия не проверено."
+        },
+        {
+          "url": "https://cerlico38.sciencesconf.org/",
+          "error": "Страница секции и форма подачи Sciencesconf недоступны."
+        },
+        {
+          "url": "https://sites.google.com/view/mppt-2027/home",
+          "error": "Сайт выпуска не открылся, условия взяты из CFP."
+        },
+        {
+          "url": "https://ifr.uwr.edu.pl/nauka/konferencje/6-7-maja-2027-iv-wroclawskie-spotkania-terminologiczne-termos/",
+          "error": "Страница университета недоступна, сведения проверены по объявлению."
+        },
+        {
+          "url": "https://publish.illinois.edu/fasl36-uiuc/call-for-papers/",
+          "error": "Подстраница с CFP недоступна. Срок сверён по главной странице и копии CFP."
+        },
+        {
+          "url": "https://sites.google.com/view/prefer2027/call-for-papers",
+          "error": "Прямой адрес при первом обращении не открылся. Страница прочитана по навигационной ссылке, внешний PDF отобразился без текста."
+        }
+      ],
+      "added": 5,
+      "updated": 6,
+      "extensions_found": 2,
+      "coverage": {
+        "catalogue_pages_read": 4,
+        "catalogue_page_numbers": [
+          1,
+          47,
+          48,
+          53
+        ],
+        "catalogue_pages_stale": [
+          47,
+          48,
+          53
+        ],
+        "catalogue_page_numbers_failed": [
+          44,
+          45,
+          46,
+          49,
+          50,
+          51,
+          52
+        ],
+        "recent_issue_pages_read": 3,
+        "full_posts_read": 2,
+        "search_copies_used": 8,
+        "new_records": 5,
+        "existing_records_enriched": 6,
+        "extensions_found": 2,
+        "official_deadlines_checked": [
+          "SALT 37",
+          "TEAL-16",
+          "WAFL 20",
+          "ILLS18",
+          "LSRL 57",
+          "PREFeR 2027",
+          "FASL 36",
+          "CerLiCO 38 (расхождение)",
+          "RALFe 2027 (EasyAbs)",
+          "ICHL28"
+        ],
+        "review_mode": "manual",
+        "excluded_by_scope": [
+          {
+            "id": "https://linguistlist.org/issues/37/4182/",
+            "reason": "Специализированный NLP в составе COLING."
+          }
+        ]
       }
     }
   ],
