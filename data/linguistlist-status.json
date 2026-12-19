@@ -35,10 +35,10 @@
       "recent_issue_pages_read": 3,
       "full_posts_read": 0,
       "search_copies_used": 14,
-      "new_records": 7,
-      "existing_records_enriched": 9,
-      "extensions_found": 4,
-      "extension_records_updated": 5,
+      "new_records": 0,
+      "existing_records_enriched": 2,
+      "extensions_found": 2,
+      "extension_records_updated": 2,
       "official_deadlines_checked": [
         "CGG 36 (новый CFP)",
         "Amazonicas XI (финальный CFP)",
@@ -352,10 +352,10 @@
       "observed_at": "2026-12-16"
     }
   ],
-  "note": "Ручная проверка: просмотрены каталог (страницы 1–4 и 50), последние объявления и доступные поисковые копии. Семь страниц каталога и несколько прямых постов не открылись. Подтверждены продления CGG 36 и Amazonicas XI; для Amazonicas выявлен конфликт дат проведения между LINGUIST List и официальным сайтом. Полнота обхода не заявляется.",
-  "added": 3,
-  "updated": 6,
-  "extensions_found": 3,
+  "note": "Ручная проверка: просмотрены каталог (страницы 1–4 и 50), последние объявления и доступные поисковые копии. Новых конференционных записей в этом проходе не добавлено. Уточнены два существующих CFP: CGG 36 продлил срок с 20 декабря до 10 января; Amazonicas XI объявил финальное продление с 15 до 18 декабря. У Amazonicas выявлен конфликт дат проведения: LINGUIST List указывает июнь, официальный сайт — июль 2027. Семь страниц каталога и несколько прямых постов не открылись; полный обход не завершён.",
+  "added": 0,
+  "updated": 2,
+  "extensions_found": 2,
   "cross_source_updated": 0,
   "previous_errors": [
     {
@@ -3020,7 +3020,7 @@
     {
       "attempted_at": "2026-12-19T06:05:18Z",
       "last_success_at": "2026-12-19T06:10:24Z",
-      "note": "Ручная проверка: просмотрены каталог (страницы 1–4 и 50), последние объявления и доступные поисковые копии. Семь страниц каталога и несколько прямых постов не открылись. Подтверждены продления CGG 36 и Amazonicas XI; для Amazonicas выявлен конфликт дат проведения между LINGUIST List и официальным сайтом. Полнота обхода не заявляется.",
+      "note": "Ручная проверка: просмотрены каталог (страницы 1–4 и 50), последние объявления и доступные поисковые копии. Новых конференционных записей в этом проходе не добавлено. Уточнены два существующих CFP: CGG 36 продлил срок с 20 декабря до 10 января; Amazonicas XI объявил финальное продление с 15 до 18 декабря. У Amazonicas выявлен конфликт дат проведения: LINGUIST List указывает июнь, официальный сайт — июль 2027. Семь страниц каталога и несколько прямых постов не открылись; полный обход не завершён.",
       "coverage": {
         "catalogue_pages_read": 5,
         "catalogue_page_numbers": [
@@ -3047,10 +3047,10 @@
         "recent_issue_pages_read": 3,
         "full_posts_read": 0,
         "search_copies_used": 14,
-        "new_records": 7,
-        "existing_records_enriched": 9,
-        "extensions_found": 4,
-        "extension_records_updated": 5,
+        "new_records": 0,
+        "existing_records_enriched": 2,
+        "extensions_found": 2,
+        "extension_records_updated": 2,
         "official_deadlines_checked": [
           "CGG 36 (новый CFP)",
           "Amazonicas XI (финальный CFP)",
@@ -3109,9 +3109,9 @@
           "error": "Официальный сайт указывает июль 2027, тогда как LINGUIST List указывает июнь; конфликт дат проведения не разрешён."
         }
       ],
-      "added": 7,
-      "updated": 9,
-      "extensions_found": 4
+      "added": 0,
+      "updated": 2,
+      "extensions_found": 2
     }
   ],
   "excluded": 0
