@@ -1,8 +1,8 @@
 {
-  "attempted_at": "2026-12-16T06:05:23Z",
-  "last_success_at": "2026-12-16T06:10:00Z",
-  "pages_read": 7,
-  "issues_read": 2,
+  "attempted_at": "2026-12-19T06:05:18Z",
+  "last_success_at": "2026-12-19T06:10:24Z",
+  "pages_read": 5,
+  "issues_read": 3,
   "feeds_read": 0,
   "complete": false,
   "discovery_complete": false,
@@ -10,53 +10,48 @@
   "pending_count": 26,
   "coverage": {
     "current_manual_review": {
-      "catalogue_pages_read": 7,
+      "catalogue_pages_read": 5,
       "catalogue_page_numbers": [
         1,
-        49,
-        55,
-        56,
-        57,
-        59,
-        60
+        2,
+        3,
+        4,
+        50
       ],
       "catalogue_pages_stale": [
-        55,
-        56,
-        57,
-        59,
-        60
+        2,
+        3,
+        4
       ],
       "catalogue_page_numbers_failed": [
         44,
         45,
         46,
-        50,
         51,
         52,
         54,
         58
       ],
-      "recent_issue_pages_read": 2,
-      "fallback_issue_pages_read": 1,
-      "full_posts_read": 2,
-      "new_records": 3,
-      "existing_records_enriched": 6,
-      "extensions_found": 3,
+      "recent_issue_pages_read": 3,
+      "full_posts_read": 0,
+      "search_copies_used": 14,
+      "new_records": 7,
+      "existing_records_enriched": 9,
+      "extensions_found": 4,
       "extension_records_updated": 5,
       "official_deadlines_checked": [
-        "GLOW in Asia XV",
-        "Roots of Pragmasemantics",
+        "CGG 36 (новый CFP)",
+        "Amazonicas XI (финальный CFP)",
+        "SLE 2027 · Mobility of tone",
         "ILLS18",
-        "TEAL-16",
-        "SALT 37",
-        "TAI 4",
-        "WAFL 20",
+        "WAIL 29",
         "FASAL 17",
-        "ICGL18",
-        "ICHoLS XVII",
-        "DiLegMa 4",
-        "Semantics and Word Formation"
+        "TAI 4",
+        "Semantics and Word Formation",
+        "Sommergarten",
+        "SWL XI",
+        "WiGL 21",
+        "Argument Structure, Passives and Non-Agentive Subjects"
       ],
       "review_mode": "manual"
     },
@@ -214,6 +209,46 @@
     {
       "url": "https://easyabs.linguistlist.org/conference/DiLegMa4/",
       "error": "Заголовок EasyAbs показывает апрель 2026, но полный CFP и университет подтверждают апрель 2027."
+    },
+    {
+      "url": "https://linguistlist.org/conf/search/?page=44",
+      "error": "Страница пагинации не открылась."
+    },
+    {
+      "url": "https://linguistlist.org/conf/search/?page=45",
+      "error": "Страница пагинации не открылась."
+    },
+    {
+      "url": "https://linguistlist.org/conf/search/?page=46",
+      "error": "Страница пагинации не открылась."
+    },
+    {
+      "url": "https://linguistlist.org/conf/search/?page=51",
+      "error": "Страница пагинации не открылась."
+    },
+    {
+      "url": "https://linguistlist.org/conf/search/?page=52",
+      "error": "Страница пагинации не открылась."
+    },
+    {
+      "url": "https://linguistlist.org/conf/search/?page=54",
+      "error": "Страница пагинации не открылась."
+    },
+    {
+      "url": "https://linguistlist.org/conf/search/?page=58",
+      "error": "Страница пагинации не открылась."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/4250/",
+      "error": "Прямой пост недоступен; новый срок CGG 36 подтверждён доступной поисковой копией CFP."
+    },
+    {
+      "url": "https://linguistlist.org/issues/37/4229/",
+      "error": "Прямой пост недоступен; финальное продление Amazonicas XI подтверждено доступной поисковой копией CFP."
+    },
+    {
+      "url": "https://www.amazonicas.org/mainconferences.php",
+      "error": "Официальный сайт указывает июль 2027, тогда как LINGUIST List указывает июнь; конфликт дат проведения не разрешён."
     }
   ],
   "deadline_conflicts": [
@@ -317,7 +352,7 @@
       "observed_at": "2026-12-16"
     }
   ],
-  "note": "Том 37 и первая страница Calls/Conferences прочитаны. Вторая страница совмещённого списка не открылась; использована копия страницы 2 Calls. Проверены страница 1 и страницы 49, 55–57, 59–60 каталога, восемь других запрошенных страниц не открылись. Добавлены ICHoLS XVII, отдельная секция о романских языках и DiLegMa 4. Три объявления о продлении учтены в пяти карточках, включая три записи ICHoLS XVII с общим перенесённым сроком. Старые объявления и все будущие записи не перепроверены целиком.",
+  "note": "Ручная проверка: просмотрены каталог (страницы 1–4 и 50), последние объявления и доступные поисковые копии. Семь страниц каталога и несколько прямых постов не открылись. Подтверждены продления CGG 36 и Amazonicas XI; для Amazonicas выявлен конфликт дат проведения между LINGUIST List и официальным сайтом. Полнота обхода не заявляется.",
   "added": 3,
   "updated": 6,
   "extensions_found": 3,
@@ -2981,6 +3016,102 @@
           }
         ]
       }
+    },
+    {
+      "attempted_at": "2026-12-19T06:05:18Z",
+      "last_success_at": "2026-12-19T06:10:24Z",
+      "note": "Ручная проверка: просмотрены каталог (страницы 1–4 и 50), последние объявления и доступные поисковые копии. Семь страниц каталога и несколько прямых постов не открылись. Подтверждены продления CGG 36 и Amazonicas XI; для Amazonicas выявлен конфликт дат проведения между LINGUIST List и официальным сайтом. Полнота обхода не заявляется.",
+      "coverage": {
+        "catalogue_pages_read": 5,
+        "catalogue_page_numbers": [
+          1,
+          2,
+          3,
+          4,
+          50
+        ],
+        "catalogue_pages_stale": [
+          2,
+          3,
+          4
+        ],
+        "catalogue_page_numbers_failed": [
+          44,
+          45,
+          46,
+          51,
+          52,
+          54,
+          58
+        ],
+        "recent_issue_pages_read": 3,
+        "full_posts_read": 0,
+        "search_copies_used": 14,
+        "new_records": 7,
+        "existing_records_enriched": 9,
+        "extensions_found": 4,
+        "extension_records_updated": 5,
+        "official_deadlines_checked": [
+          "CGG 36 (новый CFP)",
+          "Amazonicas XI (финальный CFP)",
+          "SLE 2027 · Mobility of tone",
+          "ILLS18",
+          "WAIL 29",
+          "FASAL 17",
+          "TAI 4",
+          "Semantics and Word Formation",
+          "Sommergarten",
+          "SWL XI",
+          "WiGL 21",
+          "Argument Structure, Passives and Non-Agentive Subjects"
+        ],
+        "review_mode": "manual"
+      },
+      "errors": [
+        {
+          "url": "https://linguistlist.org/conf/search/?page=44",
+          "error": "Страница пагинации не открылась."
+        },
+        {
+          "url": "https://linguistlist.org/conf/search/?page=45",
+          "error": "Страница пагинации не открылась."
+        },
+        {
+          "url": "https://linguistlist.org/conf/search/?page=46",
+          "error": "Страница пагинации не открылась."
+        },
+        {
+          "url": "https://linguistlist.org/conf/search/?page=51",
+          "error": "Страница пагинации не открылась."
+        },
+        {
+          "url": "https://linguistlist.org/conf/search/?page=52",
+          "error": "Страница пагинации не открылась."
+        },
+        {
+          "url": "https://linguistlist.org/conf/search/?page=54",
+          "error": "Страница пагинации не открылась."
+        },
+        {
+          "url": "https://linguistlist.org/conf/search/?page=58",
+          "error": "Страница пагинации не открылась."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/4250/",
+          "error": "Прямой пост недоступен; новый срок CGG 36 подтверждён доступной поисковой копией CFP."
+        },
+        {
+          "url": "https://linguistlist.org/issues/37/4229/",
+          "error": "Прямой пост недоступен; финальное продление Amazonicas XI подтверждено доступной поисковой копией CFP."
+        },
+        {
+          "url": "https://www.amazonicas.org/mainconferences.php",
+          "error": "Официальный сайт указывает июль 2027, тогда как LINGUIST List указывает июнь; конфликт дат проведения не разрешён."
+        }
+      ],
+      "added": 7,
+      "updated": 9,
+      "extensions_found": 4
     }
   ],
   "excluded": 0

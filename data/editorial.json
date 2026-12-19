@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-12-16",
+  "reviewed_at": "2026-12-19",
   "note": "Редакторские русские подписи и явно проверенные связи мероприятий. Исходные объявления и даты не изменяются. Новые отношения не выводятся из совпадения слов, места или дат.",
   "locations": {
     "Abakaliki, Nigeria": "Абакалики, Нигерия",
@@ -461,7 +461,7 @@
         "manual-ll-37-3828"
       ],
       "parent_id": "e0b8a2624ce5045c",
-      "review_basis": "Связь указана в названии объявления; самостоятельные сроки и условия сохранены.",
+      "review_basis": "Связь указана в названии объявления; самостоятельные сроки и условия сохранены. Воркшоп Mobility of tone принят, для новых участников открыт отдельный этап подачи полных тезисов до 15 января 2027.",
       "sources": [
         "https://linguistlist.org/issues/37/3306/",
         "https://linguistlist.org/issues/37/2738/",
@@ -484,7 +484,10 @@
         "https://linguistlist.org/issues/37/3663/",
         "https://groups.google.com/g/mosling",
         "https://linguistlist.org/issues/37/3768/",
-        "https://linguistlist.org/issues/37/3828/"
+        "https://linguistlist.org/issues/37/3828/",
+        "https://linguistlist.org/issues/37/4276/",
+        "https://societaslinguistica.eu/sle2027/workshops/",
+        "https://societaslinguistica.eu/sle2027/third-call-for-papers-2/"
       ]
     },
     "sle-2026": {
